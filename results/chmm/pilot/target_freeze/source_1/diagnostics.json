@@ -1,0 +1,172 @@
+{
+  "accepted": false,
+  "status": "diagnostic_failed",
+  "observables": {
+    "train_loss": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 1.0893547510162884,
+      "conditional_sd": 0.041120173150367194,
+      "rhat": 1.62809701500542,
+      "rank_rhat": 1.62809701500542,
+      "folded_rhat": 1.1760981292024004,
+      "bulk_ess": 6.7195986370561975,
+      "raw_ess": 6.458693305720552,
+      "iat": 111.47765746397747,
+      "iat_steps": 22295.531492795493,
+      "rank_iat": 107.14925680671699,
+      "mcse": 0.01618015223872365
+    },
+    "energy": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 2.7063786149306983,
+      "conditional_sd": 0.033570494759928446,
+      "rhat": 1.3873622153170084,
+      "rank_rhat": 1.3873622153170084,
+      "folded_rhat": 1.1013755885330927,
+      "bulk_ess": 8.824856328703344,
+      "raw_ess": 8.23674597543322,
+      "iat": 87.41316074909436,
+      "iat_steps": 17482.632149818874,
+      "rank_iat": 81.58773051728438,
+      "mcse": 0.011697145866663212
+    },
+    "hidden_sq_norm": {
+      "status": "constant",
+      "accepted": false,
+      "mean": 288.5734352726454
+    },
+    "readout_sq_norm": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 34.831337510236516,
+      "conditional_sd": 2.8548182385054393,
+      "rhat": 1.5621208463530116,
+      "rank_rhat": 1.5621208463530116,
+      "folded_rhat": 1.234954592778072,
+      "bulk_ess": 7.182131525978447,
+      "raw_ess": 7.442103649393894,
+      "iat": 96.74683851771385,
+      "iat_steps": 19349.36770354277,
+      "rank_iat": 100.24879068222187,
+      "mcse": 1.046479211671615
+    },
+    "readout_mean_sq": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 2.1769585943897822,
+      "conditional_sd": 0.17842613990658995,
+      "rhat": 1.5621208463530116,
+      "rank_rhat": 1.5621208463530116,
+      "folded_rhat": 1.234954592778072,
+      "bulk_ess": 7.182131525978447,
+      "raw_ess": 7.442103649393894,
+      "iat": 96.74683851771385,
+      "iat_steps": 19349.36770354277,
+      "rank_iat": 100.24879068222187,
+      "mcse": 0.06540495072947594
+    },
+    "readout_scaled_sq": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 2.1769585943897822,
+      "conditional_sd": 0.17842613990658995,
+      "rhat": 1.5621208463530116,
+      "rank_rhat": 1.5621208463530116,
+      "folded_rhat": 1.234954592778072,
+      "bulk_ess": 7.182131525978447,
+      "raw_ess": 7.442103649393894,
+      "iat": 96.74683851771385,
+      "iat_steps": 19349.36770354277,
+      "rank_iat": 100.24879068222187,
+      "mcse": 0.06540495072947594
+    },
+    "source_distance_sq": {
+      "status": "constant",
+      "accepted": false,
+      "mean": 0.0
+    },
+    "test_loss": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 0.38065621987620096,
+      "conditional_sd": 0.03554943341279108,
+      "rhat": 1.9849505447612628,
+      "rank_rhat": 1.9849505447612628,
+      "folded_rhat": 1.2680804830496792,
+      "bulk_ess": 5.5437871085996715,
+      "raw_ess": 5.0974769937005435,
+      "iat": 141.24634616100772,
+      "iat_steps": 28249.269232201543,
+      "rank_iat": 129.8751171168021,
+      "mcse": 0.01574544887605828
+    }
+  },
+  "required_observables": [
+    "energy",
+    "readout_mean_sq",
+    "test_loss",
+    "train_loss"
+  ],
+  "plan": {
+    "burn": 24000,
+    "retained": 180,
+    "interval": 200,
+    "trace_interval": 200,
+    "dt": 0.001,
+    "checkpoint_interval": 12000
+  },
+  "trace_files": [
+    "chain_0.npz",
+    "chain_1.npz",
+    "chain_2.npz",
+    "chain_3.npz"
+  ],
+  "elapsed_seconds": [
+    0.1369870420312509,
+    0.14172154199332,
+    0.1405532500357367,
+    0.13973929197527468
+  ],
+  "burn_time": 24.0,
+  "post_burn_time": 36.0,
+  "init_stream_keys": [
+    [
+      2690656749,
+      4128454584,
+      1824889551,
+      11059958
+    ],
+    [
+      4273222677,
+      1473390862,
+      3480498016,
+      4133614336
+    ],
+    [
+      2652340429,
+      3486866610,
+      1313813733,
+      2825991201
+    ],
+    [
+      4072384455,
+      2274927562,
+      715682538,
+      161630192
+    ]
+  ]
+}
