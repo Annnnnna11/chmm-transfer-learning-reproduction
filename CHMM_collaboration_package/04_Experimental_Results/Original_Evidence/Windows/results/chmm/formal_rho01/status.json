@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-12-09T21:38:40.058860+00:00",
+  "stage": "gate1_source",
+  "elapsed_seconds": 467.217139005661,
+  "remaining_compute_seconds": 42732.78286099434,
+  "compute_deadline_utc": "2026-12-10T09:30:52.841721+00:00",
+  "report_deadline_utc": "2026-12-10T10:30:52.841721+00:00",
+  "chain_steps": [
+    22964,
+    23029,
+    22966,
+    23146
+  ],
+  "diagnostic_preview": {},
+  "estimated_seconds_to_initial_checkpoint": 2521.3967672413582
+}

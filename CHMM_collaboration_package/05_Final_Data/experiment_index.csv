@@ -1,0 +1,12 @@
+﻿order,experiment,original_objective,method,main_result,limitations,evidence_path,configuration,influence_on_next
+1,CHMM结构验证,检验生成矩阵、相关性、标签与数据泄漏,生成统计与结构检查,交叉矩0.90262，期望0.9；固定实例可追溯,同一实例不是多数据集稳健性,04_Experimental_Results/Original_Evidence/Mac/results/chmm/data/reference_stats/data_statistics.json,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+2,初始理论与模拟,建立独立理论和模拟路径及端到端诊断,短链与理论三点,理论残差通过；短链未平衡,差值仅作诊断,04_Experimental_Results/Original_Evidence/Mac/results/chmm/pilot/comparison.csv,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+3,理论趋势差异审计,排查与原图趋势不同的来源,核、作用量与耦合扫描审计,见该目录原报告,不以调参拟合原曲线,04_Experimental_Results/Original_Evidence/Windows/results/chmm/theory_audit_rho01,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+4,行列替换对照,核查CHMM替换轴解释的影响,行替换与列替换理论对照,见原始对照表,属于定义敏感性，不自动替代主配置,04_Experimental_Results/Original_Evidence/Windows/results/chmm/data_structure_audit_rho01,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+5,宽度及先验敏感性,检查R01参数缺项及尺度效应,12配置72理论点,全部通过R08；宽度2000冻结收益可转正,理论结果非模拟验收,04_Experimental_Results/Original_Evidence/Windows/results/chmm/full_parameter_sensitivity_rho01,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+6,固定比例小系统,评估有限资源下可验证的系统尺寸,A1/A2/B1/B2，24理论点及短链,24理论点通过；B1作为后续系统,保持alpha不等于全维度同比缩小,04_Experimental_Results/Original_Evidence/Mac/results/chmm/small_scale,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+7,B1原始Langevin,在预算内检验源及目标后验,四链，步长减半与F27,源与scratch各200万步仍未通过,固定源冻结通过不代表源合格,04_Experimental_Results/Original_Evidence/Mac/results/chmm/B1_formal,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+8,动力学及慢混合分析,解释慢相关并检查大步长可行性,局部稳定性与能量、权重诊断,大步长存在稳定风险,不能仅增步长求快,04_Experimental_Results/Original_Evidence/Mac/results/chmm/exploratory_dynamics,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+9,A/B/C对照,验证正交分解并比较等步数及等墙钟效率,Euler、精确OU、独立刷新,C改善正交块和计算效率,活跃与读出仍慢,04_Experimental_Results/Original_Evidence/Mac/results/chmm/slow_mixing,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+10,最终B1连续实验,完成给定预算内演化、留样及条件对照,C；源、scratch、五个固定源gamma1；F27,每链新增300万演化+100万收集,全部整体结果Diagnostic Only,04_Experimental_Results/Original_Evidence/Mac/results/chmm/final_b1,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段
+11,最终统计及理论对照,汇总条件与跨源误差及迁移收益,MCSE、跨源统计与误差分解,有限耦合与冻结点估计方向同理论,不足以认定平衡态迁移方向,04_Experimental_Results/Original_Evidence/Mac/results/chmm/final_b1/final_theory_comparison.csv,见 experiment_parameters.csv 与原报告,保留检查结果与失败记录；据原报告转入下一阶段

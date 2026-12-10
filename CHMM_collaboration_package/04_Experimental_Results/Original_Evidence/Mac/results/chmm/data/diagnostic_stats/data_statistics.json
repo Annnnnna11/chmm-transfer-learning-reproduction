@@ -1,0 +1,137 @@
+{
+  "cs": {
+    "mean": -0.007011948248989198,
+    "variance": 1.0705975027624812,
+    "mean_marginal_variance": 1.0672456275989068,
+    "off_diagonal_covariance_rms": 0.16722180466941114
+  },
+  "ct": {
+    "mean": -0.08149911567543013,
+    "variance": 0.8057011599451973,
+    "mean_marginal_variance": 0.8277588914297941,
+    "off_diagonal_covariance_rms": 0.21765928422650546
+  },
+  "ctest": {
+    "mean": 0.021176433708105263,
+    "variance": 0.978082200306733,
+    "mean_marginal_variance": 0.9790576907479454,
+    "off_diagonal_covariance_rms": 0.03491386254577632
+  },
+  "xs": {
+    "mean": 0.35850781119829617,
+    "variance": 0.3239885172326093,
+    "mean_marginal_variance": 0.3203511137065639,
+    "off_diagonal_covariance_rms": 0.0929023093643853
+  },
+  "xt": {
+    "mean": 0.28598671020705396,
+    "variance": 0.19586098742816227,
+    "mean_marginal_variance": 0.20282475950632892,
+    "off_diagonal_covariance_rms": 0.0744766514867336
+  },
+  "x_test": {
+    "mean": 0.3953784407055692,
+    "variance": 0.3613612187875887,
+    "mean_marginal_variance": 0.3540824411303419,
+    "off_diagonal_covariance_rms": 0.09794340193063973
+  },
+  "fs": {
+    "mean": -0.07129700113908079,
+    "variance": 1.002697488351468,
+    "quantiles_025_50_975": [
+      -1.8816718981147766,
+      0.04014978597075738,
+      1.6682432644372474
+    ]
+  },
+  "ft": {
+    "mean": 0.16682194022910865,
+    "variance": 0.9887208255983865,
+    "quantiles_025_50_975": [
+      -1.74074433512578,
+      0.18619848631282715,
+      1.8981606646125588
+    ]
+  },
+  "feature_noise": {
+    "mean": 0.2548107712708773,
+    "variance": 1.0449109331922075,
+    "quantiles_025_50_975": [
+      -1.74074433512578,
+      0.38435106857557017,
+      2.0629715636251595
+    ]
+  },
+  "theta_s": {
+    "mean": 0.25159183701562804,
+    "variance": 0.334692527085203,
+    "quantiles_025_50_975": [
+      -0.4663104030268845,
+      0.0808276803876981,
+      1.3466640406753356
+    ]
+  },
+  "theta_t": {
+    "mean": 0.25159183701562804,
+    "variance": 0.334692527085203,
+    "quantiles_025_50_975": [
+      -0.4663104030268845,
+      0.0808276803876981,
+      1.3466640406753356
+    ]
+  },
+  "teacher_noise": {
+    "mean": 0.560634086197005,
+    "variance": 1.236030079916732,
+    "quantiles_025_50_975": [
+      -0.9159155871911017,
+      0.3966493426574249,
+      2.394801213355176
+    ]
+  },
+  "feature_relationship": {
+    "replaced_columns": 4,
+    "effective_replacement_fraction": 0.5,
+    "expected_cross_moment": 0.5,
+    "cross_moment_analytic_se": 0.125,
+    "cross_moment_z": -1.3461018690783435,
+    "pearson": 0.3451204919898075,
+    "cross_moment": 0.33173726636520706,
+    "replaced": {
+      "pearson": -0.18625867921035721,
+      "cross_moment": -0.24262473095288725
+    },
+    "retained": {
+      "pearson": 1.0,
+      "cross_moment": 0.9060992636833013
+    }
+  },
+  "teacher_relationship": {
+    "pearson": 1.0,
+    "cross_moment": 0.39799097953810136,
+    "expected": 1.0
+  },
+  "label_counts": {
+    "ys": {
+      "negative": 14,
+      "positive": 18
+    },
+    "yt": {
+      "negative": 8,
+      "positive": 8
+    },
+    "y_test": {
+      "negative": 251,
+      "positive": 261
+    },
+    "y_source_test": {
+      "negative": 127,
+      "positive": 129
+    }
+  },
+  "train_test": {
+    "latent_row_overlap": 0,
+    "shared_target_teacher_and_features": true,
+    "distinct_latent_rng_streams": true
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "elapsed_seconds": 28042.820537805557,
+  "sum_worker_wall_seconds": 109479.22159617173,
+  "results_bytes": 11643665704,
+  "remaining_compute_seconds": 15157.126969099045,
+  "controller_max_rss_bytes": 489455616
+}

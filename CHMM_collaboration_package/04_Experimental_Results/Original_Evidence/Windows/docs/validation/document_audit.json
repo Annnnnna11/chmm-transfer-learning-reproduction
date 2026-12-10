@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-10",
+  "pdf_hashes": [
+    {
+      "file": "PhysRevLett.134.177301.pdf",
+      "sha256": "77a8ce05de50ac863e5a248914b4b6ba7d878596d57458ef92545dde9437a838",
+      "verified": true
+    },
+    {
+      "file": "references/supplementary_material_1.pdf",
+      "sha256": "e658260331cfb7cf68f33dbf09e9a4200bf0e310120f8c7b80ae02c05ce67a01",
+      "verified": true
+    },
+    {
+      "file": "references/arxiv_2407.07168v1.pdf",
+      "sha256": "ea539b508124f969bb0e6e078d31666783c4a70f032c7798b4267971cb5251fc",
+      "verified": true
+    }
+  ],
+  "markdown_links": "all local links resolve",
+  "master_seed": 5003,
+  "obsolete_active_defaults": "none found",
+  "numerical_checks_passed": 31,
+  "user_decisions_archived_byte_for_byte": true,
+  "risk_decision_statuses": {
+    "R01": "Mitigated",
+    "R02": "Mitigated",
+    "R03": "Mitigated",
+    "R04": "Mitigated",
+    "R05": "Mitigated",
+    "R06": "Accepted + Deferred",
+    "R07": "Accepted",
+    "R08": "Mitigated",
+    "R09": "Mitigated",
+    "R10": "Accepted",
+    "R11": "Accepted",
+    "R12": "Mitigated",
+    "R13": "Accepted + Deferred"
+  },
+  "implementation_modules_documented": 14,
+  "markdown_documents": [
+    "AGENTS.md",
+    "docs/README.md",
+    "docs/acceptance_criteria.md",
+    "docs/config_specification.md",
+    "docs/dataset_specification.md",
+    "docs/experiment_parameters.md",
+    "docs/experiment_specification.md",
+    "docs/final_preparation_decisions.md",
+    "docs/formula_corrections.md",
+    "docs/formula_registry.md",
+    "docs/formula_to_algorithm.md",
+    "docs/preparation_decisions.md",
+    "docs/preparation_report.md",
+    "docs/progress.md",
+    "docs/research_decisions.md",
+    "docs/risks_and_open_questions.md",
+    "docs/validation/README.md",
+    "docs/version_differences.md"
+  ],
+  "scope": "preparation audit only"
+}

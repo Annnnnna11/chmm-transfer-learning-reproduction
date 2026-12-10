@@ -1,0 +1,234 @@
+{
+  "precision_inverse_and_determinant": {
+    "error": 8.881784197001252e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "erf_cross_replica_diagonal_mc_zscore": {
+    "error": 0.5585313527111707,
+    "tolerance": 5.0,
+    "passed": true
+  },
+  "erf_diagonal_comparison": {
+    "correct": 0.20949025899421056,
+    "incorrect_self_kernel": 0.4092049779174397,
+    "mc": 0.20992662841586293,
+    "mc_se": 0.0007812800830860935
+  },
+  "six_action_derivatives": {
+    "error": 3.3636704532824524e-11,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "eq66_counterexample": {
+    "derived_rhs": -0.6549474497474649,
+    "printed_rhs": -0.12034628058065872,
+    "difference": 0.5346011691668062
+  },
+  "test_loss_fictitious_temperature_derivative": {
+    "error": 2.048583525038339e-12,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "SM70_vs_predictive_bias_variance": {
+    "error": 8.881784197001252e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "source_action_derivatives": {
+    "error": 2.1534662941746774e-11,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "readout_norm_explicit_lambda_derivative": {
+    "error": 4.392086694338104e-11,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "quenched_source_n_to_zero_variance": {
+    "error": 3.427871764216661e-09,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "gamma_zero_cross_covariance": {
+    "error": 0.0,
+    "tolerance": 1e-15,
+    "passed": true
+  },
+  "gamma_infinity_weight_difference_variance": {
+    "error": 9.999999999996922e-13,
+    "tolerance": 1e-10,
+    "passed": true
+  },
+  "infinite_width_entropy_prior_solution": {
+    "error": 0.0,
+    "tolerance": 1e-15,
+    "passed": true
+  },
+  "CHMM_shapes_and_feature_extension": {
+    "error": 0.0,
+    "tolerance": 1e-15,
+    "passed": true
+  },
+  "ULA_stationary_variance_formula": {
+    "error": 4.801714581503802e-15,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "integer_replica_dense_block_algebra": {
+    "error": 3.552713678800501e-15,
+    "tolerance": 1e-11,
+    "passed": true
+  },
+  "replica_n_to_zero_data_action": {
+    "error": 3.4755670563768604e-12,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "network_energy_gradient_finite_difference": {
+    "error": 1.773651225889239e-10,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "small_source_saddle_residual": {
+    "error": 1.3322676295501878e-15,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "small_target_saddle_continuation_residual": {
+    "error": 4.4853010194856324e-14,
+    "tolerance": 1e-08,
+    "passed": true
+  },
+  "gamma_zero_saddle_source_decoupling": {
+    "error": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "small_saddle_roots": {
+    "source_q": 0.9924481931250029,
+    "source_b": -0.16032560781903538,
+    "target": [
+      {
+        "gamma": 0.0,
+        "residual": 4.4853010194856324e-14,
+        "iterations": 3,
+        "solution": [
+          1.065949442232941,
+          0.0,
+          0.0,
+          0.0423675524267961,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "gamma": 0.1,
+        "residual": 1.238158880978446e-16,
+        "iterations": 3,
+        "solution": [
+          1.0693396544428804,
+          0.0006314945546546949,
+          0.0038407500454199386,
+          0.03907694905202269,
+          -0.0005998802400081512,
+          -0.003484473739777672
+        ]
+      },
+      {
+        "gamma": 0.5,
+        "residual": 2.1337098754514727e-16,
+        "iterations": 3,
+        "solution": [
+          1.0771998861717984,
+          0.010038105344871966,
+          0.015474014802907188,
+          0.03162503170690529,
+          -0.009558349364078332,
+          -0.014058954382391582
+        ]
+      },
+      {
+        "gamma": 2.1,
+        "residual": 1.8735013540549517e-16,
+        "iterations": 3,
+        "solution": [
+          1.083388910684108,
+          0.04329754686105924,
+          0.03284165690321092,
+          0.02492736519379509,
+          -0.04335485477101293,
+          -0.030614970568209717
+        ]
+      }
+    ],
+    "scope": "one tiny instance; not global branch or RS stability validation"
+  },
+  "effective_prior_variance_mc_zscore": {
+    "error": 0.9927718678162715,
+    "tolerance": 5.0,
+    "passed": true
+  },
+  "effective_prior_endpoints_and_finite_coupling": {
+    "error": 9.999778782798785e-13,
+    "tolerance": 2e-12,
+    "passed": true
+  },
+  "frozen_readout_primal_dual": {
+    "error": 4.440892098500626e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "frozen_prediction_mean_mc_zscore": {
+    "error": 2.311869081458721,
+    "tolerance": 5.0,
+    "passed": true
+  },
+  "frozen_prediction_variance_mc_zscore": {
+    "error": 1.2306518742632604,
+    "tolerance": 5.0,
+    "passed": true
+  },
+  "frozen_test_loss_mc_zscore": {
+    "error": 0.8375527464191284,
+    "tolerance": 5.0,
+    "passed": true
+  },
+  "frozen_readout_norm_mc_zscore": {
+    "error": 1.097254634174078,
+    "tolerance": 5.0,
+    "passed": true
+  },
+  "frozen_Langevin_stationary_covariance_recurrence": {
+    "error": 1.550951207740514e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  "frozen_Langevin_step_bias_decreases": {
+    "error": 0.0,
+    "tolerance": 0.5,
+    "passed": true
+  },
+  "figure4_q_one_identical_teachers_and_labels": {
+    "error": 0.0,
+    "tolerance": 1e-15,
+    "passed": true
+  },
+  "figure4_teacher_noise_count": {
+    "error": 0.0,
+    "tolerance": 0.5,
+    "passed": true
+  },
+  "geometric_grids_endpoint_count_and_ratio": {
+    "error": 0.0,
+    "tolerance": 0.5,
+    "passed": true
+  },
+  "metadata": {
+    "seed": 5003,
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "scope": "small algebra checks only; no saddle branch/RS exactness or experimental reproduction claim"
+  }
+}

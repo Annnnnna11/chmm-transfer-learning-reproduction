@@ -1,0 +1,60 @@
+{
+  "started_unix": 1796906774.13169,
+  "compute_deadline": 1796919974.13169,
+  "report_deadline": 1796921174.13169,
+  "interval": 1000,
+  "checkpoint_interval": 10000,
+  "inputs": {
+    "configs/chmm_reference.json": "4e5a0f91d3189d7e4bb3182a81b6c239e874f46f7df50e3b645d32c6482fcb97",
+    "results/chmm/data/reference.npz": "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b",
+    "results/chmm/formal_rho01/theory.json": "b4853971a9871ea0c4c084165a3f5269c2c26c8990ea0d88060e8b4c052bb31f",
+    "results/chmm/formal_rho01/status.json": "13ec029154db0ed7828f20d325ddee93bbc36a324d4fa93aae0c9164046e3872",
+    "results/chmm/formal_rho01/source/chain_0/latest.npz": "43590abf91cd763e5880cf3bac47b3e6956f55323fb13f1b76eca708d42cda0e",
+    "results/chmm/formal_rho01/source/chain_1/latest.npz": "96c2d59fc4adca46cbefd36d4d8276efcd38ca1295c2f218ce219b3c1be7932c",
+    "results/chmm/formal_rho01/source/chain_2/latest.npz": "1e155d9dc5f29f4319f54aec057136a2507f5ee1119702adbc0d2ce871ac2e33",
+    "results/chmm/formal_rho01/source/chain_3/latest.npz": "9434acfa4e076c394db73229af18ac18439d3bccd925757a2f49d6e985711d7e",
+    "docs/formula_registry.md": "c0b30e8ad091f882fd53654580dd552f2abd09b7b7475ad45007f045dfb671ec",
+    "docs/acceptance_criteria.md": "d632ea8a7504c5e2ed86658e7c4ed2c3db902a8c467abc80c4484143d8392e23",
+    "results/chmm/small_scale/design.json": "de14512fb02ce7796d99208df48b7b3bd3531096185d389cadde23cb2377ae32",
+    "results/chmm/small_scale/B1/config.json": "f2f391a3ddbf3b40a1091fa6f988f4d24791c12af7cac05bb9aed7b9e2b546af",
+    "results/chmm/small_scale/B1/train_indices.json": "f145f662f9e00ebb611ba83079a9214ec2be44a1175e6b9ff4f7475bbbc2e064",
+    "results/chmm/small_scale/B1/theory.json": "1df6b5f5246a2d2a1f9c27aa25d843d54f359a62227b5469b3e788ef8494ea7d",
+    "results/chmm/small_scale/B1/theory_predictions.npz": "755f9832ce5c0dc2e7a700fa759361e02d11aa7f2eec377a1ffb0518a9d34f7e",
+    "results/chmm/small_scale/B1/chains/scratch_dt0.001_lane0.npz": "7e828edca25d81f335ec3fd5ef3c645ee1a869f0a41523dbecfd81ea54966a7b",
+    "results/chmm/small_scale/B1/chains/scratch_dt0.001_lane1.npz": "447a5785341c53a9d1ef5be1b8948704c659cd4426b8e50cdb562a13e24c98b3",
+    "results/chmm/small_scale/B1/chains/scratch_dt0.001_lane2.npz": "1cff5bbdc04080050f96f8ec018a84c14d0c00902e52e032b5accab9179d7646",
+    "results/chmm/small_scale/B1/chains/scratch_dt0.001_lane3.npz": "e331e01912daa7978da8548edd5e30fa65808bf9f7ef34f058509082cae20430",
+    "results/chmm/small_scale/B1/chains/scratch_dt0.002_lane0.npz": "477d42f7fea75e57b4b1bebbcb7bd2c08dfb20780bd9810eb2a53f6238379030",
+    "results/chmm/small_scale/B1/chains/scratch_dt0.002_lane1.npz": "a6783fdf3cf606a1ca84e192f9503c4aec00d93d8f991ba76018ae17f081700d",
+    "results/chmm/small_scale/B1/chains/scratch_dt0.002_lane2.npz": "0d6dbe7672ab91227939c1bb620a6cbb56e222950986a133bcddb83e6daa2dc8",
+    "results/chmm/small_scale/B1/chains/scratch_dt0.002_lane3.npz": "c7ebfd7b5e970cc12d20e97e2002deb463f9c192cbea2313528677a1f4f178d7",
+    "results/chmm/small_scale/B1/chains/source_dt0.001_lane0.npz": "d47088dc8a8632c6b5e10cc1d63ca7d309059c3d5714513fb878062f15fd379f",
+    "results/chmm/small_scale/B1/chains/source_dt0.001_lane1.npz": "dd9d31df0a2eb254365ac5ffd76bac461b02520fb985e0b9a14a8167080f7ed9",
+    "results/chmm/small_scale/B1/chains/source_dt0.001_lane2.npz": "097e875b2462eb0a2581d6c5a60a3048f5cedc3ec91db5e8cf085722f072bbe1",
+    "results/chmm/small_scale/B1/chains/source_dt0.001_lane3.npz": "88bd941a78a57b8555b980786233eed8c5c6e98aab3a2b142a3007d221eaf5e6",
+    "results/chmm/small_scale/B1/chains/source_dt0.002_lane0.npz": "353e6868ea6a2def91e400ee41b5ed751394fb650c9e524a6b90e9afecb7c1d6",
+    "results/chmm/small_scale/B1/chains/source_dt0.002_lane1.npz": "8db0cb8374794de0d918d1b14463db58fdbe65ade671ae4895972e8db96e01ee",
+    "results/chmm/small_scale/B1/chains/source_dt0.002_lane2.npz": "11303848a3cb4703580fe4b111d7195bf328f3c82bb54b6b00eb0759b9a22d80",
+    "results/chmm/small_scale/B1/chains/source_dt0.002_lane3.npz": "ee81989e315d926f7ce0bcf187c94bd2b7c6e754343789451737969e7d7fc59e"
+  },
+  "workers": 4,
+  "design": {
+    "initial_burn_physical": 100,
+    "burn_limit_physical": 1000,
+    "burn_rule": "Keep the initial cutoff unless the staged rule advances it after sustained drift; retain records.",
+    "condition_steps": [
+      0.001,
+      0.0005
+    ],
+    "sources": [
+      0,
+      1,
+      2,
+      3,
+      0
+    ],
+    "source_pick": "One draw nearest the midpoint of each equal physical-time stratum; chain 0 uses separate first/last quartiles.",
+    "step_bias": "Two-sided 95% combined-MCSE interval wholly within 1% of the fine mean; same physical window.",
+    "early_stop": "After assessing trajectories and throughput, stop when defensible marginal progress is unlikely in remaining time."
+  }
+}

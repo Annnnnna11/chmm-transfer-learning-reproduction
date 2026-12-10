@@ -1,0 +1,19 @@
+{
+  "scan_seconds": 194.6587131999986,
+  "workers": 4,
+  "cases_executed": [
+    "baseline",
+    "width_250",
+    "width_1000",
+    "width_2000",
+    "s1_0.5",
+    "s1_2",
+    "s2_0.5",
+    "s2_2",
+    "t1_0.5",
+    "t1_2",
+    "t2_0.5",
+    "t2_2"
+  ],
+  "worker_failures": {}
+}

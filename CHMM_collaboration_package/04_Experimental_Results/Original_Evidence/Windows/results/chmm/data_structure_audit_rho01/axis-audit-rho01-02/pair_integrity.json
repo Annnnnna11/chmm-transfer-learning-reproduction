@@ -1,0 +1,36 @@
+{
+  "column_bundle": "results\\chmm\\data_structure_audit_rho01\\axis-audit-rho01-02\\column_data.npz",
+  "column_sha256": "77dbe8cc7484b836e8008d2e946c2d370c98ec8c2b5ed9dace429b7c830f2ee3",
+  "row_target_file": "row_target_data.npz",
+  "row_sha256": "a3246cb03c46c87efbf87b0cbf533f16741f3e7a8f1ca60be99ee6b151967e20",
+  "identical_fields": [
+    "fs",
+    "feature_noise",
+    "theta_s",
+    "theta_t",
+    "teacher_noise",
+    "cs",
+    "ct",
+    "ctest",
+    "c_source_test",
+    "xs",
+    "x_source_test",
+    "ys",
+    "yt",
+    "y_test",
+    "y_source_test"
+  ],
+  "target_label_counts": {
+    "train_positive": 102,
+    "test_positive": 4962
+  },
+  "feature_cross_moment": {
+    "column": 0.9023821777398876,
+    "row": 0.9006132269060977
+  },
+  "feature_variance": {
+    "column": 1.0015945672449214,
+    "row": 0.9987788499504064
+  },
+  "relative_teacher_energy_in_replaced_latents_column": 0.115615179862031
+}

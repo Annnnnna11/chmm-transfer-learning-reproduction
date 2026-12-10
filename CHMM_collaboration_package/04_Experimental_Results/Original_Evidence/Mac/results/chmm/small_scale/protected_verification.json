@@ -1,0 +1,13 @@
+{
+  "matched": true,
+  "sha256": {
+    "configs/chmm_reference.json": "4e5a0f91d3189d7e4bb3182a81b6c239e874f46f7df50e3b645d32c6482fcb97",
+    "results/chmm/data/reference.npz": "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b",
+    "results/chmm/formal_rho01/theory.json": "b4853971a9871ea0c4c084165a3f5269c2c26c8990ea0d88060e8b4c052bb31f",
+    "results/chmm/formal_rho01/status.json": "13ec029154db0ed7828f20d325ddee93bbc36a324d4fa93aae0c9164046e3872",
+    "results/chmm/formal_rho01/source/chain_0/latest.npz": "43590abf91cd763e5880cf3bac47b3e6956f55323fb13f1b76eca708d42cda0e",
+    "results/chmm/formal_rho01/source/chain_1/latest.npz": "96c2d59fc4adca46cbefd36d4d8276efcd38ca1295c2f218ce219b3c1be7932c",
+    "results/chmm/formal_rho01/source/chain_2/latest.npz": "1e155d9dc5f29f4319f54aec057136a2507f5ee1119702adbc0d2ce871ac2e33",
+    "results/chmm/formal_rho01/source/chain_3/latest.npz": "9434acfa4e076c394db73229af18ac18439d3bccd925757a2f49d6e985711d7e"
+  }
+}

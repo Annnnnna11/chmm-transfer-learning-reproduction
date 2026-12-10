@@ -1,0 +1,2 @@
+tag,F27_loss,Langevin_loss,F27_norm,Langevin_norm,loss_nominal_mcse,norm_nominal_mcse,exact_euler_test_loss_bias,exact_euler_readout_bias,predictive_mean_rmse,predictive_variance_rmse,validated
+auxiliary,0.659138559673287,0.6597520840885409,1.3450248036381987,1.3483620141835213,0.0009599468293166614,0.003404806572374774,8.080184779925055e-07,5.00010660944733e-06,0.015884616360477763,0.007806875431779533,True

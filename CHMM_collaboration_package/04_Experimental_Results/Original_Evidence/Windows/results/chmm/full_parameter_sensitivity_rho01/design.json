@@ -1,0 +1,429 @@
+{
+  "reference": "results\\chmm\\data\\reference.npz",
+  "data_sha256": "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b",
+  "config_sha256": "4e5a0f91d3189d7e4bb3182a81b6c239e874f46f7df50e3b645d32c6482fcb97",
+  "theory_sha256": "38fd4dc137886b51fbbd8b36b42ef0deadcac7f5e398ef2f02e38c4f39f86a63",
+  "master_seed": 5003,
+  "grid": [
+    0,
+    1,
+    2,
+    5,
+    10,
+    "freeze"
+  ],
+  "configurations": {
+    "baseline": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "width_250": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 250,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "width_1000": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 1000,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "width_2000": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 2000,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "s1_0.5": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 0.5,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "s1_2": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 2,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "s2_0.5": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 0.5
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "s2_2": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 2
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "t1_0.5": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 0.5,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "t1_2": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 2,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "t2_0.5": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 0.5
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "t2_2": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 2
+      },
+      "couplings": [
+        0,
+        1,
+        2,
+        5,
+        10,
+        "freeze"
+      ],
+      "source_configurations": 10
+    }
+  },
+  "tolerance": 1e-08,
+  "tight_tolerance": 1e-10,
+  "analysis": "regular single-factor scan with source and uncoupled-target root cache",
+  "elapsed_time_definition": "seconds measured in this environment"
+}

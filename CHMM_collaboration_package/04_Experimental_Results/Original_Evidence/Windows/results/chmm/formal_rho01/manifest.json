@@ -1,0 +1,117 @@
+{
+  "identity": {
+    "data_sha256": "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b",
+    "config_sha256": "4e5a0f91d3189d7e4bb3182a81b6c239e874f46f7df50e3b645d32c6482fcb97",
+    "formula_sha256": "c0b30e8ad091f882fd53654580dd552f2abd09b7b7475ad45007f045dfb671ec",
+    "requirements_sha256": "e1595522d0240747420befe18e8911718a0aaa43619414c6cf6da4eab0cc62c7",
+    "budget": {
+      "started_unix": 1796851852.841721,
+      "compute_deadline_unix": 1796895052.841721,
+      "report_deadline_unix": 1796898652.841721,
+      "gate1_planning_hours": 3.5
+    },
+    "config": {
+      "scope": "reference",
+      "data": {
+        "instance": "reference-0",
+        "ps": 800,
+        "pt": 200,
+        "test": 10000,
+        "n0": 500,
+        "latent": 300,
+        "rho": 0.1,
+        "eta_feature": 1.0,
+        "q_teacher": 1.0
+      },
+      "width": 500,
+      "source": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "target": {
+        "temperature": 0.01,
+        "hidden": 1.0,
+        "readout": 1.0
+      },
+      "couplings": [
+        0,
+        1,
+        "freeze"
+      ],
+      "source_configurations": 10
+    },
+    "source_selection": "round-robin over independently seeded within-chain strata",
+    "ten_order": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1
+    ],
+    "five_subset": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "diagnostic_window": "common equal scheduled suffix; rank/folded split compares early and late",
+    "burn_adaptation": "start 100000; every 50k physical-equivalent steps, after drift in at least two metrics, discard the earlier half progressively, up to 1000000 physical-equivalent steps",
+    "step_bias_rule": "pass existing tolerance plus two-sided 95% error interval confined to 1% relative scale",
+    "prior_code_sha256": {
+      "theory.py": "38fd4dc137886b51fbbd8b36b42ef0deadcac7f5e398ef2f02e38c4f39f86a63",
+      "formal_chains.py": "75d75b1735680a232f32df4b3f178f564bdcc7821677ca9bc26087bc4ddbc846",
+      "diagnostics.py": "e904bd996905f22afd82f83b8b08cf9ca9fc1797c6806e10e7453cfe993b36c9",
+      "model.py": "9e377643c1d470be4c7741501fc30fdebeb5c01ccb9197b6ccc869ae7a658587",
+      "sampling.py": "071ed0a8f2edbd4ff766384bd8c0ae00e83c12e8c051252f504b466291f63625"
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "dependencies": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2"
+    },
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "cpu_threads_visible": 10,
+    "blas": {
+      "name": "accelerate",
+      "found": true,
+      "version": "unknown",
+      "detection method": "system",
+      "include directory": "unknown",
+      "lib directory": "unknown",
+      "openblas configuration": "unknown",
+      "pc file directory": "unknown"
+    },
+    "execution_device": "CPU",
+    "gpu_used": false,
+    "thread_settings": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "git_commit": "2f5ac6b500df229ceb74cdd3fdd0112794444b06",
+    "code_files": {
+      "__init__.py": "09a9ec948030da2671bcfa5c3075fa75708bc973e560c57a02b4203a70e83613",
+      "__main__.py": "8c29784fc6997a160124211150fa2c50c377fe080e293e11adc0ed8156a7f956",
+      "config.py": "88b70044e257f62f21ac4e6799ef976da9fe5162960647d12d2e8eccc22d93dc",
+      "data.py": "62f6da682061213598347eb4d2dfae4e272d370c2d46bea9c39b17135c7fc51a",
+      "diagnostics.py": "e904bd996905f22afd82f83b8b08cf9ca9fc1797c6806e10e7453cfe993b36c9",
+      "experiments.py": "9b7f8f91d5fa48aff92159cca5956d3e2e0906b2b0d9b6171b1f14a7df0f7e5e",
+      "formal.py": "83afc1935544f66c47320e9c1fad1a223a091c87e978a9fefa8959e1d4e27454",
+      "formal_chains.py": "75d75b1735680a232f32df4b3f178f564bdcc7821677ca9bc26087bc4ddbc846",
+      "model.py": "9e377643c1d470be4c7741501fc30fdebeb5c01ccb9197b6ccc869ae7a658587",
+      "plots.py": "373b1635746d161976c6197f1699741bef2d67668432aef4418dad57005c8290",
+      "sampling.py": "071ed0a8f2edbd4ff766384bd8c0ae00e83c12e8c051252f504b466291f63625",
+      "theory.py": "38fd4dc137886b51fbbd8b36b42ef0deadcac7f5e398ef2f02e38c4f39f86a63"
+    }
+  }
+}

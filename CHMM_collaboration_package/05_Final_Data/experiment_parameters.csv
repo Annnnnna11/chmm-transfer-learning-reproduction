@@ -1,0 +1,79 @@
+﻿experiment,source_file,instance,ps,pt,test,n0,latent,rho,eta_feature,q_teacher,width,alpha_s,alpha_t,seed,source_temperature,target_temperature,source_hidden_precision,source_readout_precision,target_hidden_precision,target_readout_precision,dt,dt_scope,case,lambda_s1,lambda_s2,lambda_t1,lambda_t2,gamma
+chmm_reference,configs/chmm_reference.json,reference-0,800,200,10000,500,300,0.1,1.0,1.0,500,1.6,0.4,5003,0.01,0.01,1.0,1.0,1.0,1.0,0.001,main Euler step; half-step diagnostics recorded separately,NA,NA,NA,NA,NA,NA
+chmm_diagnostic,configs/chmm_diagnostic.json,diagnostic-0,32,16,512,12,8,0.5,1.0,1.0,16,2.0,1.0,5003,0.01,0.01,1.0,1.0,1.0,1.0,0.001,main Euler step; half-step diagnostics recorded separately,NA,NA,NA,NA,NA,NA
+B2,results/chmm/small_scale/B2/config.json,reference-0,100,25,10000,500,300,0.1,1.0,1.0,250,0.4,0.1,5003,0.01,0.01,1.0,1.0,1.0,1.0,0.001,main Euler step; half-step diagnostics recorded separately,NA,NA,NA,NA,NA,NA
+A2,results/chmm/small_scale/A2/config.json,reference-0,400,100,10000,500,300,0.1,1.0,1.0,250,1.6,0.4,5003,0.01,0.01,1.0,1.0,1.0,1.0,0.001,main Euler step; half-step diagnostics recorded separately,NA,NA,NA,NA,NA,NA
+B1,results/chmm/small_scale/B1/config.json,reference-0,40,10,10000,500,300,0.1,1.0,1.0,100,0.4,0.1,5003,0.01,0.01,1.0,1.0,1.0,1.0,0.001,main Euler step; half-step diagnostics recorded separately,NA,NA,NA,NA,NA,NA
+A1,results/chmm/small_scale/A1/config.json,reference-0,160,40,10000,500,300,0.1,1.0,1.0,100,1.6,0.4,5003,0.01,0.01,1.0,1.0,1.0,1.0,0.001,main Euler step; half-step diagnostics recorded separately,NA,NA,NA,NA,NA,NA
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,baseline,1.0,1.0,1.0,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,baseline,1.0,1.0,1.0,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,baseline,1.0,1.0,1.0,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,baseline,1.0,1.0,1.0,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,baseline,1.0,1.0,1.0,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,baseline,1.0,1.0,1.0,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,250,3.2,0.8,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_250,1.0,1.0,1.0,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,250,3.2,0.8,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_250,1.0,1.0,1.0,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,250,3.2,0.8,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_250,1.0,1.0,1.0,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,250,3.2,0.8,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_250,1.0,1.0,1.0,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,250,3.2,0.8,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_250,1.0,1.0,1.0,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,250,3.2,0.8,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_250,1.0,1.0,1.0,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,1000,0.8,0.2,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_1000,1.0,1.0,1.0,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,1000,0.8,0.2,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_1000,1.0,1.0,1.0,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,1000,0.8,0.2,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_1000,1.0,1.0,1.0,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,1000,0.8,0.2,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_1000,1.0,1.0,1.0,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,1000,0.8,0.2,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_1000,1.0,1.0,1.0,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,1000,0.8,0.2,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_1000,1.0,1.0,1.0,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,2000,0.4,0.1,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_2000,1.0,1.0,1.0,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,2000,0.4,0.1,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_2000,1.0,1.0,1.0,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,2000,0.4,0.1,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_2000,1.0,1.0,1.0,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,2000,0.4,0.1,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_2000,1.0,1.0,1.0,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,2000,0.4,0.1,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_2000,1.0,1.0,1.0,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,2000,0.4,0.1,5003,NA,NA,NA,NA,NA,NA,NA,NA,width_2000,1.0,1.0,1.0,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_0.5,0.5,1.0,1.0,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_0.5,0.5,1.0,1.0,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_0.5,0.5,1.0,1.0,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_0.5,0.5,1.0,1.0,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_0.5,0.5,1.0,1.0,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_0.5,0.5,1.0,1.0,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_2,2,1.0,1.0,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_2,2,1.0,1.0,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_2,2,1.0,1.0,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_2,2,1.0,1.0,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_2,2,1.0,1.0,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s1_2,2,1.0,1.0,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_0.5,1.0,0.5,1.0,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_0.5,1.0,0.5,1.0,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_0.5,1.0,0.5,1.0,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_0.5,1.0,0.5,1.0,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_0.5,1.0,0.5,1.0,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_0.5,1.0,0.5,1.0,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_2,1.0,2,1.0,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_2,1.0,2,1.0,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_2,1.0,2,1.0,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_2,1.0,2,1.0,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_2,1.0,2,1.0,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,s2_2,1.0,2,1.0,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_0.5,1.0,1.0,0.5,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_0.5,1.0,1.0,0.5,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_0.5,1.0,1.0,0.5,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_0.5,1.0,1.0,0.5,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_0.5,1.0,1.0,0.5,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_0.5,1.0,1.0,0.5,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_2,1.0,1.0,2,1.0,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_2,1.0,1.0,2,1.0,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_2,1.0,1.0,2,1.0,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_2,1.0,1.0,2,1.0,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_2,1.0,1.0,2,1.0,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t1_2,1.0,1.0,2,1.0,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_0.5,1.0,1.0,1.0,0.5,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_0.5,1.0,1.0,1.0,0.5,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_0.5,1.0,1.0,1.0,0.5,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_0.5,1.0,1.0,1.0,0.5,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_0.5,1.0,1.0,1.0,0.5,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_0.5,1.0,1.0,1.0,0.5,freeze
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_2,1.0,1.0,1.0,2,0
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_2,1.0,1.0,1.0,2,1
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_2,1.0,1.0,1.0,2,2
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_2,1.0,1.0,1.0,2,5
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_2,1.0,1.0,1.0,2,10
+Windows theory point,results/chmm/full_parameter_sensitivity_rho01/theory_points.csv,NA,NA,NA,NA,NA,NA,NA,NA,NA,500,1.6,0.4,5003,NA,NA,NA,NA,NA,NA,NA,NA,t2_2,1.0,1.0,1.0,2,freeze

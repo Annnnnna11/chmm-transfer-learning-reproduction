@@ -1,0 +1,53 @@
+{
+  "label": "Diagnostic only, unaccepted source endpoint",
+  "point": "source_dt0.001_lane0",
+  "exact_loss": 0.6111592052246744,
+  "exact_norm": 1.345530887570954,
+  "lambda_max": 1.0506157623499432,
+  "cases": [
+    {
+      "dt": 0.001,
+      "stable": true,
+      "test_loss_bias": 6.580987230952434e-07,
+      "replicas": 512,
+      "readout_mean_sq_bias": 5.000094039082463e-06,
+      "path_error": 1.4051260155412137e-15,
+      "empirical": [
+        {
+          "empirical_mean": 0.6102027137519485,
+          "exact_em_mean": 0.6111598633233974,
+          "independent_replica_mcse": 0.0012245657772695178,
+          "difference_in_mcse": -0.7816236491462297
+        },
+        {
+          "empirical_mean": 1.348204266151674,
+          "exact_em_mean": 1.345535887664993,
+          "independent_replica_mcse": 0.006357839207605539,
+          "difference_in_mcse": 0.41969895738932234
+        }
+      ]
+    },
+    {
+      "dt": 0.002,
+      "stable": true,
+      "test_loss_bias": 1.3164042880309596e-06,
+      "replicas": 512,
+      "readout_mean_sq_bias": 1.0000376232217473e-05,
+      "path_error": 1.304512053934559e-15,
+      "empirical": [
+        {
+          "empirical_mean": 0.6101823992111989,
+          "exact_em_mean": 0.6111605216289624,
+          "independent_replica_mcse": 0.0012256469575913052,
+          "difference_in_mcse": -0.7980458089544521
+        },
+        {
+          "empirical_mean": 1.3482829440601132,
+          "exact_em_mean": 1.3455408879471862,
+          "independent_replica_mcse": 0.006352104103498476,
+          "difference_in_mcse": 0.4316768220811719
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "max_steps": {
+    "source": 2000000,
+    "scratch": 2000000
+  },
+  "decided_utc": "2026-12-10T13:26:41.993308+00:00",
+  "evidence": [
+    "orthogonal_dynamics.json",
+    "source/diagnostic_001500000_burn000100000.json",
+    "scratch/diagnostic_001000000_burn000100000.json"
+  ],
+  "reason": "Source at 1.5M has test bulk ESS 17.7 and hidden norm bulk ESS 59.4. The observed hidden norm physical IAT near 93 matches the exactly identifiable prior-only quadratic block IAT near 100. At this scale four-chain ESS 400 would require roughly 10M coarse and 20M fine updates per chain for the orthogonal block alone as a planning reference; observed per-update costs make that representative effort exceed the entire compute budget for a single group. This is not a convergence-time extrapolation for full-network observables. Finish prespecified 2M checkpoints for both groups, preserve any gate that actually passes, and prioritize recorded half-step/conditional/F27 diagnostic evaluation."
+}
