@@ -16,4 +16,6 @@ Mac 快照位于 `archives/mac/`，内部保持原 Python 模块、配置、实�
 
 只运行轻量单元测试、文件完整性检查和从存档数据重绘。没有重跑研究模拟或理论扫参。现有根目录测试 17 项通过，Mac 归档测试 21 项通过。逐个核验预测比较表、标量轨迹和来源 SHA-256，并使用公开数据重绘最终实验及 A/B/C 对照图。归档重绘的 19 张图逐像素一致。核验 355,509 行标量记录与来源 checkpoint 一致。标准 Markdown 相对链接检查通过。上传清单记录新增与更新文件的 SHA-256，清单自身的校验栏留空。[完整核验结果](archive_validation.json) · [归档链接修订记录](documentation_link_audit.json)
 
-GitHub 状态见本分支的提交与 Pull Request。
+## GitHub 交接
+
+Mac 数据与代码归档提交为 `f5472201d4c088bad573668e0a1a4e6a127fbaca`。归档分支已推送，等待在 [草稿 PR #2](https://github.com/Annnnnna11/chmm-transfer-learning-reproduction/pull/2) 审阅。后续文档提交记录此链接并更新上传清单。
