@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "tests_run": 21,
+  "failures": 0,
+  "errors": 0,
+  "log": "test_column_replacement_endpoints_and_teacher (test_data.DataTests.test_column_replacement_endpoints_and_teacher) ... ok\ntest_reference_config_and_random_streams (test_data.DataTests.test_reference_config_and_random_streams) ... ok\ntest_saved_instance_and_statistics (test_data.DataTests.test_saved_instance_and_statistics) ... ok\ntest_independent_shifted_and_autocorrelated_chains (test_diagnostics.DiagnosticTests.test_independent_shifted_and_autocorrelated_chains) ... ok\ntest_separate_source_sd_and_conditional_mcse (test_diagnostics.DiagnosticTests.test_separate_source_sd_and_conditional_mcse) ... ok\ntest_checkpoint_shards_resume_exactly_and_deadline_stops (test_formal.FormalRunTests.test_checkpoint_shards_resume_exactly_and_deadline_stops) ... ok\ntest_gate_two_never_starts_on_failed_gate_one (test_formal.FormalRunTests.test_gate_two_never_starts_on_failed_gate_one) ... ok\ntest_budget_keeps_history_and_requires_timezone (test_migration_serialization.MigrationTests.test_budget_keeps_history_and_requires_timezone) ... ok\ntest_numpy_values_keep_native_json_types (test_migration_serialization.MigrationTests.test_numpy_values_keep_native_json_types) ... ok\ntest_budget_extension_matches_uninterrupted (test_model.ModelTests.test_budget_extension_matches_uninterrupted) ... ok\ntest_checkpoint_restores_weights_samples_and_rng (test_model.ModelTests.test_checkpoint_restores_weights_samples_and_rng) ... ok\ntest_data_prior_coupling_and_combined_gradients (test_model.ModelTests.test_data_prior_coupling_and_combined_gradients) ... ok\ntest_frozen_f27_dual_and_update (test_model.ModelTests.test_frozen_f27_dual_and_update) ... ok\ntest_actual_b1_projection_and_gradient (test_orthogonal_ou.OrthogonalOUTests.test_actual_b1_projection_and_gradient) ... ok\ntest_all_methods_checkpoint_replay (test_orthogonal_ou.OrthogonalOUTests.test_all_methods_checkpoint_replay) ... ok\ntest_conditional_exact_refresh (test_orthogonal_ou.OrthogonalOUTests.test_conditional_exact_refresh) ... ok\ntest_exact_ou_joint_gaussian (test_orthogonal_ou.OrthogonalOUTests.test_exact_ou_joint_gaussian) ... ok\ntest_decoupling_freeze_and_continuation (test_theory.TheoryTests.test_decoupling_freeze_and_continuation) ... ok\ntest_gram_kernel_and_replica_limits (test_theory.TheoryTests.test_gram_kernel_and_replica_limits) ... ok\ntest_sm70_full_block_and_batched_observables (test_theory.TheoryTests.test_sm70_full_block_and_batched_observables) ... ok\ntest_source_and_transfer_action_derivatives (test_theory.TheoryTests.test_source_and_transfer_action_derivatives) ... ok\n\n----------------------------------------------------------------------\nRan 21 tests in 11.075s\n\nOK\n",
+  "analytic_gaussian": {
+    "0": {
+      "expected_mean": [
+        0.0,
+        0.0
+      ],
+      "expected_variance": 1.0,
+      "expected_lag1": 0.9999900000499998,
+      "ou_mean": [
+        0.004017349004797416,
+        0.004107210991655399
+      ],
+      "ou_cov": [
+        [
+          0.9921561134327362,
+          0.002358090391213043
+        ],
+        [
+          0.002358090391213043,
+          1.0123370273824372
+        ]
+      ],
+      "refresh_mean": [
+        -0.005727177302052112,
+        -0.0010662837756060385
+      ],
+      "refresh_cov": [
+        [
+          1.009810511203343,
+          0.006716536573696678
+        ],
+        [
+          0.006716536573696678,
+          1.0014530474463523
+        ]
+      ],
+      "ou_empirical_lag1": [
+        0.9999899691490262,
+        0.9999901758995939
+      ],
+      "refresh_empirical_cross_correlation": [
+        -0.0019442449524145569,
+        0.0023660531233500167
+      ]
+    },
+    "1": {
+      "expected_mean": [
+        1.5,
+        2.0
+      ],
+      "expected_variance": 0.5,
+      "expected_lag1": 0.9999800001999987,
+      "ou_mean": [
+        1.4985658044984531,
+        2.001530904438838
+      ],
+      "ou_cov": [
+        [
+          0.49818360914234183,
+          0.0024096551821701107
+        ],
+        [
+          0.0024096551821701107,
+          0.49943077077066755
+        ]
+      ],
+      "refresh_mean": [
+        1.5004451769294107,
+        1.998507326840522
+      ],
+      "refresh_cov": [
+        [
+          0.49746107407502926,
+          -0.0015500120322667207
+        ],
+        [
+          -0.0015500120322667207,
+          0.49913130844562364
+        ]
+      ],
+      "ou_empirical_lag1": [
+        0.9999799121213333,
+        0.999980029476728
+      ],
+      "refresh_empirical_cross_correlation": [
+        0.002024540621736385,
+        -0.014183260997517726
+      ]
+    }
+  }
+}

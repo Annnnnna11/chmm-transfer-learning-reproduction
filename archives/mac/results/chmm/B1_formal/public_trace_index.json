@@ -1,0 +1,458 @@
+[
+  {
+    "key": "trace_000",
+    "source": "auxiliary_freeze/chain_0/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 40001,
+    "sha256_source": "8918c29d10a646f2dc26e0e150022e56ce92b18666800a0eb3f19328166a031b",
+    "step": 40000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_001",
+    "source": "auxiliary_freeze/chain_1/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 40001,
+    "sha256_source": "a8be4afe8c0b4dee46b450bf1f93b547c550abf14b5067c6ba03bf8be16d245b",
+    "step": 40000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_002",
+    "source": "auxiliary_freeze/chain_2/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 40001,
+    "sha256_source": "1fd9c3b0f708c4f1291af6413d42bc4a5dfd931f9d75fa27b76b76f6f9051992",
+    "step": 40000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_003",
+    "source": "auxiliary_freeze/chain_3/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 40001,
+    "sha256_source": "9211b9b71322120f82f2feb5607fee73d0896055296913bed60af07ad7e11449",
+    "step": 40000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_004",
+    "source": "auxiliary_gamma1/chain_0/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 401,
+    "sha256_source": "fc5c9af49a381744ee9cdbb616be148d645af29748a0bf7d550ca7df79e37b01",
+    "step": 400000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_005",
+    "source": "auxiliary_gamma1/chain_1/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 401,
+    "sha256_source": "61ab60816a6f0b0a355afda0017734122d045f948b8c8f2afc0939be51b1972d",
+    "step": 400000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_006",
+    "source": "auxiliary_gamma1/chain_2/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 401,
+    "sha256_source": "d4233adb8e986520575f7e8dc60d1037e5593c0771198bf6ad10809ec1daa2a7",
+    "step": 400000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_007",
+    "source": "auxiliary_gamma1/chain_3/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 401,
+    "sha256_source": "fec403cf78f44cae3022a01044bb32802a47ee4ae229f89dcac73a100d939f38",
+    "step": 400000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_008",
+    "source": "auxiliary_gamma1_half/chain_0/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 801,
+    "sha256_source": "3c78b27599f2561f0387ff92262e287ee46397f8f73a319b8b4564b63e75b53a",
+    "step": 800000,
+    "dt": 0.0005
+  },
+  {
+    "key": "trace_009",
+    "source": "auxiliary_gamma1_half/chain_1/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 801,
+    "sha256_source": "e738cc9cc826da730002a64f575dc384af48641397cd7fb6b42eab29284c28f1",
+    "step": 800000,
+    "dt": 0.0005
+  },
+  {
+    "key": "trace_010",
+    "source": "auxiliary_gamma1_half/chain_2/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 801,
+    "sha256_source": "18e2c35537be3abc45a6b59e1274444413117b6785a551390944bbe9c5ca36cd",
+    "step": 800000,
+    "dt": 0.0005
+  },
+  {
+    "key": "trace_011",
+    "source": "auxiliary_gamma1_half/chain_3/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 801,
+    "sha256_source": "615bf1df6eaf86c4ee38b38dc27ff0dde56ef378830382096f6b02b17e4d5d00",
+    "step": 800000,
+    "dt": 0.0005
+  },
+  {
+    "key": "trace_012",
+    "source": "scratch/chain_0/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 2001,
+    "sha256_source": "5958a0d4da4a5c81ef3a99f2c85b6bbbc83ac8e3f949afea521244b7199b0108",
+    "step": 2000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_013",
+    "source": "scratch/chain_1/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 2001,
+    "sha256_source": "eeb932ef43c51e14a4b7a41be0d74de7717e5fe077da424c1b3936808bc71590",
+    "step": 2000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_014",
+    "source": "scratch/chain_2/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 2001,
+    "sha256_source": "a0d9cd1a5e3e51ea38b4ae1c8f8466833a4107937ce532e2fc1e7490aec2e597",
+    "step": 2000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_015",
+    "source": "scratch/chain_3/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 2001,
+    "sha256_source": "55073c6af894a105ab6b159bd1545c0c63138301accc0abf7f338725d49e4d63",
+    "step": 2000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_016",
+    "source": "source/chain_0/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 2001,
+    "sha256_source": "65de515636268f2e57bffe3fcf551128d01b9c72651875199ce5b658868467de",
+    "step": 2000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_017",
+    "source": "source/chain_1/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 2001,
+    "sha256_source": "534337b4dcd30092d5225cee7e3774224ccd3eef936eba7aa0e8afb06a33f9af",
+    "step": 2000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_018",
+    "source": "source/chain_2/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 2001,
+    "sha256_source": "5f36965bb33d06e6d3b0d58506c3f8317e1d0e51f863853651a4a60aac502e0f",
+    "step": 2000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_019",
+    "source": "source/chain_3/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 2001,
+    "sha256_source": "7534beb9ecacebe75eafaa2b0fbe4a835735e79c448584af85bb9500ddf2e372",
+    "step": 2000000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_020",
+    "source": "source_half/chain_0/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 1001,
+    "sha256_source": "05349f66aa7deb10861fbbb08de83006b9a2fc7878babc668eda58619ac9b8f8",
+    "step": 1000000,
+    "dt": 0.0005
+  },
+  {
+    "key": "trace_021",
+    "source": "source_half/chain_1/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 1001,
+    "sha256_source": "ab1485e45698cf99cdd4714a0c65c96bbdd9d0cba12e1fa1a5f7a1f23a636db9",
+    "step": 1000000,
+    "dt": 0.0005
+  },
+  {
+    "key": "trace_022",
+    "source": "source_half/chain_2/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 1001,
+    "sha256_source": "70166f834b947e3538042cce096808d2b9ff7d0e3e511b579624c672d7dcd2a4",
+    "step": 1000000,
+    "dt": 0.0005
+  },
+  {
+    "key": "trace_023",
+    "source": "source_half/chain_3/latest.npz",
+    "columns": [
+      "step",
+      "seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "source_distance_sq"
+    ],
+    "rows": 1001,
+    "sha256_source": "60425ee811b223144229f1c8d76cc2e232856155d84aa9fa371acb425321966a",
+    "step": 1000000,
+    "dt": 0.0005
+  }
+]

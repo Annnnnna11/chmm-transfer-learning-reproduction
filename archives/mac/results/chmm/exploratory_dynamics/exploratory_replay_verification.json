@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "recorded_observables": 8,
+  "rows": [
+    {
+      "condition": "dt001",
+      "lane": "checkpoint0",
+      "replayed_steps": 100,
+      "observations": 5,
+      "max_abs_difference": 0.0
+    },
+    {
+      "condition": "dt005",
+      "lane": "fresh",
+      "replayed_steps": 100,
+      "observations": 5,
+      "max_abs_difference": 0.0
+    },
+    {
+      "condition": "t010",
+      "lane": "checkpoint1",
+      "replayed_steps": 100,
+      "observations": 5,
+      "max_abs_difference": 0.0
+    }
+  ]
+}

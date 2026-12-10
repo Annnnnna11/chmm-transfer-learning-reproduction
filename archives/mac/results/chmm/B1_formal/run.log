@@ -1,0 +1,34 @@
+{"group": "source", "end": 200000, "burn": 100000, "accepted": false, "test": {"rhat": 1.5717987570623042, "bulk_ess": 6.910595010578973, "mcse": 0.018681499880595424}, "seconds": 78.81420037499629}
+{"group": "scratch", "end": 200000, "burn": 100000, "accepted": false, "test": {"rhat": 1.3935092458375695, "bulk_ess": 8.831872594830626, "mcse": 0.007740433222707085}, "seconds": 84.1313314170111}
+{"group": "source", "end": 250000, "burn": 100000, "accepted": false, "test": {"rhat": 1.479135468555333, "bulk_ess": 7.970807881641981, "mcse": 0.018632292972289823}, "seconds": 19.558825250016525}
+{"group": "scratch", "end": 250000, "burn": 100000, "accepted": false, "test": {"rhat": 1.3984440681756893, "bulk_ess": 8.814164062373806, "mcse": 0.009494875089685481}, "seconds": 19.681473542004824}
+{"group": "source", "end": 300000, "burn": 100000, "accepted": false, "test": {"rhat": 1.6668457320582004, "bulk_ess": 6.841434796706586, "mcse": 0.020711066243994266}, "seconds": 22.264085125003476}
+{"group": "scratch", "end": 300000, "burn": 100000, "accepted": false, "test": {"rhat": 1.2714127453013748, "bulk_ess": 11.241998425769387, "mcse": 0.008087348478206604}, "seconds": 20.752024333982263}
+{"group": "source", "end": 400000, "burn": 100000, "accepted": false, "test": {"rhat": 1.5231622195169932, "bulk_ess": 7.903954814458214, "mcse": 0.01819627214597038}, "seconds": 54.194357458967716}
+{"group": "scratch", "end": 400000, "burn": 100000, "accepted": false, "test": {"rhat": 1.1599428787295314, "bulk_ess": 18.387221531883448, "mcse": 0.006049286090681325}, "seconds": 58.94737091701245}
+{"group": "source", "end": 500000, "burn": 100000, "accepted": false, "test": {"rhat": 1.2792311919273076, "bulk_ess": 11.12513505726091, "mcse": 0.014224094656481124}, "seconds": 63.96263916697353}
+{"group": "scratch", "end": 500000, "burn": 100000, "accepted": false, "test": {"rhat": 1.1453586673396097, "bulk_ess": 26.091294679086364, "mcse": 0.0053993997234783545}, "seconds": 56.3093069170136}
+{"group": "source", "end": 750000, "burn": 100000, "accepted": false, "test": {"rhat": 1.2673784245511917, "bulk_ess": 12.406357613621427, "mcse": 0.012254044702690972}, "seconds": 167.5562562920386}
+{"group": "scratch", "end": 750000, "burn": 100000, "accepted": false, "test": {"rhat": 1.0649771786195927, "bulk_ess": 51.05427929233374, "mcse": 0.0043348950441284935}, "seconds": 172.37396104203071}
+{"group": "source", "end": 1000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.0891596312571659, "bulk_ess": 40.99544919125253, "mcse": 0.006728517316161529}, "seconds": 201.793376000016}
+{"group": "scratch", "end": 1000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.068545011464829, "bulk_ess": 69.4472185469101, "mcse": 0.003717762958483117}, "seconds": 180.40010870801052}
+{"group": "source", "end": 1500000, "burn": 100000, "accepted": false, "test": {"rhat": 1.1615066644840633, "bulk_ess": 17.67731764349029, "mcse": 0.011692910244853418}, "seconds": 441.70639287499944}
+{"group": "scratch", "end": 1500000, "burn": 100000, "accepted": false, "test": {"rhat": 1.1168064936578745, "bulk_ess": 25.701803628700546, "mcse": 0.00671318317346826}, "seconds": 407.5292775830021}
+{"group": "source", "end": 2000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.1065456040202528, "bulk_ess": 29.390638987946787, "mcse": 0.009369048554514467}, "seconds": 558.2971297499607}
+{"group": "scratch", "end": 2000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.1019615442453226, "bulk_ess": 30.090505929947224, "mcse": 0.00625207921405914}, "seconds": 381.87241795798764}
+{"group": "source", "end": 2500000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00023762497585266829}
+{"group": "scratch", "end": 2500000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00022858305601403117}
+{"group": "source", "end": 3000000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00018045800970867276}
+{"group": "scratch", "end": 3000000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.0002288749674335122}
+{"group": "source", "end": 4000000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00020124996080994606}
+{"group": "scratch", "end": 4000000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00026245799381285906}
+{"group": "source", "end": 5000000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00026820896891877055}
+{"group": "scratch", "end": 5000000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00019983400125056505}
+{"group": "source", "end": 6500000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00028329098131507635}
+{"group": "scratch", "end": 6500000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00021845800802111626}
+{"group": "source", "end": 8000000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.00022924999939277768}
+{"group": "scratch", "end": 8000000, "burn": 100000, "accepted": false, "test": {}, "seconds": 0.0002762920339591801}
+{"group": "source_half", "end": 1000000, "burn": 200000, "accepted": false, "test": {"rhat": 1.2430363701469915, "bulk_ess": 12.221551665460794, "mcse": 0.012601941573862447}, "seconds": 3.7375022657215595e-05}
+{"group": "auxiliary_gamma1", "end": 200000, "burn": 100000, "accepted": false, "test": {"rhat": 2.3276958472312415, "bulk_ess": 5.037444038141326, "mcse": 0.02284559680051962}, "seconds": 160.56325541599654}
+{"group": "auxiliary_freeze", "end": 200000, "burn": 100000, "accepted": false, "test": {"rhat": 1.5795547466521285, "bulk_ess": 7.052298621260188, "mcse": 0.009124219715269683}, "seconds": 6.066699279472232e-05}
+{"group": "auxiliary_gamma1_half", "end": 400000, "burn": 200000, "accepted": false, "test": {"rhat": 1.6581997302522964, "bulk_ess": 6.6717500434016, "mcse": 0.015212662373640376}, "seconds": 333.83578137500444}

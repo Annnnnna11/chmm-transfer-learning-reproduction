@@ -1,0 +1,7 @@
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	~/.cache/fontconfig
+	~/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+results/chmm/exploratory_dynamics/fixed_feature_benchmark.json

@@ -1,0 +1,275 @@
+[
+  {
+    "key": "trace_000",
+    "source": "runs/dt001/checkpoint0.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 2001,
+    "sha256_source": "5231f39b605ef72c10c709704353feb4ec18ab86f3a1cb4b94eaf7d483a93a54",
+    "step": 50000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_001",
+    "source": "runs/dt001/checkpoint1.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 2001,
+    "sha256_source": "55a8fa1556ddf7864ed42b045ad6a1353d8f3741ddc856be873c329444fe1e34",
+    "step": 50000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_002",
+    "source": "runs/dt001/fresh.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 481,
+    "sha256_source": "dfdaa47eb08a37272cda40045708a2e9fe40f90a9b149036c987b866d547cf8c",
+    "step": 12000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_003",
+    "source": "runs/dt002/checkpoint0.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 2001,
+    "sha256_source": "f2d662646e01d4b972c64502f61c2568d586bb1310307853b96d3e7b0650d724",
+    "step": 50000,
+    "dt": 0.002
+  },
+  {
+    "key": "trace_004",
+    "source": "runs/dt002/checkpoint1.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 2001,
+    "sha256_source": "0a2cc88d0df0d0bdffb440c096a0070910d8245491a6f17e7d768743bac303de",
+    "step": 50000,
+    "dt": 0.002
+  },
+  {
+    "key": "trace_005",
+    "source": "runs/dt0025/checkpoint0.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 961,
+    "sha256_source": "9f7e0668c442799ea0c013772e6606bff026519475455c87859df10e4b61d228",
+    "step": 24000,
+    "dt": 0.0025
+  },
+  {
+    "key": "trace_006",
+    "source": "runs/dt005/checkpoint0.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 481,
+    "sha256_source": "8aca240cdc66680d255ad3fb2e8d889f4628d2454d34c6e15cc2f12128eb69ea",
+    "step": 12000,
+    "dt": 0.005
+  },
+  {
+    "key": "trace_007",
+    "source": "runs/dt005/checkpoint1.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 481,
+    "sha256_source": "fc771b476da0924e740ce2c071b4e31833680f332bb85f8a2f7ed3044690f6c0",
+    "step": 12000,
+    "dt": 0.005
+  },
+  {
+    "key": "trace_008",
+    "source": "runs/dt005/fresh.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 481,
+    "sha256_source": "3e04782f2817a6c3eeee7b32473303f40b8a4355bed96e6f63a28dad3b043603",
+    "step": 12000,
+    "dt": 0.005
+  },
+  {
+    "key": "trace_009",
+    "source": "runs/dt010/checkpoint0.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 481,
+    "sha256_source": "bfec453b837a45bd828a01d90f7a695270cbd374935166b4f39b31cecbeb1ff6",
+    "step": 12000,
+    "dt": 0.01
+  },
+  {
+    "key": "trace_010",
+    "source": "runs/t005/checkpoint0.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 481,
+    "sha256_source": "496d545ac077f0247e4cba30dd3a67feef9cfd33b687eac7883eecfd982206a5",
+    "step": 12000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_011",
+    "source": "runs/t010/checkpoint0.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 481,
+    "sha256_source": "3ac39bbd2f1c7195a43e9343eb276df6301d043d0168a8f38be3b83ea508fa28",
+    "step": 12000,
+    "dt": 0.001
+  },
+  {
+    "key": "trace_012",
+    "source": "runs/t010/checkpoint1.npz",
+    "columns": [
+      "step",
+      "physical_time",
+      "wall_seconds",
+      "train_loss",
+      "test_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_mean_sq",
+      "gradient_norm",
+      "hidden_displacement_rms",
+      "readout_displacement_rms"
+    ],
+    "rows": 481,
+    "sha256_source": "1966c83b3ed98fb3b57286f2d7bb441f36e1bdbde538a0082f2a824b4c1ca93e",
+    "step": 12000,
+    "dt": 0.001
+  }
+]

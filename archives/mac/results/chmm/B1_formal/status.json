@@ -1,0 +1,11 @@
+{
+  "phase": "Finished",
+  "source_sampling_passed": false,
+  "source_step_agreement_passed": false,
+  "formal_conditions": [],
+  "conditional_freeze_validation_passed": [
+    "auxiliary"
+  ],
+  "completed_unix": 1796911788.382247,
+  "remaining_budget_seconds": 9385.7494430542
+}

@@ -1,0 +1,172 @@
+{
+  "accepted": false,
+  "status": "diagnostic_failed",
+  "observables": {
+    "train_loss": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 0.8761283921654193,
+      "conditional_sd": 0.0989384590132344,
+      "rhat": 2.9501572823509945,
+      "rank_rhat": 2.9501572823509945,
+      "folded_rhat": 1.9124132358550416,
+      "bulk_ess": 4.584600847588232,
+      "raw_ess": 4.390327324496116,
+      "iat": 163.99688378192516,
+      "iat_steps": 32799.376756385034,
+      "rank_iat": 157.0474778363229,
+      "mcse": 0.04721898979606927
+    },
+    "energy": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 3.038924443611149,
+      "conditional_sd": 0.06351093885418091,
+      "rhat": 2.4480255923432455,
+      "rank_rhat": 2.4480255923432455,
+      "folded_rhat": 1.5592896208601583,
+      "bulk_ess": 4.888985986711562,
+      "raw_ess": 4.65320883758618,
+      "iat": 154.73193340995522,
+      "iat_steps": 30946.386681991044,
+      "rank_iat": 147.26980235921837,
+      "mcse": 0.02944233573030908
+    },
+    "hidden_sq_norm": {
+      "status": "constant",
+      "accepted": false,
+      "mean": 385.3616126149748
+    },
+    "readout_sq_norm": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 47.19759767417114,
+      "conditional_sd": 7.959004963763764,
+      "rhat": 2.7243129034104605,
+      "rank_rhat": 2.7243129034104605,
+      "folded_rhat": 1.9727367692516118,
+      "bulk_ess": 4.684215060941513,
+      "raw_ess": 4.389645323554072,
+      "iat": 164.02236329586935,
+      "iat_steps": 32804.47265917387,
+      "rank_iat": 153.7077163692997,
+      "mcse": 3.798779274345303
+    },
+    "readout_mean_sq": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 2.9498498546356964,
+      "conditional_sd": 0.49743781023523526,
+      "rhat": 2.7243129034104605,
+      "rank_rhat": 2.7243129034104605,
+      "folded_rhat": 1.9727367692516118,
+      "bulk_ess": 4.684215060941513,
+      "raw_ess": 4.389645323554072,
+      "iat": 164.02236329586935,
+      "iat_steps": 32804.47265917387,
+      "rank_iat": 153.7077163692997,
+      "mcse": 0.23742370464658144
+    },
+    "readout_scaled_sq": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 2.9498498546356964,
+      "conditional_sd": 0.49743781023523526,
+      "rhat": 2.7243129034104605,
+      "rank_rhat": 2.7243129034104605,
+      "folded_rhat": 1.9727367692516118,
+      "bulk_ess": 4.684215060941513,
+      "raw_ess": 4.389645323554072,
+      "iat": 164.02236329586935,
+      "iat_steps": 32804.47265917387,
+      "rank_iat": 153.7077163692997,
+      "mcse": 0.23742370464658144
+    },
+    "source_distance_sq": {
+      "status": "constant",
+      "accepted": false,
+      "mean": 0.0
+    },
+    "test_loss": {
+      "status": "diagnostic_failed",
+      "accepted": false,
+      "draws_per_chain": 180,
+      "n_chains": 4,
+      "mean": 0.3755859089689151,
+      "conditional_sd": 0.0466309985331485,
+      "rhat": 2.23776950120264,
+      "rank_rhat": 2.23776950120264,
+      "folded_rhat": 1.6226370971638686,
+      "bulk_ess": 5.192440343225584,
+      "raw_ess": 4.451295750474961,
+      "iat": 161.75065427256203,
+      "iat_steps": 32350.130854512405,
+      "rank_iat": 138.66312415882865,
+      "mcse": 0.022101995702283165
+    }
+  },
+  "required_observables": [
+    "energy",
+    "readout_mean_sq",
+    "test_loss",
+    "train_loss"
+  ],
+  "plan": {
+    "burn": 24000,
+    "retained": 180,
+    "interval": 200,
+    "trace_interval": 200,
+    "dt": 0.001,
+    "checkpoint_interval": 12000
+  },
+  "trace_files": [
+    "chain_0.npz",
+    "chain_1.npz",
+    "chain_2.npz",
+    "chain_3.npz"
+  ],
+  "elapsed_seconds": [
+    0.13996912504080683,
+    0.14553079201141372,
+    0.13597916695289314,
+    0.13625662500271574
+  ],
+  "burn_time": 24.0,
+  "post_burn_time": 36.0,
+  "init_stream_keys": [
+    [
+      4206340933,
+      3410791607,
+      1522715083,
+      2100728670
+    ],
+    [
+      3466345108,
+      1962467958,
+      3280194428,
+      4278246501
+    ],
+    [
+      1799316548,
+      260820840,
+      4053525833,
+      2165212372
+    ],
+    [
+      611654574,
+      1666607675,
+      1943102666,
+      3678597102
+    ]
+  ]
+}

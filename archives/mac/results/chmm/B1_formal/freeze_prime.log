@@ -1,0 +1,3 @@
+{"group": "auxiliary_freeze", "end": 1600000, "burn": 100000, "accepted": false, "test": {"rhat": 1.144983775489439, "bulk_ess": 22.658141741761135, "mcse": 0.0055928105492173245}, "seconds": 21.10446287499508}
+{"group": "auxiliary_freeze", "end": 6000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.0129049316651104, "bulk_ess": 171.37568646365204, "mcse": 0.002143169890931742}, "seconds": 49.810460292035714}
+{"group": "auxiliary_freeze", "end": 40000000, "burn": 100000, "accepted": true, "test": {"rhat": 1.003298290825755, "bulk_ess": 1034.048305666838, "mcse": 0.0009599468293166614}, "seconds": 135.3966323339846}

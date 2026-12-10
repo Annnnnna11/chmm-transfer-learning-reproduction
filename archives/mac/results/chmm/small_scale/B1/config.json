@@ -1,0 +1,35 @@
+{
+  "scope": "reference",
+  "master_seed": 5003,
+  "data": {
+    "instance": "reference-0",
+    "ps": 40,
+    "pt": 10,
+    "test": 10000,
+    "n0": 500,
+    "latent": 300,
+    "rho": 0.1,
+    "eta_feature": 1.0,
+    "q_teacher": 1.0
+  },
+  "width": 100,
+  "source": {
+    "temperature": 0.01,
+    "hidden": 1.0,
+    "readout": 1.0
+  },
+  "target": {
+    "temperature": 0.01,
+    "hidden": 1.0,
+    "readout": 1.0
+  },
+  "couplings": [
+    0,
+    1,
+    2,
+    5,
+    10,
+    "freeze"
+  ],
+  "source_configurations": 10
+}

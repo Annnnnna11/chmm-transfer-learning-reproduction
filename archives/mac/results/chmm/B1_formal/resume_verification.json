@@ -1,0 +1,28 @@
+[
+  {
+    "role": "source",
+    "lane": 0,
+    "start": 20000,
+    "end": 21000,
+    "observable_errors": {
+      "train_loss": 0.0,
+      "test_loss": 0.0,
+      "energy": 0.0,
+      "hidden_sq_norm": 0.0,
+      "readout_mean_sq": 0.0
+    }
+  },
+  {
+    "role": "scratch",
+    "lane": 0,
+    "start": 20000,
+    "end": 21000,
+    "observable_errors": {
+      "train_loss": 0.0,
+      "test_loss": 0.0,
+      "energy": 0.0,
+      "hidden_sq_norm": 0.0,
+      "readout_mean_sq": 0.0
+    }
+  }
+]

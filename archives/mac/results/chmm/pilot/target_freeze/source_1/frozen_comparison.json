@@ -1,0 +1,10 @@
+{
+  "readout_mean_rmse": 0.524796667925426,
+  "readout_covariance_rmse": 0.14900020849805187,
+  "prediction_mean_rmse": 0.08879502466695782,
+  "prediction_variance_rmse": 0.013808901622562658,
+  "exact_test_loss": 0.36654563286241787,
+  "empirical_test_loss": 0.38065621987620096,
+  "exact_readout_mean_sq": 2.9492854440441167,
+  "empirical_readout_mean_sq": 2.176958594389782
+}

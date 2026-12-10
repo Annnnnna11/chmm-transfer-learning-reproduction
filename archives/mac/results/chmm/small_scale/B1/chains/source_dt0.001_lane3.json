@@ -1,0 +1,80 @@
+{
+  "condition": [
+    "B1",
+    "source",
+    0.001,
+    3
+  ],
+  "steps": 20000,
+  "failure": "",
+  "seconds": 8.78110658400692,
+  "curvature": {
+    "0": {
+      "train_loss": 32.289477450646,
+      "gradient_norm": 8.513929093417056,
+      "gauss_newton_lambda_max": 11.828625726090072,
+      "residual_hessian_norm_upper_bound": 5.074456319682865,
+      "full_hessian_lambda_max_lower_bound": 6.764169406407207,
+      "full_hessian_lambda_max_upper_bound": 16.91308204577294,
+      "full_hessian_lambda_second_upper_bound": 6.741142263490918,
+      "hessian_top_rayleigh": 11.79048715046755,
+      "rayleigh_residual_norm": 1.7701536074209402e-07,
+      "rayleigh_certified_upper_bound": 11.790487150467555,
+      "hvp_relative_difference_from_centered_fd": {
+        "0.0001": 1.9055276797966054e-11,
+        "1e-05": 2.5494654886436528e-11
+      },
+      "dt_times_upper_bound": {
+        "0.001": 0.011790487150467556,
+        "0.002": 0.02358097430093511,
+        "0.005": 0.05895243575233778,
+        "0.01": 0.11790487150467556
+      }
+    },
+    "1000": {
+      "train_loss": 8.130409594666762,
+      "gradient_norm": 4.460617707965182,
+      "gauss_newton_lambda_max": 11.41764740872848,
+      "residual_hessian_norm_upper_bound": 2.654071359063173,
+      "full_hessian_lambda_max_lower_bound": 8.773576049665307,
+      "full_hessian_lambda_max_upper_bound": 14.081718767791651,
+      "full_hessian_lambda_second_upper_bound": 4.23520027137144,
+      "hessian_top_rayleigh": 11.451606243922196,
+      "rayleigh_residual_norm": 2.7067708059217275e-08,
+      "rayleigh_certified_upper_bound": 11.451606243922196,
+      "hvp_relative_difference_from_centered_fd": {
+        "0.0001": 1.6701440522949014e-11,
+        "1e-05": 1.9914486033262154e-11
+      },
+      "dt_times_upper_bound": {
+        "0.001": 0.011451606243922196,
+        "0.002": 0.022903212487844393,
+        "0.005": 0.05725803121961098,
+        "0.01": 0.11451606243922197
+      }
+    },
+    "20000": {
+      "train_loss": 0.2956138018642942,
+      "gradient_norm": 2.956508080104664,
+      "gauss_newton_lambda_max": 12.402113122519417,
+      "residual_hessian_norm_upper_bound": 0.5444530815149232,
+      "full_hessian_lambda_max_lower_bound": 11.867660041004493,
+      "full_hessian_lambda_max_upper_bound": 12.95656620403434,
+      "full_hessian_lambda_second_upper_bound": 2.178896728920565,
+      "hessian_top_rayleigh": 12.415434207459485,
+      "rayleigh_residual_norm": 2.3652575297418603e-08,
+      "rayleigh_certified_upper_bound": 12.415434207459485,
+      "hvp_relative_difference_from_centered_fd": {
+        "0.0001": 1.7713317152462132e-11,
+        "1e-05": 1.4244985487228853e-11
+      },
+      "dt_times_upper_bound": {
+        "0.001": 0.012415434207459485,
+        "0.002": 0.02483086841491897,
+        "0.005": 0.06207717103729743,
+        "0.01": 0.12415434207459486
+      }
+    }
+  },
+  "screen_limit": 100000000.0
+}

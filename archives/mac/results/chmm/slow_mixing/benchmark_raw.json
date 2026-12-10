@@ -1,0 +1,434 @@
+[
+  {
+    "role": "source",
+    "method": "A",
+    "requested": 2000,
+    "batch_seconds": 1.8141435419674963,
+    "lanes": [
+      {
+        "role": "source",
+        "method": "A",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 0.0004065703540109098,
+        "seconds_per_reconstruction": 1.6250026722749073e-07,
+        "seconds_per_observation": 0.0005417958949692547,
+        "peak_rss_bytes": 346456064
+      },
+      {
+        "role": "source",
+        "method": "A",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 0.00042248960450524465,
+        "seconds_per_reconstruction": 1.8473171318570772e-07,
+        "seconds_per_observation": 0.00044992920011281966,
+        "peak_rss_bytes": 344752128
+      },
+      {
+        "role": "source",
+        "method": "A",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 0.0004282065624720417,
+        "seconds_per_reconstruction": 1.2776581570506096e-07,
+        "seconds_per_observation": 0.0006218124995939434,
+        "peak_rss_bytes": 345391104
+      },
+      {
+        "role": "source",
+        "method": "A",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 0.0004226483540260233,
+        "seconds_per_reconstruction": 1.6250026722749073e-07,
+        "seconds_per_observation": 0.0006984999985434115,
+        "peak_rss_bytes": 343834624
+      }
+    ]
+  },
+  {
+    "role": "source",
+    "method": "B",
+    "requested": 2000,
+    "batch_seconds": 1.5014260829193518,
+    "lanes": [
+      {
+        "role": "source",
+        "method": "B",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 0.0003342936874832958,
+        "seconds_per_reconstruction": 0.00018572499975562097,
+        "seconds_per_observation": 0.0006426042062230408,
+        "peak_rss_bytes": 354844672
+      },
+      {
+        "role": "source",
+        "method": "B",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 0.00033023306250106545,
+        "seconds_per_reconstruction": 0.0001752791654629012,
+        "seconds_per_observation": 0.0005231500021182,
+        "peak_rss_bytes": 355254272
+      },
+      {
+        "role": "source",
+        "method": "B",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 0.0003130920415278524,
+        "seconds_per_reconstruction": 0.0002255222333284716,
+        "seconds_per_observation": 0.0005380416987463832,
+        "peak_rss_bytes": 354287616
+      },
+      {
+        "role": "source",
+        "method": "B",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 0.0003134102294570766,
+        "seconds_per_reconstruction": 0.00018062359886243938,
+        "seconds_per_observation": 0.0005899749929085373,
+        "peak_rss_bytes": 354680832
+      }
+    ]
+  },
+  {
+    "role": "source",
+    "method": "C",
+    "requested": 2000,
+    "batch_seconds": 0.975319541990757,
+    "lanes": [
+      {
+        "role": "source",
+        "method": "C",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 8.335537498351187e-05,
+        "seconds_per_reconstruction": 0.0004001666675321758,
+        "seconds_per_observation": 0.0012306082993745805,
+        "peak_rss_bytes": 353173504
+      },
+      {
+        "role": "source",
+        "method": "C",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 6.858812499558553e-05,
+        "seconds_per_reconstruction": 0.000437198633638521,
+        "seconds_per_observation": 0.0010949832969345153,
+        "peak_rss_bytes": 353386496
+      },
+      {
+        "role": "source",
+        "method": "C",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 8.157672948436811e-05,
+        "seconds_per_reconstruction": 0.00039208333085601527,
+        "seconds_per_observation": 0.0009377165930345655,
+        "peak_rss_bytes": 353058816
+      },
+      {
+        "role": "source",
+        "method": "C",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 7.244172948412597e-05,
+        "seconds_per_reconstruction": 0.0004628430663918455,
+        "seconds_per_observation": 0.0010366166010499001,
+        "peak_rss_bytes": 353157120
+      }
+    ]
+  },
+  {
+    "role": "scratch",
+    "method": "A",
+    "requested": 2000,
+    "batch_seconds": 1.5868702080333605,
+    "lanes": [
+      {
+        "role": "scratch",
+        "method": "A",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 0.0003104423750191927,
+        "seconds_per_reconstruction": 1.4026494075854618e-07,
+        "seconds_per_observation": 0.024996883398853243,
+        "peak_rss_bytes": 361594880
+      },
+      {
+        "role": "scratch",
+        "method": "A",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 0.0003358032290125266,
+        "seconds_per_reconstruction": 1.2220116332173348e-07,
+        "seconds_per_observation": 0.013232308393344282,
+        "peak_rss_bytes": 365985792
+      },
+      {
+        "role": "scratch",
+        "method": "A",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 0.00030868035403545946,
+        "seconds_per_reconstruction": 1.388990009824435e-07,
+        "seconds_per_observation": 0.014225145801901817,
+        "peak_rss_bytes": 359514112
+      },
+      {
+        "role": "scratch",
+        "method": "A",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 0.00031908664549700914,
+        "seconds_per_reconstruction": 1.6390113160014154e-07,
+        "seconds_per_observation": 0.015028583398088814,
+        "peak_rss_bytes": 364986368
+      }
+    ]
+  },
+  {
+    "role": "scratch",
+    "method": "B",
+    "requested": 2000,
+    "batch_seconds": 1.5537002090131864,
+    "lanes": [
+      {
+        "role": "scratch",
+        "method": "B",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 0.00027169454150134697,
+        "seconds_per_reconstruction": 0.00018157223239541055,
+        "seconds_per_observation": 0.013242520892526954,
+        "peak_rss_bytes": 360022016
+      },
+      {
+        "role": "scratch",
+        "method": "B",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 0.00028250739601207896,
+        "seconds_per_reconstruction": 0.0002594430310030778,
+        "seconds_per_observation": 0.013654391700401902,
+        "peak_rss_bytes": 365953024
+      },
+      {
+        "role": "scratch",
+        "method": "B",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 0.00028280416701454667,
+        "seconds_per_reconstruction": 0.00026301943386594455,
+        "seconds_per_observation": 0.012583170796278863,
+        "peak_rss_bytes": 364396544
+      },
+      {
+        "role": "scratch",
+        "method": "B",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 0.00027565808297367765,
+        "seconds_per_reconstruction": 0.00018194443158184488,
+        "seconds_per_observation": 0.025632579100783915,
+        "peak_rss_bytes": 361676800
+      }
+    ]
+  },
+  {
+    "role": "scratch",
+    "method": "C",
+    "requested": 2000,
+    "batch_seconds": 1.1345040830783546,
+    "lanes": [
+      {
+        "role": "scratch",
+        "method": "C",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 2.5597666506655513e-05,
+        "seconds_per_reconstruction": 0.0003992930636741221,
+        "seconds_per_observation": 0.012226916593499481,
+        "peak_rss_bytes": 361971712
+      },
+      {
+        "role": "scratch",
+        "method": "C",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 4.876833345042542e-05,
+        "seconds_per_reconstruction": 0.00035749166660631695,
+        "seconds_per_observation": 0.013436137500684708,
+        "peak_rss_bytes": 363986944
+      },
+      {
+        "role": "scratch",
+        "method": "C",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 2.5636604463215917e-05,
+        "seconds_per_reconstruction": 0.00042248333338648083,
+        "seconds_per_observation": 0.01248259999556467,
+        "peak_rss_bytes": 362053632
+      },
+      {
+        "role": "scratch",
+        "method": "C",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 5.053654150106013e-05,
+        "seconds_per_reconstruction": 0.0004488513998997708,
+        "seconds_per_observation": 0.018015091598499566,
+        "peak_rss_bytes": 365953024
+      }
+    ]
+  },
+  {
+    "role": "gamma1",
+    "method": "A",
+    "requested": 2000,
+    "batch_seconds": 1.7162809590809047,
+    "lanes": [
+      {
+        "role": "gamma1",
+        "method": "A",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 0.0003673697500489652,
+        "seconds_per_reconstruction": 1.4583347365260125e-07,
+        "seconds_per_observation": 0.01377515000058338,
+        "peak_rss_bytes": 365953024
+      },
+      {
+        "role": "gamma1",
+        "method": "A",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 0.0003525424585095607,
+        "seconds_per_reconstruction": 1.4583347365260125e-07,
+        "seconds_per_observation": 0.019554820796474814,
+        "peak_rss_bytes": 361627648
+      },
+      {
+        "role": "gamma1",
+        "method": "A",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 0.0003506996459909715,
+        "seconds_per_reconstruction": 1.2640375643968582e-07,
+        "seconds_per_observation": 0.015751395910046994,
+        "peak_rss_bytes": 361381888
+      },
+      {
+        "role": "gamma1",
+        "method": "A",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 0.0003730341249611229,
+        "seconds_per_reconstruction": 1.4026494075854618e-07,
+        "seconds_per_observation": 0.018731429195031523,
+        "peak_rss_bytes": 365936640
+      }
+    ]
+  },
+  {
+    "role": "gamma1",
+    "method": "B",
+    "requested": 2000,
+    "batch_seconds": 1.5948505419073626,
+    "lanes": [
+      {
+        "role": "gamma1",
+        "method": "B",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 0.00030490789603209123,
+        "seconds_per_reconstruction": 0.00019185416943704088,
+        "seconds_per_observation": 0.01971999170491472,
+        "peak_rss_bytes": 365985792
+      },
+      {
+        "role": "gamma1",
+        "method": "B",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 0.0002925327919656411,
+        "seconds_per_reconstruction": 0.0001861555657039086,
+        "seconds_per_observation": 0.014998787501826882,
+        "peak_rss_bytes": 361627648
+      },
+      {
+        "role": "gamma1",
+        "method": "B",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 0.0003020428959862329,
+        "seconds_per_reconstruction": 0.00021885556634515524,
+        "seconds_per_observation": 0.01418533748947084,
+        "peak_rss_bytes": 365969408
+      },
+      {
+        "role": "gamma1",
+        "method": "B",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 0.0002973147914744914,
+        "seconds_per_reconstruction": 0.00021686389809474348,
+        "seconds_per_observation": 0.019391554105095566,
+        "peak_rss_bytes": 361758720
+      }
+    ]
+  },
+  {
+    "role": "gamma1",
+    "method": "C",
+    "requested": 2000,
+    "batch_seconds": 1.1008679999504238,
+    "lanes": [
+      {
+        "role": "gamma1",
+        "method": "C",
+        "lane": 0,
+        "updates": 2000,
+        "seconds_per_update": 2.5441375037189573e-05,
+        "seconds_per_reconstruction": 0.00038237499926860135,
+        "seconds_per_observation": 0.013179787504486739,
+        "peak_rss_bytes": 360284160
+      },
+      {
+        "role": "gamma1",
+        "method": "C",
+        "lane": 1,
+        "updates": 2000,
+        "seconds_per_update": 2.5705042004119606e-05,
+        "seconds_per_reconstruction": 0.0003584694660579165,
+        "seconds_per_observation": 0.013370099989697338,
+        "peak_rss_bytes": 365330432
+      },
+      {
+        "role": "gamma1",
+        "method": "C",
+        "lane": 2,
+        "updates": 2000,
+        "seconds_per_update": 6.0650728992186485e-05,
+        "seconds_per_reconstruction": 0.0004755513664955894,
+        "seconds_per_observation": 0.01674111660104245,
+        "peak_rss_bytes": 366804992
+      },
+      {
+        "role": "gamma1",
+        "method": "C",
+        "lane": 3,
+        "updates": 2000,
+        "seconds_per_update": 5.775147903477773e-05,
+        "seconds_per_reconstruction": 0.00037348473366970815,
+        "seconds_per_observation": 0.016192837501876056,
+        "peak_rss_bytes": 366837760
+      }
+    ]
+  }
+]

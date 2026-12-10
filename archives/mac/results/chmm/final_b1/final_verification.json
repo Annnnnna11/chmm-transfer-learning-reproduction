@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "checkpoints": 28,
+  "figures": 9,
+  "verified_protected_files": 79,
+  "regression_tests_passed": 21,
+  "source_conditions": 5
+}

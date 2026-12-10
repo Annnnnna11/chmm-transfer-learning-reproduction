@@ -1,0 +1,11 @@
+{"condition": "dt001", "lane": "checkpoint0", "step": 12000, "seconds": 241.4732913330663, "failure": ""}
+{"condition": "dt002", "lane": "checkpoint0", "step": 12000, "seconds": 242.57976429199334, "failure": ""}
+{"condition": "dt001", "lane": "checkpoint1", "step": 12000, "seconds": 255.8859656249988, "failure": ""}
+{"condition": "dt001", "lane": "fresh", "step": 12000, "seconds": 261.91497149999486, "failure": ""}
+{"condition": "dt005", "lane": "checkpoint0", "step": 12000, "seconds": 276.8792907500174, "failure": ""}
+{"condition": "dt010", "lane": "checkpoint0", "step": 12000, "seconds": 262.0897117910208, "failure": ""}
+{"condition": "dt005", "lane": "checkpoint1", "step": 12000, "seconds": 300.07426337501965, "failure": ""}
+{"condition": "dt005", "lane": "fresh", "step": 12000, "seconds": 277.7781000409741, "failure": ""}
+{"condition": "t005", "lane": "checkpoint0", "step": 12000, "seconds": 222.43441275000805, "failure": ""}
+{"condition": "t010", "lane": "checkpoint0", "step": 12000, "seconds": 219.28737774997717, "failure": ""}
+{"condition": "t010", "lane": "checkpoint1", "step": 12000, "seconds": 207.19959079101682, "failure": ""}

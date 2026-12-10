@@ -1,0 +1,4034 @@
+[
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "train_loss",
+    "quarter_means": [
+      7.311026514035291,
+      0.5095066396452564,
+      0.22177763215694793,
+      0.26311634858012417
+    ],
+    "quarter_variances": [
+      36.905045678360466,
+      0.04350353098935811,
+      0.002041861345008589,
+      0.0018742544106072692
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5471827421979409,
+      0.5784941366777928,
+      0.574310409935364,
+      0.5700070880753203
+    ],
+    "quarter_variances": [
+      0.00026629741663377677,
+      2.0040570079457373e-05,
+      3.1979379804859444e-05,
+      3.861294737817257e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "energy",
+    "quarter_means": [
+      135.49492386296117,
+      141.0540312035847,
+      151.68386221503505,
+      161.09549677988295
+    ],
+    "quarter_variances": [
+      7.543516968159916,
+      8.921835510879031,
+      9.225577738120792,
+      6.68473127639791
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      25565.68546403446,
+      27995.95463067227,
+      30164.131255564298,
+      32029.80131119457
+    ],
+    "quarter_variances": [
+      581442.9680807127,
+      398299.84045013046,
+      361204.26313115633,
+      272318.38050531613
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.7109400575071114,
+      1.1295028211562244,
+      1.2828566101132488,
+      1.3667477506599528
+    ],
+    "quarter_variances": [
+      0.036079535043416114,
+      0.002549493829380006,
+      0.0023298117469543137,
+      0.0004022413031923041
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.6301074779879503,
+      1.7913053650440123,
+      1.832977747317144,
+      1.8874874845861223
+    ],
+    "quarter_variances": [
+      0.4799090627709331,
+      0.0008811327172588453,
+      0.0022699582378856433,
+      0.0008579926377716673
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "train_loss",
+    "quarter_means": [
+      6.3793593352038265,
+      0.3930430801686161,
+      0.27042470560547316,
+      0.2321473030114327
+    ],
+    "quarter_variances": [
+      45.62357623161452,
+      0.009661207404699034,
+      0.005176682893802096,
+      0.002085571475010946
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6062056399243748,
+      0.6543798978153106,
+      0.6580688175806076,
+      0.6385187820334715
+    ],
+    "quarter_variances": [
+      0.00033861714940420313,
+      0.00013783981121711196,
+      4.958929037540446e-05,
+      6.54102934637632e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "energy",
+    "quarter_means": [
+      258.54659259954946,
+      253.20510880041365,
+      253.22807593273842,
+      253.2815176563864
+    ],
+    "quarter_variances": [
+      45.779646860681524,
+      0.14193554006332115,
+      0.19707339822189798,
+      0.038574788855836935
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      50322.75294564474,
+      50422.75710448748,
+      50451.02062390935,
+      50467.46969739779
+    ],
+    "quarter_variances": [
+      1405.1011442208433,
+      4578.606837807968,
+      8170.232239335389,
+      1776.3124960662458
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.106937072243963,
+      1.3965603956153976,
+      1.4050962151722883,
+      1.4240437327720512
+    ],
+    "quarter_variances": [
+      0.019746113385203417,
+      0.0015447519864403782,
+      0.00040986014678844393,
+      0.0004854844369789203
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.14979306312657,
+      2.337526311865904,
+      2.3275468016398406,
+      2.327308686253713
+    ],
+    "quarter_variances": [
+      0.7637599533151294,
+      0.0009024829772199464,
+      0.0010922940848143415,
+      0.0007214097579946245
+    ],
+    "iat_physical_if_resolved": 0.18984138272247933,
+    "ess_per_second_if_resolved": 11.910424256079086
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "train_loss",
+    "quarter_means": [
+      6.377905219081993,
+      0.3087727066937277,
+      0.2274374243426924,
+      0.2570862268426879
+    ],
+    "quarter_variances": [
+      42.22572578642972,
+      0.01195965866437327,
+      0.00188878150621385,
+      0.001215023646778221
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6074841574427834,
+      0.639392274420339,
+      0.6610106384459058,
+      0.6740900427484158
+    ],
+    "quarter_variances": [
+      0.0005967982099302688,
+      3.7660565721792506e-05,
+      8.861042307385811e-05,
+      3.0513187521466038e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "energy",
+    "quarter_means": [
+      258.38686209918984,
+      251.14901837454784,
+      250.15382009613984,
+      250.59615066355866
+    ],
+    "quarter_variances": [
+      45.7630604930466,
+      0.2853898066085946,
+      0.020826507555054406,
+      0.2178348276687174
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      50277.679078802146,
+      50006.41940412896,
+      49808.04965235982,
+      49890.98191951407
+    ],
+    "quarter_variances": [
+      5859.175052361164,
+      8844.919937876966,
+      801.5557392898081,
+      9293.993699496152
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.24112297219411,
+      1.6162972944186398,
+      1.772268819996155,
+      1.7683096782912247
+    ],
+    "quarter_variances": [
+      0.03926073470453529,
+      0.0025902067864061466,
+      0.0005300355524600242,
+      0.0005852091111173308
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.136506048681033,
+      2.3306487711843515,
+      2.334614318915842,
+      2.3319390809907015
+    ],
+    "quarter_variances": [
+      0.6128270860208233,
+      0.0013542029656292262,
+      0.0021830528617718973,
+      0.0015786704446854529
+    ],
+    "iat_physical_if_resolved": 0.13538884175241275,
+    "ess_per_second_if_resolved": 16.642562259268228
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "train_loss",
+    "quarter_means": [
+      4.879279760389078,
+      0.2206016555577277,
+      0.19508184447841795,
+      0.22018173821410286
+    ],
+    "quarter_variances": [
+      45.71583649831334,
+      0.001906007608392229,
+      0.000562520810053861,
+      0.0018699448001857717
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.792766059754124,
+      0.7833637064558936,
+      0.7628767364740761,
+      0.7124264295287795
+    ],
+    "quarter_variances": [
+      0.0003432466989166283,
+      0.00012584331814560323,
+      0.0001407203014029507,
+      0.00028242663521137456
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "energy",
+    "quarter_means": [
+      480.9415791864253,
+      453.882508677661,
+      434.0523977615152,
+      416.6416567685675
+    ],
+    "quarter_variances": [
+      167.71302391596933,
+      37.33702471020894,
+      31.583899501613146,
+      19.412951588289282
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      95020.2575161217,
+      90529.47845119578,
+      86564.57429111742,
+      83084.4990395526
+    ],
+    "quarter_variances": [
+      1906045.8679945727,
+      1480093.8855139473,
+      1265542.4204693257,
+      775345.9701454764
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.9220236908555735,
+      2.0290295322487224,
+      2.0688889228994,
+      1.9979596651808675
+    ],
+    "quarter_variances": [
+      0.009036005374232325,
+      0.00038041721900282204,
+      0.0004040336802740696,
+      0.0005724793354336766
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.886692573015886,
+      3.080364627011067,
+      3.013420787368025,
+      2.96035225928731
+    ],
+    "quarter_variances": [
+      1.1391642838400795,
+      0.0014641710784595453,
+      0.0009457541334534576,
+      0.0009721885370774521
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "train_loss",
+    "quarter_means": [
+      3.8363698795697267,
+      0.2597100746316968,
+      0.2095158037535355,
+      0.23163183667049142
+    ],
+    "quarter_variances": [
+      29.20495048482199,
+      0.0011896944783036177,
+      0.002918510072193125,
+      0.0019830916035797133
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5729977022135943,
+      0.6039285872279884,
+      0.5867472727323313,
+      0.5742580040139511
+    ],
+    "quarter_variances": [
+      0.0009684973390799499,
+      3.0915254401882235e-05,
+      0.00014564186364842186,
+      7.277697677094628e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "energy",
+    "quarter_means": [
+      138.1787293810144,
+      156.30054372671614,
+      174.03831613939087,
+      187.69666520835028
+    ],
+    "quarter_variances": [
+      17.191803278754712,
+      29.289501985104824,
+      21.878825223745476,
+      13.162847208800683
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      26776.084761554255,
+      31081.333861685314,
+      34624.40133856417,
+      37341.72016677766
+    ],
+    "quarter_variances": [
+      2015914.9216237278,
+      1169607.6213681682,
+      854160.4323902414,
+      534369.395392609
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.9238713873467542,
+      1.2683286873157096,
+      1.4135872856331002,
+      1.5128650755829427
+    ],
+    "quarter_variances": [
+      0.06449497597505213,
+      0.001228702045777914,
+      0.003030138261988173,
+      0.0007480837031833369
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.2090988849923248,
+      1.8517392530570334,
+      1.9580790006835236,
+      2.0274304879889713
+    ],
+    "quarter_variances": [
+      0.3915344949959845,
+      0.002309633629270124,
+      0.002878674773896303,
+      0.0014210931534205543
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "train_loss",
+    "quarter_means": [
+      3.319987910128282,
+      0.22520628235976767,
+      0.23694141631415064,
+      0.23878394458098182
+    ],
+    "quarter_variances": [
+      31.303131675603744,
+      0.0014245705515142193,
+      0.0022639057752015554,
+      0.0033487944359185235
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6246802569007179,
+      0.662302811740853,
+      0.6613072133159466,
+      0.6306855602799747
+    ],
+    "quarter_variances": [
+      0.00043651577039996404,
+      0.00018373559027916062,
+      0.00010881705675790012,
+      0.00014965397282497753
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "energy",
+    "quarter_means": [
+      255.44187655782144,
+      253.12334077920866,
+      253.38127951115442,
+      253.13373528311385
+    ],
+    "quarter_variances": [
+      31.71402534518829,
+      0.22152715345199864,
+      0.36449458806293183,
+      0.11408687771670957
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      50298.70431394179,
+      50431.62784005473,
+      50483.27753595922,
+      50432.18194255038
+    ],
+    "quarter_variances": [
+      2596.414249699354,
+      8490.521071434827,
+      14670.255713390356,
+      5123.205520600571
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.2567341559685317,
+      1.479990593150494,
+      1.455900830088255,
+      1.4680832515619793
+    ],
+    "quarter_variances": [
+      0.030780021222993125,
+      0.0014246047618643772,
+      0.0008651070147361848,
+      0.0005822185881057502
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.7298851660178043,
+      2.322270581794403,
+      2.330362418240234,
+      2.3276600398989586
+    ],
+    "quarter_variances": [
+      0.5407907494670021,
+      0.001199419266165002,
+      0.0009858417190149256,
+      0.0007076201448718439
+    ],
+    "iat_physical_if_resolved": 0.18654089197468005,
+    "ess_per_second_if_resolved": 22.997610322669786
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "train_loss",
+    "quarter_means": [
+      3.3258830415375997,
+      0.2185082927488331,
+      0.22392211455124408,
+      0.2450334240261243
+    ],
+    "quarter_variances": [
+      29.26522598083206,
+      0.0015455995761044455,
+      0.0024995147749005174,
+      0.0013424004578374198
+    ],
+    "iat_physical_if_resolved": 0.9850197190571962,
+    "ess_per_second_if_resolved": 4.314652943774487
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6362184299014866,
+      0.6536693045777175,
+      0.67698053321271,
+      0.6824697475152931
+    ],
+    "quarter_variances": [
+      0.0012651738353563003,
+      0.0001363393339888914,
+      0.00010227915625289708,
+      6.961044683562063e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "energy",
+    "quarter_means": [
+      255.05397132225391,
+      250.31454385585442,
+      249.17601500423405,
+      249.92584170687857
+    ],
+    "quarter_variances": [
+      33.33860720950304,
+      0.3889705075118943,
+      0.04101313712871289,
+      0.3641788668729411
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      50203.05726999886,
+      49845.47910416052,
+      49600.27762699183,
+      49751.13176298596
+    ],
+    "quarter_variances": [
+      12280.898905043266,
+      16408.369029919613,
+      1671.4645459671485,
+      15263.702473136547
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.4256038614440463,
+      1.7372800846060732,
+      1.9014095094472667,
+      1.8502989358452497
+    ],
+    "quarter_variances": [
+      0.05955875931028044,
+      0.002118120163274651,
+      0.0014998340305595287,
+      0.001205474742732629
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.7365439332821593,
+      2.3214927620088237,
+      2.330164451138477,
+      2.326654937820473
+    ],
+    "quarter_variances": [
+      0.4473329470132681,
+      0.0013465717732828232,
+      0.00206677188683915,
+      0.0017206156242765781
+    ],
+    "iat_physical_if_resolved": 0.16903923687422573,
+    "ess_per_second_if_resolved": 25.14219958096647
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "train_loss",
+    "quarter_means": [
+      2.524852810949669,
+      0.2108734690888155,
+      0.19995674922283213,
+      0.21664123840342847
+    ],
+    "quarter_variances": [
+      27.191898771220348,
+      0.0014271950318099462,
+      0.0009049804243296335,
+      0.002406006609406813
+    ],
+    "iat_physical_if_resolved": 0.8956754297467819,
+    "ess_per_second_if_resolved": 4.746740357600488
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.7789982818282962,
+      0.7614166334485627,
+      0.7285783093336042,
+      0.6764817532595622
+    ],
+    "quarter_variances": [
+      0.0003613100816114447,
+      0.000295786924207857,
+      0.00013901082819973098,
+      0.00026378525188445296
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "energy",
+    "quarter_means": [
+      467.5660041068697,
+      425.12189616471323,
+      392.90423111377373,
+      366.85740600093175
+    ],
+    "quarter_variances": [
+      280.69348872622396,
+      107.16431780831101,
+      74.65818239945483,
+      39.695850776947154
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      92810.32511664413,
+      84786.4497828383,
+      78341.42532610668,
+      73138.7172437648
+    ],
+    "quarter_variances": [
+      6679275.122604603,
+      4277414.382924282,
+      2985581.655217099,
+      1580142.5266275434
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.9790514253988454,
+      1.957547562866049,
+      1.9942954680348544,
+      1.8943570874086715
+    ],
+    "quarter_variances": [
+      0.009800205930831715,
+      0.001137343443034756,
+      0.0006940670996401215,
+      0.0009710268637651633
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.47646525060035,
+      2.9840268479212178,
+      2.875329524450751,
+      2.7840419740633062
+    ],
+    "quarter_variances": [
+      0.702157887199544,
+      0.0021841214307318,
+      0.0016766134501550029,
+      0.0016154945820756185
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "train_loss",
+    "quarter_means": [
+      1.7670616379386233,
+      0.14007547704472587,
+      0.05909062083018414,
+      0.08316587035799561
+    ],
+    "quarter_variances": [
+      2.139685409435837,
+      0.00452539712764411,
+      0.00029808946452020455,
+      0.0012438667673539709
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5703121238708138,
+      0.6017535171060338,
+      0.5951410645308668,
+      0.5918201450813397
+    ],
+    "quarter_variances": [
+      0.0001197507552535531,
+      7.437935146663074e-05,
+      5.917598854455969e-05,
+      5.751826837572518e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "energy",
+    "quarter_means": [
+      130.8339506061138,
+      140.97847123943447,
+      151.6986352909766,
+      161.58439070235693
+    ],
+    "quarter_variances": [
+      5.26505603021856,
+      9.743065993440219,
+      9.250158896040544,
+      7.560438307859858
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      25750.46019005807,
+      28082.861008400512,
+      30235.095935737096,
+      32207.039469098778
+    ],
+    "quarter_variances": [
+      510695.84731186985,
+      400050.7450473646,
+      370140.6988033374,
+      297356.9341053259
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.6291760357696716,
+      0.8481814407743709,
+      0.9281299829218771,
+      0.9320549730101075
+    ],
+    "quarter_variances": [
+      0.007378609603133084,
+      0.0016128560158440563,
+      0.00019186499872799888,
+      0.00010948012265316909
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      1.9121291208868088,
+      1.7113739504224006,
+      1.7580252265409522,
+      1.8185337199928844
+    ],
+    "quarter_variances": [
+      0.03768913035434845,
+      0.00013555716340612304,
+      0.00037752368679841805,
+      0.0007716380161136737
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "train_loss",
+    "quarter_means": [
+      1.2694042373192058,
+      0.12763498261894823,
+      0.08518725848561085,
+      0.059930656337330836
+    ],
+    "quarter_variances": [
+      2.0299294218347583,
+      0.0031987339395001366,
+      0.001070472498470047,
+      0.000413088424508705
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6195312983924047,
+      0.6258648483725008,
+      0.6327068941932024,
+      0.622714791594349
+    ],
+    "quarter_variances": [
+      0.0007019337851076546,
+      4.791238083384553e-05,
+      7.286033876123348e-05,
+      8.572263333547765e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "energy",
+    "quarter_means": [
+      252.53274108771149,
+      251.23287905814573,
+      251.00799219359055,
+      250.95894787326287
+    ],
+    "quarter_variances": [
+      1.9803192861684293,
+      0.045162467702764615,
+      0.10524361003353555,
+      0.07142565403097857
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      50141.44788888479,
+      50101.5630792577,
+      50064.492488971504,
+      50061.33555061198
+    ],
+    "quarter_variances": [
+      1698.0912768159922,
+      1514.0602535043076,
+      4691.04460571351,
+      2521.83469903886
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.1121948119367655,
+      1.194857358476665,
+      1.2006849804948807,
+      1.1846789277313328
+    ],
+    "quarter_variances": [
+      0.004440785471996899,
+      0.00043594231556064595,
+      0.00027049550702709256,
+      0.0005648277126345121
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.502499542854245,
+      2.267443013037123,
+      2.260887527725711,
+      2.2550738401016917
+    ],
+    "quarter_variances": [
+      0.12446516110892289,
+      0.0001902202697903767,
+      6.455265845625308e-05,
+      3.582298025880531e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "train_loss",
+    "quarter_means": [
+      1.4396062533446128,
+      0.09518414329886911,
+      0.06873242117653873,
+      0.05037072933999851
+    ],
+    "quarter_variances": [
+      3.111604545132955,
+      0.0017919683310839828,
+      0.0009885193990788956,
+      0.0002462839226755341
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6317200929825766,
+      0.6255986317651705,
+      0.6242281662676633,
+      0.6252467846471135
+    ],
+    "quarter_variances": [
+      5.4136992503425804e-05,
+      8.340141703003543e-06,
+      1.0383588412840654e-05,
+      0.0001316775265085429
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "energy",
+    "quarter_means": [
+      251.0467953643203,
+      250.22562011608133,
+      250.70513184464988,
+      249.32270642391785
+    ],
+    "quarter_variances": [
+      2.960673846462149,
+      0.12657578061397584,
+      0.11098210815281949,
+      0.20733458663175292
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      49821.85504631185,
+      49918.4405749841,
+      50015.38136652889,
+      49740.4157312109
+    ],
+    "quarter_variances": [
+      1942.4312711685752,
+      4625.81869569039,
+      3997.163071755265,
+      8551.890320246532
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.9958277588329875,
+      1.0764661957240798,
+      1.1189851816577632,
+      1.1405140770466764
+    ],
+    "quarter_variances": [
+      0.0016501995697375078,
+      0.000782481086032868,
+      0.00021896609958568027,
+      0.0017340739194617824
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.51816620221513,
+      2.258665275551758,
+      2.253425112038306,
+      2.2461856768536768
+    ],
+    "quarter_variances": [
+      0.13011223730894447,
+      0.00014834792394784256,
+      8.436778206166468e-05,
+      8.270342917094327e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "train_loss",
+    "quarter_means": [
+      0.6926245477610271,
+      0.045856219560925726,
+      0.04883203032641428,
+      0.04011654388287499
+    ],
+    "quarter_variances": [
+      1.472360701599864,
+      0.0003010990790623268,
+      0.00045909579784357004,
+      0.00012755564461092037
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.8365848175324604,
+      0.8329097990252262,
+      0.8259369651743756,
+      0.7752431350021645
+    ],
+    "quarter_variances": [
+      9.973716515457446e-05,
+      0.00013436199037141346,
+      0.00019007218306621535,
+      0.00015001693545427776
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "energy",
+    "quarter_means": [
+      482.95410228474407,
+      459.7099696691866,
+      439.63954667312265,
+      420.6002934502219
+    ],
+    "quarter_variances": [
+      59.26157509173668,
+      38.19946269449343,
+      27.902629003519326,
+      34.92356236663286
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      96228.67213764209,
+      91713.37889773493,
+      87701.87395853478,
+      83909.29825661551
+    ],
+    "quarter_variances": [
+      1830523.9619967917,
+      1527533.2874018042,
+      1110213.6050294156,
+      1390528.6132433806
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      2.2362340975451334,
+      2.1944379219016907,
+      2.1626897002447705,
+      2.027371246522932
+    ],
+    "quarter_variances": [
+      0.0006308042313174525,
+      0.0006981461786350973,
+      0.0037333358701717983,
+      0.0009380979240208216
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.2964938655160205,
+      3.0452542160561986,
+      2.981555688532885,
+      2.9146009239782136
+    ],
+    "quarter_variances": [
+      0.12922957773281113,
+      0.0004069373867594194,
+      0.0003202722726982592,
+      0.00037641929191403815
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "train_loss",
+    "quarter_means": [
+      0.9055580226464712,
+      0.07217354880304674,
+      0.04718757648001204,
+      0.07793317763891063
+    ],
+    "quarter_variances": [
+      1.650005094938806,
+      0.0006144700342221856,
+      0.00023655106445092677,
+      0.0010474224679598544
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5889827551345775,
+      0.6198915110496106,
+      0.6019169092531983,
+      0.6013317215067499
+    ],
+    "quarter_variances": [
+      0.00033465915889242136,
+      8.421869698631475e-05,
+      6.10755076376008e-05,
+      8.183831320248077e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "energy",
+    "quarter_means": [
+      135.83084717057366,
+      156.09446635917658,
+      173.6013018748503,
+      188.06572383077116
+    ],
+    "quarter_variances": [
+      33.697293626171,
+      29.49709444760727,
+      21.86364355621999,
+      14.74295514286964
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      26911.64184195087,
+      31106.252619015686,
+      34602.754874158316,
+      37490.16046153011
+    ],
+    "quarter_variances": [
+      1813956.1737478692,
+      1174644.2210474128,
+      873912.4713947674,
+      585200.4247767188
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.7341598763456991,
+      0.9820594305901786,
+      1.0806798551573937,
+      1.0739766909635067
+    ],
+    "quarter_variances": [
+      0.016167032639904027,
+      0.0019751621497457465,
+      0.0003683093523158175,
+      0.00023229907041474957
+    ],
+    "iat_physical_if_resolved": 0.9320648008821766,
+    "ess_per_second_if_resolved": 3.8314887576429077
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      1.8021057740043966,
+      1.7894458125501183,
+      1.8783613419352208,
+      1.9617100825044471
+    ],
+    "quarter_variances": [
+      0.026117575826892385,
+      0.000973057356983202,
+      0.0006837160235534134,
+      0.0010139412955167324
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "train_loss",
+    "quarter_means": [
+      0.6452185852108319,
+      0.0716700481871076,
+      0.0688370939060125,
+      0.05831983051842207
+    ],
+    "quarter_variances": [
+      1.2040318019594467,
+      0.0007999698123276362,
+      0.0008315705499791871,
+      0.00060936502822952
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6200039760438201,
+      0.633174033316517,
+      0.6272132698803269,
+      0.6173731479750444
+    ],
+    "quarter_variances": [
+      0.0003043783073200538,
+      0.0001241285591934219,
+      4.193593077594481e-05,
+      0.0001048003574212942
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "energy",
+    "quarter_means": [
+      251.98132771565463,
+      251.02505428099496,
+      250.95395693667092,
+      251.33252874932705
+    ],
+    "quarter_variances": [
+      1.1922147860350176,
+      0.10012254773287343,
+      0.14806203468171472,
+      0.11811464017298104
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      50150.21070124845,
+      50066.77691906384,
+      50055.74105661831,
+      50137.14410523
+    ],
+    "quarter_variances": [
+      3475.4692060097864,
+      3664.3820255719897,
+      6304.13567415029,
+      4075.4756768132293
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.170111248402926,
+      1.2389992749772802,
+      1.2128291193466278,
+      1.176976785317259
+    ],
+    "quarter_variances": [
+      0.007584903512087518,
+      0.0013304611501061363,
+      0.0007084432823605356,
+      0.001001899161974293
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.3745281387233024,
+      2.2584416901474733,
+      2.258069578156358,
+      2.2576029635435217
+    ],
+    "quarter_variances": [
+      0.06264172146951974,
+      9.954567764220135e-05,
+      6.583087391189992e-05,
+      5.985245122931323e-05
+    ],
+    "iat_physical_if_resolved": 0.8263863041355338,
+    "ess_per_second_if_resolved": 4.0655740198653625
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "train_loss",
+    "quarter_means": [
+      0.7259372712106746,
+      0.05781215261976969,
+      0.05842274335076036,
+      0.049439996425408216
+    ],
+    "quarter_variances": [
+      1.8341432542266378,
+      0.0004581198578837199,
+      0.0008701610676163143,
+      0.00025869559060307375
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6298345930190511,
+      0.6183184115332915,
+      0.6220127613359168,
+      0.6179912315872126
+    ],
+    "quarter_variances": [
+      6.472633532286384e-05,
+      2.4855304976976085e-05,
+      2.718971589021236e-05,
+      0.0001935732257608849
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "energy",
+    "quarter_means": [
+      250.3102880226108,
+      250.53557995569048,
+      251.057168653862,
+      249.2202892341655
+    ],
+    "quarter_variances": [
+      1.8353748977249982,
+      0.2546298058357541,
+      0.24990621933106386,
+      0.3452952000051632
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      49813.03077284971,
+      49984.18068259295,
+      50083.86682725349,
+      49716.947449427294
+    ],
+    "quarter_variances": [
+      3726.0326728066307,
+      9540.12188230561,
+      9021.933606060778,
+      14411.543497683271
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.0383937743033937,
+      1.1137287802119515,
+      1.1588235484874663,
+      1.1722239812072461
+    ],
+    "quarter_variances": [
+      0.002610434743431996,
+      0.0009674720995728216,
+      0.0007458216805008968,
+      0.003259286840400164
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.381145716694108,
+      2.254400395632051,
+      2.254852374468796,
+      2.246495932221033
+    ],
+    "quarter_variances": [
+      0.07679349596041904,
+      9.358935733245781e-05,
+      9.907567133493598e-05,
+      7.06030858591509e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "train_loss",
+    "quarter_means": [
+      0.34881892912219237,
+      0.0464420261786153,
+      0.047045212820745134,
+      0.04152726735234464
+    ],
+    "quarter_variances": [
+      0.6578725657462479,
+      0.00031900047752432217,
+      0.000419242290541689,
+      0.0002156653612854254
+    ],
+    "iat_physical_if_resolved": 0.8490974398713724,
+    "ess_per_second_if_resolved": 3.8240113227226473
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.8244776330936997,
+      0.8026680569476753,
+      0.7798851590285665,
+      0.722496095560745
+    ],
+    "quarter_variances": [
+      0.00035792624673285306,
+      0.0001181610613799884,
+      0.00032165744412036075,
+      0.0001925837960078994
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "energy",
+    "quarter_means": [
+      471.3496638656719,
+      430.44147926924666,
+      397.5991510658758,
+      369.54482955080937
+    ],
+    "quarter_variances": [
+      177.26871495171576,
+      111.97603901899522,
+      67.52072390065963,
+      66.8486348039954
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      93981.98303808564,
+      85874.12583849046,
+      79313.35585952776,
+      73719.78707304878
+    ],
+    "quarter_variances": [
+      6554759.005913515,
+      4470103.301873932,
+      2681294.9250974157,
+      2664129.7896093056
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      2.1818594922428654,
+      2.048816101231647,
+      1.970653110832576,
+      1.808733836426352
+    ],
+    "quarter_variances": [
+      0.0034083048006198413,
+      0.0012805480739152514,
+      0.006940545764090578,
+      0.0020273927388282193
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B1",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.166677570367443,
+      2.9473330453024267,
+      2.8355593267037404,
+      2.7334629668903223
+    ],
+    "quarter_variances": [
+      0.06508319213163911,
+      0.0013042996934165333,
+      0.0009427254270125375,
+      0.000833154947492273
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "train_loss",
+    "quarter_means": [
+      18.130863882076625,
+      2.1727755684870234,
+      0.8439160044826645,
+      0.7210339601788062
+    ],
+    "quarter_variances": [
+      181.08497791471027,
+      0.8583146980348876,
+      0.019236605389241872,
+      0.003937960140399971
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5123170437071483,
+      0.5442565104700716,
+      0.5685604601958724,
+      0.6028465205933052
+    ],
+    "quarter_variances": [
+      0.00013926387605410774,
+      0.0001412528577266827,
+      0.00017174597614026292,
+      0.00019613416519021772
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "energy",
+    "quarter_means": [
+      341.37591926316423,
+      354.9980367064361,
+      379.91757047930776,
+      403.0512004007015
+    ],
+    "quarter_variances": [
+      36.18579227940274,
+      52.14066592113102,
+      48.7558348095346,
+      41.087048892387116
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      64463.21199806113,
+      70275.51767304518,
+      75486.4212081339,
+      80106.8295922326
+    ],
+    "quarter_variances": [
+      2933298.579346098,
+      2587501.7333762557,
+      1993312.594114902,
+      1646135.7465985084
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.7431963126255916,
+      1.1581382181786128,
+      1.3132387473244647,
+      1.436814783487771
+    ],
+    "quarter_variances": [
+      0.03528055905863598,
+      0.004303230742898983,
+      0.0011017773722799416,
+      0.0013120429807434832
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      4.083247430937117,
+      2.893162014436412,
+      2.901252904903347,
+      2.9903452466230385
+    ],
+    "quarter_variances": [
+      1.3806076029030234,
+      0.0038309594936479963,
+      0.0027256096323997,
+      0.0038990006136081076
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "train_loss",
+    "quarter_means": [
+      14.481831554381879,
+      1.5723404450483383,
+      0.7005827462442844,
+      0.5522142898934521
+    ],
+    "quarter_variances": [
+      186.74067978837593,
+      0.20931087071318932,
+      0.018000209294878295,
+      0.00615478282919815
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.546442826885565,
+      0.5506556058096626,
+      0.5701538663597718,
+      0.5903520385006666
+    ],
+    "quarter_variances": [
+      0.00031673532290810565,
+      3.5857846783955874e-05,
+      0.0001222902094215204,
+      4.200817116538891e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "energy",
+    "quarter_means": [
+      638.4794240346359,
+      626.6335062305408,
+      626.5073249455018,
+      627.8799740351493
+    ],
+    "quarter_variances": [
+      175.0493655241609,
+      0.23078537153519607,
+      0.12110294775523586,
+      0.12586459044810092
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      124491.49362606487,
+      124633.8629530344,
+      124751.70629701133,
+      125035.79376705935
+    ],
+    "quarter_variances": [
+      4690.164740342421,
+      1854.5493171176313,
+      6872.56176249825,
+      3600.9109130606917
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.2320994799436946,
+      1.5134808162562774,
+      1.6385685713606446,
+      1.719032727967209
+    ],
+    "quarter_variances": [
+      0.017650037267381832,
+      0.0006850156454502867,
+      0.0012106051863550453,
+      0.0002525506287671992
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      4.837403765142758,
+      3.725909461635744,
+      3.670821880829003,
+      3.675678592053594
+    ],
+    "quarter_variances": [
+      1.7635543342203295,
+      0.0035890591739975533,
+      0.004141624402528545,
+      0.0032416943505265677
+    ],
+    "iat_physical_if_resolved": 0.05573451108703381,
+    "ess_per_second_if_resolved": 10.411628634164664
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "train_loss",
+    "quarter_means": [
+      13.558898447682273,
+      1.2160011561426476,
+      0.6616653838050897,
+      0.610154881688498
+    ],
+    "quarter_variances": [
+      165.45332333048384,
+      0.2810335526429598,
+      0.00322290593661588,
+      0.0038692931839262594
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6118809159925566,
+      0.6505365656534201,
+      0.6568137604528148,
+      0.6274392099176903
+    ],
+    "quarter_variances": [
+      0.00022314064356288997,
+      0.00022405188029257615,
+      1.9746034868815707e-05,
+      4.951907799348861e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "energy",
+    "quarter_means": [
+      636.9223048764934,
+      624.5241533027961,
+      625.0655800174104,
+      626.135056944417
+    ],
+    "quarter_variances": [
+      164.94128283583217,
+      0.5256264182325764,
+      0.7927437546081105,
+      0.14504425109428715
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      124364.51928607581,
+      124268.35637665213,
+      124451.35958449505,
+      124679.62640970905
+    ],
+    "quarter_variances": [
+      3142.262073204649,
+      4770.392047173761,
+      29015.438881259477,
+      5406.908996072929
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.232647998745663,
+      1.5730962107142359,
+      1.717693368904122,
+      1.7014160113466188
+    ],
+    "quarter_variances": [
+      0.024151823227991982,
+      0.005979462905818889,
+      0.00014942457787073843,
+      0.00036817090306122597
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      4.778008089400893,
+      3.69935408263333,
+      3.663283795001829,
+      3.6629156142458728
+    ],
+    "quarter_variances": [
+      1.351795415637092,
+      0.004431613466839683,
+      0.002618378858474039,
+      0.0019862723250337676
+    ],
+    "iat_physical_if_resolved": 0.043355857885402714,
+    "ess_per_second_if_resolved": 13.34081303174712
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "train_loss",
+    "quarter_means": [
+      12.081295901734878,
+      0.8073983022804458,
+      0.5807924281582626,
+      0.5755699125983369
+    ],
+    "quarter_variances": [
+      236.44981781710445,
+      0.04395499035258384,
+      0.007938810737903408,
+      0.005233931272750658
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6924990664555767,
+      0.7039050386830144,
+      0.7089601001907245,
+      0.7196663107763956
+    ],
+    "quarter_variances": [
+      0.0004932645921022205,
+      9.426264113687693e-05,
+      3.496700370160529e-05,
+      6.401008849485158e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "energy",
+    "quarter_means": [
+      1207.6361126188876,
+      1143.8145051385907,
+      1094.3936259909524,
+      1050.8696330949663
+    ],
+    "quarter_variances": [
+      886.6112424608906,
+      236.4793427849399,
+      183.86231896384115,
+      128.39924083391574
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      238629.5680271339,
+      228073.35085407636,
+      218248.40459941156,
+      209527.70256063805
+    ],
+    "quarter_variances": [
+      10340967.040302219,
+      9243507.415719658,
+      7263651.335079152,
+      5123091.9349606335
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.9255812651865505,
+      2.112282052742564,
+      2.056648452589094,
+      2.124440303342069
+    ],
+    "quarter_variances": [
+      0.0072112587730196786,
+      0.0005106268016768435,
+      0.00039353972929833395,
+      0.000706990873209517
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      6.086349815745041,
+      4.903497105021184,
+      4.791700254766727,
+      4.70026864634671
+    ],
+    "quarter_variances": [
+      2.7542380529809556,
+      0.003775730954499378,
+      0.0036818123361660993,
+      0.0028603612923605005
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "train_loss",
+    "quarter_means": [
+      10.118488621541724,
+      0.7354010400019935,
+      0.5878042606521123,
+      0.606825720147683
+    ],
+    "quarter_variances": [
+      152.15839841936622,
+      0.028544010528804443,
+      0.0088122891689115,
+      0.0051563516273029604
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5214529190018973,
+      0.5669927679140244,
+      0.5924298321907476,
+      0.6402320264189618
+    ],
+    "quarter_variances": [
+      0.0002545523806170621,
+      0.00018981265279626028,
+      0.0002934882864163215,
+      0.0003028532061196497
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "energy",
+    "quarter_means": [
+      348.03843622795523,
+      391.4524312378705,
+      434.0195099487737,
+      468.5844585584253
+    ],
+    "quarter_variances": [
+      82.22309598741751,
+      186.14649000924157,
+      121.56342162149286,
+      83.77772738345139
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      67344.98071533292,
+      77803.90551972682,
+      86317.10115606376,
+      93192.2149275135
+    ],
+    "quarter_variances": [
+      10691916.141001118,
+      7559244.510602316,
+      4820832.661963493,
+      3352873.680754688
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.956035223799145,
+      1.3580020793875753,
+      1.476959926242278,
+      1.613246560568109
+    ],
+    "quarter_variances": [
+      0.06847344094409917,
+      0.002183824492930587,
+      0.0011630566496645188,
+      0.0014580917118679332
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.479479947689901,
+      2.93564528487153,
+      3.0837347848858,
+      3.205094733377409
+    ],
+    "quarter_variances": [
+      0.9232378835280449,
+      0.003621232863246263,
+      0.004448150260581972,
+      0.003991262852382405
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "train_loss",
+    "quarter_means": [
+      7.896708248781771,
+      0.7357738342297031,
+      0.5527028885538411,
+      0.5275405816678627
+    ],
+    "quarter_variances": [
+      133.67623202395254,
+      0.004837111247677426,
+      0.004650124372913852,
+      0.007199369839650282
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5547847890750608,
+      0.5681743169701678,
+      0.5929509598820222,
+      0.6053963700549067
+    ],
+    "quarter_variances": [
+      0.0001918095736215667,
+      6.315132981034348e-05,
+      9.884347212664238e-05,
+      0.00011385555806224445
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "energy",
+    "quarter_means": [
+      632.651695812431,
+      626.4871811648841,
+      627.094208548728,
+      628.6475754442445
+    ],
+    "quarter_variances": [
+      119.86368733341467,
+      0.1229195931369743,
+      0.23841922345192515,
+      0.13736581805867726
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      124603.86058938093,
+      124739.63721562822,
+      124872.86180134617,
+      125170.0313615818
+    ],
+    "quarter_variances": [
+      9648.179506892871,
+      4426.473209874958,
+      9659.386273587683,
+      4154.112959312605
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.3885476933956529,
+      1.6425770020106858,
+      1.741757322754705,
+      1.8159024437340314
+    ],
+    "quarter_variances": [
+      0.03402260069121165,
+      0.00029325179884244794,
+      0.0010751842927263654,
+      0.000559449512250936
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      4.2602929482962235,
+      3.682230335764193,
+      3.6742715091408242,
+      3.6809003367020274
+    ],
+    "quarter_variances": [
+      1.1652674762247455,
+      0.002578147250603076,
+      0.004612038496869111,
+      0.003013527911892396
+    ],
+    "iat_physical_if_resolved": 0.05991493226656588,
+    "ess_per_second_if_resolved": 14.491763113587059
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "train_loss",
+    "quarter_means": [
+      7.260018958561071,
+      0.6203115127117156,
+      0.5799649647830034,
+      0.5450381349674451
+    ],
+    "quarter_variances": [
+      116.43059242248903,
+      0.015605811577856326,
+      0.004890141844285989,
+      0.005596556625277946
+    ],
+    "iat_physical_if_resolved": 0.9288106613041824,
+    "ess_per_second_if_resolved": 0.9356355928697783
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6275179021434598,
+      0.6777864886125196,
+      0.6764732564527605,
+      0.6294789981922313
+    ],
+    "quarter_variances": [
+      0.0004940432062703289,
+      0.00034844406738369617,
+      5.3070383472308884e-05,
+      0.0001337788674936528
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "energy",
+    "quarter_means": [
+      630.8314561682496,
+      624.109457586252,
+      625.6476244770016,
+      627.5830889833235
+    ],
+    "quarter_variances": [
+      114.10707843376471,
+      0.2573249997118577,
+      1.612909280470348,
+      0.17653172991878055
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      124367.15792650399,
+      124270.70417734675,
+      124553.54326243159,
+      124963.72763429787
+    ],
+    "quarter_variances": [
+      4942.192372042208,
+      10022.341563482421,
+      62538.46612231444,
+      6859.314213456219
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.3885180617348274,
+      1.7085001494452854,
+      1.8399545600485252,
+      1.7755301414933136
+    ],
+    "quarter_variances": [
+      0.04061781391538463,
+      0.005953816692391307,
+      0.0004742706572700448,
+      0.0009920010040916825
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      4.222456899530488,
+      3.673599010510234,
+      3.6704354121401987,
+      3.6714443002651183
+    ],
+    "quarter_variances": [
+      0.9350554773216236,
+      0.0048934547603131295,
+      0.003241486375947551,
+      0.0032794330637282054
+    ],
+    "iat_physical_if_resolved": 0.07951779389754657,
+    "ess_per_second_if_resolved": 10.928727661544475
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "train_loss",
+    "quarter_means": [
+      6.352436283613113,
+      0.5612425111007822,
+      0.5628248841715563,
+      0.550372954624679
+    ],
+    "quarter_variances": [
+      144.9375706576293,
+      0.0036667721483884894,
+      0.008002019757869799,
+      0.009062079529878295
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6936281342881435,
+      0.7003435211462833,
+      0.6970694430956893,
+      0.7107249459413809
+    ],
+    "quarter_variances": [
+      0.00035488992814051155,
+      0.00010151321214252025,
+      0.00011817482438929497,
+      0.00013591483429631386
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "energy",
+    "quarter_means": [
+      1175.35931783755,
+      1073.043006728994,
+      992.0485511849597,
+      927.144313182518
+    ],
+    "quarter_variances": [
+      1581.5870500055057,
+      685.7687942965156,
+      448.8077204714876,
+      256.2689492698692
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      233304.0435418174,
+      213970.83547415704,
+      197802.80489964335,
+      184802.56908105782
+    ],
+    "quarter_variances": [
+      38108126.8266093,
+      27373914.72622555,
+      17831663.993420735,
+      10214245.229885368
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.9893310758798373,
+      2.1020694776864044,
+      1.9773614420570658,
+      2.064875858083166
+    ],
+    "quarter_variances": [
+      0.009107275007875042,
+      0.0006652451655071091,
+      0.000756063045958102,
+      0.0013841016227264561
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "source",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      5.479294872356751,
+      4.746916629356515,
+      4.5668852916703475,
+      4.424137154224034
+    ],
+    "quarter_variances": [
+      1.6100181065828105,
+      0.005385414857310358,
+      0.0050480670712771914,
+      0.004203596052245144
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "train_loss",
+    "quarter_means": [
+      3.9867024093921257,
+      0.3326930149112766,
+      0.12621454863384743,
+      0.18341627884719747
+    ],
+    "quarter_variances": [
+      11.418985273113337,
+      0.0267049324710944,
+      0.0008210752776336946,
+      0.00026193715726150027
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5489315628050524,
+      0.5807895480552427,
+      0.5836569473695185,
+      0.584580843101083
+    ],
+    "quarter_variances": [
+      0.00010468399213995866,
+      3.6298080835347216e-05,
+      2.8925634533642994e-05,
+      1.2031402263112335e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "energy",
+    "quarter_means": [
+      327.5233671267271,
+      353.17255018935305,
+      378.4803185320363,
+      402.0435448775545
+    ],
+    "quarter_variances": [
+      40.05794750807139,
+      57.22141824600863,
+      50.62953111890698,
+      42.79109875417848
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      64557.84591175373,
+      70384.77106765048,
+      75477.61853340814,
+      80164.7156060653
+    ],
+    "quarter_variances": [
+      3457906.3618520536,
+      2363680.5849620295,
+      2017103.4152986598,
+      1691456.0044492811
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.5979481268531008,
+      0.7328014689514635,
+      0.7728090530894214,
+      0.8292404547045373
+    ],
+    "quarter_variances": [
+      0.003147736914294583,
+      0.0007011078882506106,
+      0.00017839927876326723,
+      0.0010612132896309268
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 0,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.0214272398152473,
+      2.695769451080312,
+      2.7711867448097753,
+      2.865476155255633
+    ],
+    "quarter_variances": [
+      0.13516759976082274,
+      0.00022423417721068105,
+      0.0008332064900740723,
+      0.0007867299714227153
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "train_loss",
+    "quarter_means": [
+      3.8590329628885587,
+      0.23674407243953763,
+      0.13686989898602092,
+      0.09481053008582975
+    ],
+    "quarter_variances": [
+      17.604524796407276,
+      0.008739215572349917,
+      0.0019174888297217722,
+      0.0017142466555623182
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6688011517726433,
+      0.715902230843333,
+      0.7139387800000614,
+      0.6819712613464857
+    ],
+    "quarter_variances": [
+      0.0005127252962406874,
+      0.00029827354192495776,
+      0.00015633705695248403,
+      0.0001842345512741614
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "energy",
+    "quarter_means": [
+      629.4560062780874,
+      626.5131359988284,
+      626.6720810426746,
+      626.3276598960449
+    ],
+    "quarter_variances": [
+      16.191990514371994,
+      0.08732844863292755,
+      0.07707215818470338,
+      0.10515661286296657
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      124903.46537262952,
+      125000.40253945693,
+      125029.72689174421,
+      124963.05604344081
+    ],
+    "quarter_variances": [
+      2527.2092825746467,
+      4059.862018759465,
+      2786.201216908603,
+      3589.505129949814
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.86371716164096,
+      1.0195033832833307,
+      1.109261347974064,
+      1.1340553190039928
+    ],
+    "quarter_variances": [
+      0.0011778947561276378,
+      0.0021583749007331606,
+      0.00011948033510314626,
+      0.0001278679292192556
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 1,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      4.0187231096463885,
+      3.574074697360406,
+      3.5647539737853062,
+      3.5600380657527353
+    ],
+    "quarter_variances": [
+      0.3544298665610088,
+      0.000314605725361087,
+      0.000120294822462673,
+      0.00014919045447591686
+    ],
+    "iat_physical_if_resolved": 0.4953617288151865,
+    "ess_per_second_if_resolved": 0.8904119328952983
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "train_loss",
+    "quarter_means": [
+      2.830180673602216,
+      0.16075461030328725,
+      0.11901104477820444,
+      0.12543697538737827
+    ],
+    "quarter_variances": [
+      11.062468693403487,
+      0.0020940927075608694,
+      0.0010268618399894786,
+      0.0005801119763384506
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6287333470055723,
+      0.6457002159619245,
+      0.6361468118673885,
+      0.6279976274373833
+    ],
+    "quarter_variances": [
+      0.00017625394602346044,
+      1.8293512998715162e-05,
+      6.5626280438678994e-06,
+      2.460312122713326e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "energy",
+    "quarter_means": [
+      629.2716170011247,
+      627.6278634541893,
+      628.2872369138947,
+      628.0527675338813
+    ],
+    "quarter_variances": [
+      10.0774106508231,
+      0.05232707784717689,
+      0.08864503461914093,
+      0.07924329802994609
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      125013.81455113764,
+      125191.82138823478,
+      125337.60356042476,
+      125287.35497644669
+    ],
+    "quarter_variances": [
+      10806.7032544603,
+      1855.7919921295704,
+      3751.2672134272148,
+      3513.8424076902684
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.0978908574674047,
+      1.2064015221698303,
+      1.1841664535941279,
+      1.1924445410083298
+    ],
+    "quarter_variances": [
+      0.002669260297682843,
+      0.00022489347998379353,
+      6.5598736352522e-05,
+      0.0003417074673781035
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 2,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.903396907252562,
+      3.5709041648837854,
+      3.567735991591959,
+      3.569301083822109
+    ],
+    "quarter_variances": [
+      0.17237770966081184,
+      0.00015905001693347886,
+      0.00021876746525660866,
+      9.186366168383697e-05
+    ],
+    "iat_physical_if_resolved": 0.19216406964359745,
+    "ess_per_second_if_resolved": 2.3067609868425385
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "train_loss",
+    "quarter_means": [
+      2.4230466689542336,
+      0.14663768661814294,
+      0.1370906963127567,
+      0.12775937523569858
+    ],
+    "quarter_variances": [
+      13.524070668881107,
+      0.0017952480481580684,
+      0.0011496499507958249,
+      0.0007807017996086143
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.8131570884094653,
+      0.8093317298248917,
+      0.7636969695935228,
+      0.7515310328631511
+    ],
+    "quarter_variances": [
+      3.220369016208082e-05,
+      0.00010264509375069101,
+      0.00011595338569177422,
+      8.691004946617847e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "energy",
+    "quarter_means": [
+      1197.4654452191332,
+      1141.142452998875,
+      1092.7170786097572,
+      1047.264336391193
+    ],
+    "quarter_variances": [
+      389.035445373981,
+      217.1137671598031,
+      185.00196973610136,
+      151.3233087492608
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      238511.75960572885,
+      227719.4144294599,
+      218051.76386164885,
+      208972.88158795334
+    ],
+    "quarter_variances": [
+      11242169.94942874,
+      8637521.212196643,
+      7389655.407022255,
+      6026694.977757246
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.9868804172281345,
+      1.918994531965614,
+      1.8569348841600608,
+      1.8177352609527355
+    ],
+    "quarter_variances": [
+      0.0002995248801111989,
+      0.0004264583671708076,
+      0.00035980431875920477,
+      0.0019025222944182897
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.001,
+    "lane": 3,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      5.2408599868183,
+      4.80296307209986,
+      4.699971074225337,
+      4.603977715234822
+    ],
+    "quarter_variances": [
+      0.3096231245670196,
+      0.001163358801943395,
+      0.001054980445978339,
+      0.0009003257372463744
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "train_loss",
+    "quarter_means": [
+      2.0920718094453217,
+      0.1485942091531884,
+      0.11564654233705203,
+      0.15922726310906557
+    ],
+    "quarter_variances": [
+      8.198607194595583,
+      0.0010646535701924911,
+      0.0013365951520889299,
+      0.00038602387986168615
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.5623786511105192,
+      0.5985309010042286,
+      0.6011050890871005,
+      0.6035181419276401
+    ],
+    "quarter_variances": [
+      0.0003730444960068845,
+      2.6877271156716692e-05,
+      3.570672914809805e-05,
+      1.7738361562208482e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "energy",
+    "quarter_means": [
+      340.4911554704813,
+      391.34669054827356,
+      433.1795106166071,
+      468.0892766114646
+    ],
+    "quarter_variances": [
+      232.16256656630426,
+      176.91093299264526,
+      124.6585064273753,
+      83.44829858726183
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      67510.02424331111,
+      78034.78316411262,
+      86395.81379241655,
+      93345.96789169764
+    ],
+    "quarter_variances": [
+      12114257.310349045,
+      7064859.38967681,
+      4957821.49775009,
+      3302099.9860379603
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.6791699555843066,
+      0.8193444148457878,
+      0.8678360897497975,
+      0.9601679118938297
+    ],
+    "quarter_variances": [
+      0.007293207476315918,
+      0.0006028966931162585,
+      0.0003321170065103926,
+      0.0020381541259467356
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 0,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      2.8537616700681836,
+      2.8205789863709207,
+      2.9635804333759044,
+      3.087755549608756
+    ],
+    "quarter_variances": [
+      0.08191759850725436,
+      0.0021265400251955437,
+      0.0017776075286615033,
+      0.0012336132878766242
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "train_loss",
+    "quarter_means": [
+      1.9406868937967408,
+      0.14407854785342214,
+      0.13779417238647107,
+      0.11345795156477845
+    ],
+    "quarter_variances": [
+      10.830625081787755,
+      0.0010805105771526003,
+      0.0016791291164800846,
+      0.0016260621247673672
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6872410181454278,
+      0.7346552791275788,
+      0.7028360748895099,
+      0.6610296143671845
+    ],
+    "quarter_variances": [
+      0.0008596921485724471,
+      0.0003186216536774435,
+      0.0003348155293973368,
+      0.000219868740118948
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "energy",
+    "quarter_means": [
+      627.9541438173982,
+      627.0418197082978,
+      627.5723853339159,
+      627.2217262630344
+    ],
+    "quarter_variances": [
+      9.438101190343138,
+      0.26652971881241255,
+      0.10168890930422556,
+      0.1647890540837443
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      124976.10260069117,
+      125110.22062335853,
+      125193.10166914921,
+      125121.30359380339
+    ],
+    "quarter_variances": [
+      6143.501873729701,
+      9429.599540243935,
+      3704.386668860129,
+      6251.0832525062
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      0.9063551361163996,
+      1.0773104349213911,
+      1.1752662526267492,
+      1.201400273962133
+    ],
+    "quarter_variances": [
+      0.0024504045560402145,
+      0.002866323263628712,
+      0.00015041803035862415,
+      0.00020382725263848623
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 1,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.7734620669628636,
+      3.5690007538221353,
+      3.568906526791568,
+      3.5640770592557987
+    ],
+    "quarter_variances": [
+      0.17236280168138665,
+      0.0002499473114233371,
+      0.0001640077272927083,
+      0.00013051641523535742
+    ],
+    "iat_physical_if_resolved": 0.5521301984061672,
+    "ess_per_second_if_resolved": 1.711185536017509
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "train_loss",
+    "quarter_means": [
+      1.451055033642539,
+      0.13499002454911116,
+      0.1256868876858981,
+      0.12256269855665479
+    ],
+    "quarter_variances": [
+      6.561168391274556,
+      0.000708193337458814,
+      0.0012213851630796836,
+      0.0007568016844393733
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.6387022880816758,
+      0.6519008521403178,
+      0.6328010485720171,
+      0.6208364810419079
+    ],
+    "quarter_variances": [
+      0.00030169759531797994,
+      5.36801986605483e-05,
+      2.905227021744117e-05,
+      2.9861012068456028e-05
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "energy",
+    "quarter_means": [
+      627.8842424242022,
+      627.6471660394583,
+      628.0908481488788,
+      627.8234833630867
+    ],
+    "quarter_variances": [
+      6.723976464379369,
+      0.14045385543502287,
+      0.12057587046836338,
+      0.16845907793756348
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      125001.43447212057,
+      125193.5166088262,
+      125292.11024701389,
+      125237.28055108472
+    ],
+    "quarter_variances": [
+      18040.5138030944,
+      5316.62527447078,
+      5109.452593970731,
+      7712.334895803943
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.1408120239653294,
+      1.2356743766224803,
+      1.2036880208987446,
+      1.2116143272850082
+    ],
+    "quarter_variances": [
+      0.0036546061424131094,
+      0.00033008932238276793,
+      0.0001190265387302174,
+      0.0005480697307471715
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 2,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      3.7296236527627555,
+      3.5715081838999563,
+      3.569749456891151,
+      3.569670921764609
+    ],
+    "quarter_variances": [
+      0.10202084828493281,
+      0.000171032554323702,
+      0.0003848490803620751,
+      8.535259029136848e-05
+    ],
+    "iat_physical_if_resolved": 0.3194307348634003,
+    "ess_per_second_if_resolved": 2.950843443360391
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "train_loss",
+    "quarter_means": [
+      1.1958833811412162,
+      0.12957669680980874,
+      0.126552876014788,
+      0.1288453905984501
+    ],
+    "quarter_variances": [
+      6.774161734553162,
+      0.00160917698899034,
+      0.0011641982006573173,
+      0.0015318385506385718
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "test_loss",
+    "quarter_means": [
+      0.8160532785437087,
+      0.7943805685275529,
+      0.7252823970764898,
+      0.6998831601415201
+    ],
+    "quarter_variances": [
+      5.2224745592979196e-05,
+      0.00031668394069159434,
+      0.00022780125738909978,
+      0.00018554120996995663
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "energy",
+    "quarter_means": [
+      1168.2883824622375,
+      1069.2027061920023,
+      989.6452527543709,
+      922.9243709069733
+    ],
+    "quarter_variances": [
+      1124.7173489367422,
+      641.5671573246938,
+      450.3620735514873,
+      290.387935650587
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "hidden_sq_norm",
+    "quarter_means": [
+      232928.44268749445,
+      213362.8523742024,
+      197480.99583593578,
+      184153.39556268693
+    ],
+    "quarter_variances": [
+      40694150.798116975,
+      25571263.14683126,
+      17966541.749029644,
+      11567785.099163484
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "readout_mean_sq",
+    "quarter_means": [
+      1.960228514898893,
+      1.8070940993443494,
+      1.6909765589419568,
+      1.6228381623522627
+    ],
+    "quarter_variances": [
+      0.0007441718334503735,
+      0.001285140131126347,
+      0.0007749358921036722,
+      0.002880860855889733
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  },
+  {
+    "case": "B2",
+    "role": "scratch",
+    "dt": 0.002,
+    "lane": 3,
+    "metric": "gradient_norm",
+    "quarter_means": [
+      5.007082593921041,
+      4.649168248202627,
+      4.473112812757806,
+      4.322470393394343
+    ],
+    "quarter_variances": [
+      0.17455342726763878,
+      0.003354940822170736,
+      0.0028206614585459203,
+      0.001853853068735222
+    ],
+    "iat_physical_if_resolved": null,
+    "ess_per_second_if_resolved": null
+  }
+]

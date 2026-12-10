@@ -1,0 +1,7 @@
+{"group": "auxiliary_freeze", "end": 800000, "burn": 100000, "accepted": false, "test": {"rhat": 1.1302641608486168, "bulk_ess": 24.143260955607897, "mcse": 0.004915910417966971}, "seconds": 4.6250002924352884e-05}
+{"group": "auxiliary_freeze", "end": 3000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.0416771806295355, "bulk_ess": 94.69525393210789, "mcse": 0.002793917738371552}, "seconds": 2.0750041585415602e-05}
+{"group": "auxiliary_freeze", "end": 12000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.015463451539238, "bulk_ess": 278.9653938444227, "mcse": 0.0018907715769761768}, "seconds": 42.867328624997754}
+{"group": "auxiliary_freeze", "end": 20000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.0059568862364883, "bulk_ess": 522.8832096560727, "mcse": 0.0013601629590719237}, "seconds": 89.11903204204282}
+{"group": "auxiliary_freeze", "end": 30000000, "burn": 100000, "accepted": false, "test": {"rhat": 1.001885732535157, "bulk_ess": 793.375893949734, "mcse": 0.0011110286757159786}, "seconds": 127.1087394579663}
+{"group": "auxiliary_gamma1", "end": 400000, "burn": 100000, "accepted": false, "test": {"rhat": 1.3513789814261794, "bulk_ess": 9.660862665343357, "mcse": 0.012046325020959052}, "seconds": 159.43380304198945}
+{"group": "auxiliary_gamma1_half", "end": 800000, "burn": 200000, "accepted": false, "test": {"rhat": 1.1601447172234387, "bulk_ess": 20.874144236254764, "mcse": 0.007073030000043969}, "seconds": 350.1842306670151}

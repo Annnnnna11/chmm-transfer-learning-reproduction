@@ -1,0 +1,7 @@
+{
+  "historical_step": 1000000,
+  "origin": "results/chmm/slow_mixing/chains/source/C/lane0.npz",
+  "sha256": "d768ffe19714688f8c5749deb13a3492eba048f640c99e606cbb0ea0270cfd14",
+  "condition_sha256": "",
+  "method": "C"
+}
