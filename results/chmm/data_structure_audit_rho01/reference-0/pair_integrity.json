@@ -1,0 +1,36 @@
+{
+  "column_bundle": "results\\chmm\\data\\reference.npz",
+  "column_sha256": "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b",
+  "row_target_file": "row_target_data.npz",
+  "row_sha256": "9fc65f8dc71efdacad98b37f625b13a24b95871e59e1d428d9386c00f11bbc22",
+  "identical_fields": [
+    "fs",
+    "feature_noise",
+    "theta_s",
+    "theta_t",
+    "teacher_noise",
+    "cs",
+    "ct",
+    "ctest",
+    "c_source_test",
+    "xs",
+    "x_source_test",
+    "ys",
+    "yt",
+    "y_test",
+    "y_source_test"
+  ],
+  "target_label_counts": {
+    "train_positive": 99,
+    "test_positive": 4934
+  },
+  "feature_cross_moment": {
+    "column": 0.9026200276685071,
+    "row": 0.8982422923780577
+  },
+  "feature_variance": {
+    "column": 1.0019793647735464,
+    "row": 0.9975890868229333
+  },
+  "relative_teacher_energy_in_replaced_latents_column": 0.10644433672550302
+}

@@ -67,3 +67,7 @@ macOS arm64 上以 float64、CPU 和单 BLAS 线程运行。端到端小规模�
 ## 风险与阶段结论
 
 R01–R13 决策保持。R03/R04 的 CHMM 维度与列操作已在实际代码中通过检查，R08 增加了实作后的局部分支证据，R09 保留端到端未通过的诊断，R12 增加本机实测，R13 增加解析与采样矩对照。R06 完整作用量项和 R13 扩展公式继续延后。当前有数学复现与代码验证证据，正式理论验证、原图定性或定量复现仍待合格采样和比较。[风险登记](risks_and_open_questions.md)
+
+## 正式参考尺寸运行结案（ρ=0.1）
+
+墙钟 7.790 小时。Gate 1 为 Incomplete，Gate 2 为 Incomplete，配对 k=0。TypeError: Object of type bool is not JSON serializable。正式运行结果见 [运行报告](../results/chmm/formal_rho01/report.md)。

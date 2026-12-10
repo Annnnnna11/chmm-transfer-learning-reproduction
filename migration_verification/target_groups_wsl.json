@@ -1,0 +1,41 @@
+{
+  "processes": 4,
+  "threads": 4,
+  "steps_per_chain": 300,
+  "trials": {
+    "target": [
+      {
+        "group_ms_per_step": 7.137583906666691,
+        "slowest_worker_ms_per_step": 7.077264160000141,
+        "overlap_ms": 2090.1067540000327
+      },
+      {
+        "group_ms_per_step": 6.841081116666601,
+        "slowest_worker_ms_per_step": 6.841081116666601,
+        "overlap_ms": 2001.447325000015
+      },
+      {
+        "group_ms_per_step": 7.2569449166667255,
+        "slowest_worker_ms_per_step": 7.233779230000057,
+        "overlap_ms": 2091.2914019999675
+      }
+    ],
+    "freeze": [
+      {
+        "group_ms_per_step": 0.12788848000013786,
+        "slowest_worker_ms_per_step": 0.03257084000002426,
+        "overlap_ms": 0
+      },
+      {
+        "group_ms_per_step": 0.08462562999985342,
+        "slowest_worker_ms_per_step": 0.033716269999975644,
+        "overlap_ms": 0
+      },
+      {
+        "group_ms_per_step": 0.18221453666664428,
+        "slowest_worker_ms_per_step": 0.053185313333301565,
+        "overlap_ms": 0
+      }
+    ]
+  }
+}

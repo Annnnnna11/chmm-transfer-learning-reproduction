@@ -1,0 +1,10 @@
+{
+  "baseline_gain": -0.04960489952480962,
+  "endpoint_gains": {
+    "baseline": -0.04960489952480962,
+    "A_width": -0.004149564931975158,
+    "B_readout": -0.020839105796237156
+  },
+  "triggered_cases": [],
+  "additional_instance_ids": []
+}

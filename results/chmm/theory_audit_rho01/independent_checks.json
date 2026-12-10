@@ -1,0 +1,1830 @@
+{
+  "hashes": {
+    "config_sha256": "4e5a0f91d3189d7e4bb3182a81b6c239e874f46f7df50e3b645d32c6482fcb97",
+    "data_sha256": "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b",
+    "theory_sha256": "38fd4dc137886b51fbbd8b36b42ef0deadcac7f5e398ef2f02e38c4f39f86a63"
+  },
+  "checks": {
+    "0": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 1.0,
+          "max": 1.0,
+          "mean_diagonal": 1.0,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 1.841839557256909,
+          "max": 4.760516217701117,
+          "mean_diagonal": 2.8147317774049783,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.21006125266030629,
+          "max": 0.5429354560553153,
+          "mean_diagonal": 0.431977388256979,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.028646714794112932,
+          "max": 20.630698414650702,
+          "mean_diagonal": 0.3320681063745951,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.0,
+          "max": 0.0,
+          "mean_diagonal": 0.0,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 0
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.028646714794112932,
+          "max": 20.630698414650702,
+          "mean_diagonal": 0.3320681063745951,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.008286654158534195,
+          "max": 81.66796824868547,
+          "mean_diagonal": 0.33200633870348367,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.03944875151218257,
+          "max": 388.78168731456725,
+          "mean_diagonal": 1.2574550825263584,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.05276265249325491,
+          "max": 37.998436433941094,
+          "mean_diagonal": 0.6116161740241245,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.06276265249325477,
+          "max": 38.00843643394111,
+          "mean_diagonal": 0.6216161740241245,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.0,
+          "max": 0.0,
+          "mean_diagonal": 0.0,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 0
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 0.0,
+          "spectral_norm": 0.0,
+          "min_entry": 0.0,
+          "max_entry": 0.0
+        },
+        "quadrature_absolute_errors": [
+          2.601760959158215e-18,
+          1.7339459262446197e-18,
+          9.71445146547012e-17
+        ],
+        "scales": [
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "q_minus_r": 1.841839557256909,
+        "d_b": 0.5429354560553153,
+        "r_minus_c_sq_over_qs": 0.0
+      },
+      "test_derivatives": {
+        "mean_max_error": 1.3655743202889425e-14,
+        "variance_max_error": 1.27675647831893e-15,
+        "beta_test_derivative_absolute_error": 1.8451451477830005e-10
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 3.9299703075146297e-10,
+        "readout_envelope_absolute_error": 3.586997365800926e-11,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.0
+      }
+    },
+    "0.25": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.6508633541039808,
+          "max": 1.2291366458960193,
+          "mean_diagonal": 0.8933333333333334,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 1.8296100285923587,
+          "max": 4.76522443704271,
+          "mean_diagonal": 2.870865829775534,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.20945397909158314,
+          "max": 0.5465645598638125,
+          "mean_diagonal": 0.4154622492248461,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.024127564885542598,
+          "max": 18.8220738186485,
+          "mean_diagonal": 0.30067760977682106,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.0007334482953265211,
+          "max": 0.8923859862701385,
+          "mean_diagonal": 0.013784122420270417,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.023389154890113884,
+          "max": 17.929688054433083,
+          "mean_diagonal": 0.28689348735655057,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.008283043119658781,
+          "max": 83.8987813577096,
+          "mean_diagonal": 0.32154283983755894,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.03944873609768319,
+          "max": 388.78431043429816,
+          "mean_diagonal": 1.2466221227547185,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.04639948694671414,
+          "max": 36.16602572289872,
+          "mean_diagonal": 0.5777880834142174,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.056399486946714254,
+          "max": 36.17602572289872,
+          "mean_diagonal": 0.5877880834142174,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 6.98854810381829e-05,
+          "max": 0.08484919250487633,
+          "mean_diagonal": 0.0013116819735206836,
+          "symmetry_max_error": 1.0842021724855044e-19,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 8.530704985961718,
+          "spectral_norm": 8.461672696017722,
+          "min_entry": 0.009650643805334463,
+          "max_entry": 0.036838983987698116
+        },
+        "quadrature_absolute_errors": [
+          3.469446951953614e-18,
+          1.3877787807814457e-17,
+          1.249000902703301e-16
+        ],
+        "scales": [
+          1.0,
+          0.8400000000000001,
+          0.2,
+          0.04000000000000001
+        ],
+        "q_minus_r": 1.8296100285923587,
+        "d_b": 0.5465645598638125,
+        "r_minus_c_sq_over_qs": 0.09507429594585902
+      },
+      "test_derivatives": {
+        "mean_max_error": 1.524474990688418e-14,
+        "variance_max_error": 1.0824674490095276e-15,
+        "beta_test_derivative_absolute_error": 1.5959289445532931e-10
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 1.0789368851474301e-09,
+        "readout_envelope_absolute_error": 3.2269698024833815e-10,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.008487422751509476
+      }
+    },
+    "0.5": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.46977756970458157,
+          "max": 1.4191113191843072,
+          "mean_diagonal": 0.8518518518518517,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 1.711371344232942,
+          "max": 4.774284912750279,
+          "mean_diagonal": 2.9037412584546174,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.207420657210379,
+          "max": 0.5843267175004688,
+          "mean_diagonal": 0.4003169692454647,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.022357286457540447,
+          "max": 18.03251650677369,
+          "mean_diagonal": 0.2871999170300041,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.002125894423688184,
+          "max": 2.5659600911733413,
+          "mean_diagonal": 0.03965334926670702,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.02021800960429002,
+          "max": 15.466557018611795,
+          "mean_diagonal": 0.24754656776329712,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.008274547154755915,
+          "max": 87.79867153048247,
+          "mean_diagonal": 0.3170502755886199,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.03944862734982915,
+          "max": 388.80208364954126,
+          "mean_diagonal": 1.2426901716467418,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.04359926772601077,
+          "max": 34.943231370711985,
+          "mean_diagonal": 0.5568536537058669,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.053599267726010584,
+          "max": 34.95323137071199,
+          "mean_diagonal": 0.5668536537058669,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.0005546450516122421,
+          "max": 0.6680043356970122,
+          "mean_diagonal": 0.010331342071875343,
+          "symmetry_max_error": 8.673617379884035e-19,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 14.470492510214076,
+          "spectral_norm": 14.353230699201532,
+          "min_entry": 0.016328179688897753,
+          "max_entry": 0.06269195393473236
+        },
+        "quadrature_absolute_errors": [
+          2.0816681711721685e-17,
+          1.3877787807814457e-17,
+          1.1102230246251565e-16
+        ],
+        "scales": [
+          1.0,
+          0.7777777777777777,
+          0.3333333333333333,
+          0.1111111111111111
+        ],
+        "q_minus_r": 1.7113713442329417,
+        "d_b": 0.5843267175004689,
+        "r_minus_c_sq_over_qs": 0.26031655741094456
+      },
+      "test_derivatives": {
+        "mean_max_error": 1.687538997430238e-14,
+        "variance_max_error": 8.604228440844963e-16,
+        "beta_test_derivative_absolute_error": 1.0672052130900056e-10
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 2.746910365836186e-09,
+        "readout_envelope_absolute_error": 1.0947129869265382e-09,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.014087219770963649
+      }
+    },
+    "1": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.2928932188134522,
+          "max": 1.7071067811865475,
+          "mean_diagonal": 0.8333333333333334,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 1.5076504639333352,
+          "max": 4.791810897062023,
+          "mean_diagonal": 2.948081344380641,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.1677945972409801,
+          "max": 0.6632837145760448,
+          "mean_diagonal": 0.35766248633748715,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.021565561094038944,
+          "max": 17.662237493533986,
+          "mean_diagonal": 0.28092240936098806,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.0050536910934552955,
+          "max": 5.8672526441518045,
+          "mean_diagonal": 0.09089166175889771,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.01648060424116475,
+          "max": 11.794986231430853,
+          "mean_diagonal": 0.19003074760209035,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.008251226251071279,
+          "max": 94.88482145812054,
+          "mean_diagonal": 0.31495777303228123,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.03944824929825314,
+          "max": 388.87519481734205,
+          "mean_diagonal": 1.2447848006996696,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.041322031168682535,
+          "max": 32.9295205669003,
+          "mean_diagonal": 0.5250497809043077,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.05132203116868332,
+          "max": 32.939520566900285,
+          "mean_diagonal": 0.5350497809043077,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.002669837138287806,
+          "max": 3.091782210614554,
+          "mean_diagonal": 0.04793388753343494,
+          "symmetry_max_error": 3.469446951953614e-18,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 21.894194034880424,
+          "spectral_norm": 21.716276896436415,
+          "min_entry": 0.024663612573067602,
+          "max_entry": 0.09509709543932757
+        },
+        "quadrature_absolute_errors": [
+          2.7755575615628914e-17,
+          2.7755575615628914e-17,
+          1.1102230246251565e-16
+        ],
+        "scales": [
+          1.0,
+          0.75,
+          0.5,
+          0.25
+        ],
+        "q_minus_r": 1.5076504639333352,
+        "d_b": 0.6632837145760448,
+        "r_minus_c_sq_over_qs": 0.5269305496967686
+      },
+      "test_derivatives": {
+        "mean_max_error": 1.432187701766452e-14,
+        "variance_max_error": 8.881784197001252e-16,
+        "beta_test_derivative_absolute_error": 2.1520263349117386e-10
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 8.141531005791125e-09,
+        "readout_envelope_absolute_error": 2.3871726817503713e-09,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.021154172926840683
+      }
+    },
+    "2": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.1617773616313855,
+          "max": 2.0604448605908368,
+          "mean_diagonal": 0.8518518518518517,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 1.290739365893658,
+          "max": 4.818608763063349,
+          "mean_diagonal": 3.0127918692043836,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": -0.23637804172069005,
+          "max": 0.774749749193276,
+          "mean_diagonal": 0.251581702046944,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 2
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.022357286457540447,
+          "max": 18.03251650677369,
+          "mean_diagonal": 0.2871999170300041,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.009742367661496958,
+          "max": 10.276292389518666,
+          "mean_diagonal": 0.16022197626775583,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.012557809860211044,
+          "max": 7.7562264675131045,
+          "mean_diagonal": 0.1269779407622483,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.008202304852503745,
+          "max": 103.62369012054747,
+          "mean_diagonal": 0.3170502755886199,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.03944774654123819,
+          "max": 389.03908790716366,
+          "mean_diagonal": 1.2583498348264437,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.03953071530402624,
+          "max": 29.854034315022503,
+          "mean_diagonal": 0.47840170015081085,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.04953071530402715,
+          "max": 29.864034315022515,
+          "mean_diagonal": 0.4884017001508109,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.00818244122416878,
+          "max": 8.601694976358218,
+          "mean_diagonal": 0.1342220379272435,
+          "symmetry_max_error": 1.3877787807814457e-17,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 28.992024083673037,
+          "spectral_norm": 28.755536075190218,
+          "min_entry": 0.032667112967641174,
+          "max_entry": 0.12600241173592977
+        },
+        "quadrature_absolute_errors": [
+          5.551115123125783e-17,
+          4.163336342344337e-17,
+          1.1102230246251565e-16
+        ],
+        "scales": [
+          1.0,
+          0.7777777777777777,
+          0.6666666666666666,
+          0.4444444444444444
+        ],
+        "q_minus_r": 1.2907393658936583,
+        "d_b": 0.774749749193276,
+        "r_minus_c_sq_over_qs": 0.837015507069549
+      },
+      "test_derivatives": {
+        "mean_max_error": 2.042810365310288e-14,
+        "variance_max_error": 9.992007221626409e-16,
+        "beta_test_derivative_absolute_error": 4.364941741386019e-11
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 4.875253646965949e-09,
+        "readout_envelope_absolute_error": 1.6821224413376967e-09,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.028955883634050376
+      }
+    },
+    "5": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.06697251568314644,
+          "max": 2.4885830398724096,
+          "mean_diagonal": 0.9074074074074074,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 1.0590552912254014,
+          "max": 4.878372039500406,
+          "mean_diagonal": 3.144780081924941,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": -1.3103599571266866,
+          "max": 0.9442377638687113,
+          "mean_diagonal": -0.05073582198139159,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 2
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.024726897125428447,
+          "max": 19.078178516916356,
+          "mean_diagonal": 0.3050773844518925,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.01715453808697465,
+          "max": 15.361098743746792,
+          "mean_diagonal": 0.2424814514500725,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.00749922790758371,
+          "max": 3.717082357285446,
+          "mean_diagonal": 0.06259593300181997,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.007499227907583649,
+          "max": 113.10867428282889,
+          "mean_diagonal": 0.32300943139591604,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.03583225399854648,
+          "max": 389.3481369459547,
+          "mean_diagonal": 1.2912293594971729,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.035832253998547205,
+          "max": 24.95474243112959,
+          "mean_diagonal": 0.4030824520440136,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.04583225399854687,
+          "max": 24.96474243112958,
+          "mean_diagonal": 0.4130824520440136,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.021750070684899665,
+          "max": 19.389448836258207,
+          "mean_diagonal": 0.3063357208802779,
+          "symmetry_max_error": 2.7755575615628914e-17,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 35.45915896857056,
+          "spectral_norm": 35.168645346581656,
+          "min_entry": 0.040036146458601235,
+          "max_entry": 0.1539046964530083
+        },
+        "quadrature_absolute_errors": [
+          8.326672684688674e-17,
+          4.163336342344337e-17,
+          8.326672684688674e-17
+        ],
+        "scales": [
+          1.0,
+          0.8611111111111112,
+          0.8333333333333334,
+          0.6944444444444445
+        ],
+        "q_minus_r": 1.0590552912254014,
+        "d_b": 0.9442377638687114,
+        "r_minus_c_sq_over_qs": 1.2622152462517648
+      },
+      "test_derivatives": {
+        "mean_max_error": 1.3988810110276972e-14,
+        "variance_max_error": 1.3877787807814457e-15,
+        "beta_test_derivative_absolute_error": 2.38545849740035e-11
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 1.0487928973207383e-08,
+        "readout_envelope_absolute_error": 6.842083788427544e-09,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.039464726427545296
+      }
+    },
+    "10": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.033542583413086406,
+          "max": 2.7102590694794744,
+          "mean_diagonal": 0.9449035812672175,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.9290937285515629,
+          "max": 4.971919983135643,
+          "mean_diagonal": 3.2766009097662843,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": -2.60401739201488,
+          "max": 1.0763176730930886,
+          "mean_diagonal": -0.43814816687960784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 2
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.026319566727065317,
+          "max": 19.733466122389434,
+          "mean_diagonal": 0.31640093691280263,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.021785734842386217,
+          "max": 17.76145802860288,
+          "mean_diagonal": 0.28260505428559457,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.004473500435809384,
+          "max": 1.972010014739566,
+          "mean_diagonal": 0.0337958826272081,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.004473500435809465,
+          "max": 117.44304304475192,
+          "mean_diagonal": 0.32678394888288614,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.03171147876902599,
+          "max": 389.5900511315185,
+          "mean_diagonal": 1.3209041914764768,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.031711478769026635,
+          "max": 21.500396995786907,
+          "mean_diagonal": 0.348227089568543,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.041711478769026755,
+          "max": 21.510396995786913,
+          "mean_diagonal": 0.35822708956854293,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.03474334222037472,
+          "max": 28.18946061931061,
+          "mean_diagonal": 0.448922669489636,
+          "symmetry_max_error": 2.7755575615628914e-17,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 38.13125082013127,
+          "spectral_norm": 37.81819436237655,
+          "min_entry": 0.043114992574246724,
+          "max_entry": 0.16531096539245693
+        },
+        "quadrature_absolute_errors": [
+          5.551115123125783e-17,
+          4.163336342344337e-17,
+          1.1102230246251565e-16
+        ],
+        "scales": [
+          1.0,
+          0.9173553719008264,
+          0.9090909090909091,
+          0.8264462809917354
+        ],
+        "q_minus_r": 0.9290937285515626,
+        "d_b": 1.076317673093089,
+        "r_minus_c_sq_over_qs": 1.5870819647107643
+      },
+      "test_derivatives": {
+        "mean_max_error": 1.5210055437364645e-14,
+        "variance_max_error": 1.7763568394002505e-15,
+        "beta_test_derivative_absolute_error": 1.9738666257040904e-10
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 9.810426908340997e-09,
+        "readout_envelope_absolute_error": 6.37999120201016e-09,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.04728396552542396
+      }
+    },
+    "20": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.016738156220510884,
+          "max": 2.8449398483146364,
+          "mean_diagonal": 0.9697656840513983,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.8308474563183741,
+          "max": 5.16013404749792,
+          "mean_diagonal": 3.418051950676022,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": -4.289823320054704,
+          "max": 1.2035903731729158,
+          "mean_diagonal": -0.9577828180305253,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 2
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.027371807883723814,
+          "max": 20.147552109594912,
+          "mean_diagonal": 0.32360741533026444,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.02486311651889895,
+          "max": 19.132999705078692,
+          "mean_diagonal": 0.30602047535459287,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.0024687835261106316,
+          "max": 1.0145535896919553,
+          "mean_diagonal": 0.01758693997567153,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.0024687835261105154,
+          "max": 119.88902883144051,
+          "mean_diagonal": 0.32918610835537343,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.02753785382109536,
+          "max": 389.80971669886503,
+          "mean_diagonal": 1.3498801116550576,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.027537853821096164,
+          "max": 18.683397125219127,
+          "mean_diagonal": 0.3025644887781423,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.037537853821095875,
+          "max": 18.69339712521913,
+          "mean_diagonal": 0.3125644887781423,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.047350143406323805,
+          "max": 36.25961113151527,
+          "mean_diagonal": 0.5804608385338432,
+          "symmetry_max_error": 5.551115123125783e-17,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 39.576061110220486,
+          "spectral_norm": 39.25075591853938,
+          "min_entry": 0.044790504525754254,
+          "max_entry": 0.17143887625561907
+        },
+        "quadrature_absolute_errors": [
+          1.1102230246251565e-16,
+          5.551115123125783e-17,
+          1.249000902703301e-16
+        ],
+        "scales": [
+          1.0,
+          0.9546485260770974,
+          0.9523809523809523,
+          0.9070294784580498
+        ],
+        "q_minus_r": 0.8308474563183741,
+        "d_b": 1.2035903731729163,
+        "r_minus_c_sq_over_qs": 1.8950978727157024
+      },
+      "test_derivatives": {
+        "mean_max_error": 2.4924506902834764e-14,
+        "variance_max_error": 1.4432899320127035e-15,
+        "beta_test_derivative_absolute_error": 2.1513013592766583e-10
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 1.0923589130462652e-08,
+        "readout_envelope_absolute_error": 3.0711708731701037e-09,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.05470919672190748
+      }
+    },
+    "50": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.006680092272455645,
+          "max": 2.93526531334077,
+          "mean_diagonal": 0.9871844162501602,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.741797412488717,
+          "max": 5.5351670974897775,
+          "mean_diagonal": 3.5835923837373547,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": -6.759710322008826,
+          "max": 1.3480769589705348,
+          "mean_diagonal": -1.7330056035320187,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 2
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.028106979580542948,
+          "max": 20.4285535442408,
+          "mean_diagonal": 0.32852120917444383,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.0270362984477132,
+          "max": 20.01594416086223,
+          "mean_diagonal": 0.3213116629722709,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.0010516019570506532,
+          "max": 0.41260992324878354,
+          "mean_diagonal": 0.0072095462021729605,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.0010516019570506801,
+          "max": 121.45351111793892,
+          "mean_diagonal": 0.33082403963676654,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.02325927792128788,
+          "max": 390.04297676443184,
+          "mean_diagonal": 1.3815709853762252,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.023259277921287624,
+          "max": 16.08359461539807,
+          "mean_diagonal": 0.2599416916768865,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.03325927792128765,
+          "max": 16.093594615398075,
+          "mean_diagonal": 0.26994169167688653,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.060585475769471576,
+          "max": 44.636522348379785,
+          "mean_diagonal": 0.71716130937733,
+          "symmetry_max_error": 5.551115123125783e-17,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 40.47835626375147,
+          "spectral_norm": 40.14537933878163,
+          "min_entry": 0.0458411915282559,
+          "max_entry": 0.1752498629670099
+        },
+        "quadrature_absolute_errors": [
+          5.551115123125783e-17,
+          2.7755575615628914e-17,
+          9.71445146547012e-17
+        ],
+        "scales": [
+          1.0,
+          0.9807766243752403,
+          0.9803921568627451,
+          0.9611687812379853
+        ],
+        "q_minus_r": 0.7417974124887166,
+        "d_b": 1.3480769589705344,
+        "r_minus_c_sq_over_qs": 2.2300062586428586
+      },
+      "test_derivatives": {
+        "mean_max_error": 2.7533531010703882e-14,
+        "variance_max_error": 1.6653345369377348e-15,
+        "beta_test_derivative_absolute_error": 7.161071735595215e-11
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 1.473471299834328e-08,
+        "readout_envelope_absolute_error": 2.2824859780001816e-08,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.0630617328022983
+      }
+    },
+    "100": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": 0.003336861742683439,
+          "max": 2.9671562271701677,
+          "mean_diagonal": 0.9934646930039538,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.7000776875224578,
+          "max": 5.789566580325877,
+          "mean_diagonal": 3.6742478527509603,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": -8.394126864377943,
+          "max": 1.428412900201054,
+          "mean_diagonal": -2.2510679787129733,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 2
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.02837160295665282,
+          "max": 20.52809305635221,
+          "mean_diagonal": 0.33026648596167363,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.02782418180668861,
+          "max": 20.320666887749717,
+          "mean_diagonal": 0.32663173981598026,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.0005372796605106221,
+          "max": 0.20742645067021773,
+          "mean_diagonal": 0.003634746145693347,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.0005372796605105605,
+          "max": 121.99174820455266,
+          "mean_diagonal": 0.3314057985658431,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.021192151653941102,
+          "max": 390.1663696879316,
+          "mean_diagonal": 1.398283660861175,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.02119215165394073,
+          "max": 14.875520425663135,
+          "mean_diagonal": 0.24004839642657164,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.031192151653940924,
+          "max": 14.885520425663135,
+          "mean_diagonal": 0.2500483964265716,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.06728146451827068,
+          "max": 48.901707321498705,
+          "mean_diagonal": 0.7867128927102676,
+          "symmetry_max_error": 5.551115123125783e-17,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 40.7850131535004,
+          "spectral_norm": 40.44942488754626,
+          "min_entry": 0.04619908548120418,
+          "max_entry": 0.17654209970484258
+        },
+        "quadrature_absolute_errors": [
+          5.551115123125783e-17,
+          6.938893903907228e-17,
+          1.249000902703301e-16
+        ],
+        "scales": [
+          1.0,
+          0.9901970395059307,
+          0.9900990099009901,
+          0.9802960494069208
+        ],
+        "q_minus_r": 0.7000776875224579,
+        "d_b": 1.4284129002010522,
+        "r_minus_c_sq_over_qs": 2.4064563509656596
+      },
+      "test_derivatives": {
+        "mean_max_error": 2.6506574712925612e-14,
+        "variance_max_error": 1.9984014443252818e-15,
+        "beta_test_derivative_absolute_error": 1.0474632272661211e-10
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 1.8595318146408246e-08,
+        "readout_envelope_absolute_error": 1.0589502608127077e-08,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.06767518226878444
+      }
+    },
+    "freeze": {
+      "matrices": {
+        "preactivation_replica_scales": {
+          "dimension": 3,
+          "min": -5.848544054508939e-16,
+          "max": 2.9999999999999996,
+          "mean_diagonal": 1.0,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1
+        },
+        "readout_overlap_two_target_replicas": {
+          "dimension": 3,
+          "min": 0.6449169819360329,
+          "max": 6.191019750487963,
+          "mean_diagonal": 3.807026567751693,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 3
+        },
+        "conjugate_two_target_replicas": {
+          "dimension": 3,
+          "min": -11.237989178449952,
+          "max": 1.550587173248271,
+          "mean_diagonal": -3.1583386161897096,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 2
+        },
+        "K_s": {
+          "dimension": 800,
+          "min": 0.00828665415853414,
+          "max": 81.66796824868544,
+          "mean_diagonal": 0.33197545486792784,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "K_t": {
+          "dimension": 200,
+          "min": 0.028646714794112932,
+          "max": 20.630698414650702,
+          "mean_diagonal": 0.3320681063745951,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_tt": {
+          "dimension": 200,
+          "min": 0.028646714794112932,
+          "max": 20.630698414650702,
+          "mean_diagonal": 0.3320681063745951,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "K_t_minus_K_tt": {
+          "dimension": 200,
+          "min": 0.0,
+          "max": 0.0,
+          "mean_diagonal": 0.0,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 0
+        },
+        "joint_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": -4.811892874210202e-16,
+          "max": 122.53851012503127,
+          "mean_diagonal": 0.33200633870348367,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1000
+        },
+        "joint_renormalized_kernel_two_target_replicas": {
+          "dimension": 1200,
+          "min": 0.018474752847401982,
+          "max": 390.34669078562354,
+          "mean_diagonal": 1.4222098085242634,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 1200
+        },
+        "Sigma_s": {
+          "dimension": 800,
+          "min": 0.04944875151218246,
+          "max": 388.7916873145671,
+          "mean_diagonal": 1.5903745367774758,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 800
+        },
+        "Delta": {
+          "dimension": 200,
+          "min": 0.01847475284740197,
+          "max": 13.30508775680903,
+          "mean_diagonal": 0.21415636096031723,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "D": {
+          "dimension": 200,
+          "min": 0.02847475284740183,
+          "max": 13.31508775680903,
+          "mean_diagonal": 0.2241563609603172,
+          "symmetry_max_error": 0.0,
+          "numerical_rank": 200
+        },
+        "R": {
+          "dimension": 200,
+          "min": 0.07653453191175884,
+          "max": 54.85834834961973,
+          "mean_diagonal": 0.8837335197236947,
+          "symmetry_max_error": 5.551115123125783e-17,
+          "numerical_rank": 200
+        },
+        "K_st": {
+          "shape": [
+            800,
+            200
+          ],
+          "frobenius": 41.094601885012224,
+          "spectral_norm": 40.75637522410884,
+          "min_entry": 0.04656082991615136,
+          "max_entry": 0.17784510152305416
+        },
+        "quadrature_absolute_errors": [
+          5.551115123125783e-17,
+          4.163336342344337e-17,
+          9.71445146547012e-17
+        ],
+        "scales": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "q_minus_r": 0.6449169819360323,
+        "d_b": 1.5505871732482719,
+        "r_minus_c_sq_over_qs": 2.659015512384336
+      },
+      "test_derivatives": {
+        "mean_max_error": 2.1316282072803006e-14,
+        "variance_max_error": 1.9984014443252818e-15,
+        "beta_test_derivative_absolute_error": 2.643665286683472e-10
+      },
+      "action_derivatives": {
+        "source_gradient_max_error": 3.2998462851097088e-09,
+        "target_gradient_max_error": 4.916169693558459e-09,
+        "readout_envelope_absolute_error": 4.2370995601004324e-11,
+        "literal_sm66_lhs_minus_rhs_scaled_by_width_at_project_root": 0.07465077333869816
+      }
+    }
+  },
+  "r06": {
+    "0": {
+      "action_source_correction": -0.0,
+      "source_correction_finite_difference": -0.0,
+      "max_inverse_ordering_commutator": 0.0,
+      "normalized_hidden_logdet_coefficient_per_input": 0.0,
+      "normalized_hidden_logdet_coefficient_fd": 0.0,
+      "combined_gamma_dependent_source_term": -0.0,
+      "combined_term_from_source_hidden_precision_derivative": -0.0,
+      "integer_replica_precision_checks": [
+        {
+          "n": 1,
+          "inverse_max_error": 0.0,
+          "logdet_absolute_error": 0.0
+        },
+        {
+          "n": 2,
+          "inverse_max_error": 0.0,
+          "logdet_absolute_error": 0.0
+        },
+        {
+          "n": 4,
+          "inverse_max_error": 0.0,
+          "logdet_absolute_error": 0.0
+        }
+      ],
+      "separate_target_vectors_schur_test": [
+        {
+          "n": 0.01,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "n": 0.001,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.0,
+            -0.0
+          ]
+        },
+        {
+          "n": 0.0001,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.0,
+            -0.0
+          ]
+        }
+      ]
+    },
+    "2": {
+      "action_source_correction": -3.896832465966649,
+      "source_correction_finite_difference": -3.896832462887687,
+      "max_inverse_ordering_commutator": 0.06617642848349095,
+      "normalized_hidden_logdet_coefficient_per_input": 0.6666666666666666,
+      "normalized_hidden_logdet_coefficient_fd": 0.6666666676543209,
+      "combined_gamma_dependent_source_term": -337.2301657993,
+      "combined_term_from_source_hidden_precision_derivative": -337.23016690381394,
+      "integer_replica_precision_checks": [
+        {
+          "n": 1,
+          "inverse_max_error": 2.220446049250313e-16,
+          "logdet_absolute_error": 0.0
+        },
+        {
+          "n": 2,
+          "inverse_max_error": 1.1102230246251565e-16,
+          "logdet_absolute_error": 0.0
+        },
+        {
+          "n": 4,
+          "inverse_max_error": 1.1102230246251565e-16,
+          "logdet_absolute_error": 0.0
+        }
+      ],
+      "separate_target_vectors_schur_test": [
+        {
+          "n": 0.01,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.001381695672723282,
+            -0.0013816911604770609
+          ]
+        },
+        {
+          "n": 0.001,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.0013818877984661526,
+            -0.0013818877533537943
+          ]
+        },
+        {
+          "n": 0.0001,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.001381889719738183,
+            -0.0013818897191697488
+          ]
+        }
+      ]
+    },
+    "100": {
+      "action_source_correction": -5.787374949455423,
+      "source_correction_finite_difference": -5.787374939955043,
+      "max_inverse_ordering_commutator": 0.0982818244804318,
+      "normalized_hidden_logdet_coefficient_per_input": 0.9900990099009901,
+      "normalized_hidden_logdet_coefficient_fd": 0.9900990131362906,
+      "combined_gamma_dependent_source_term": -500.8368798999504,
+      "combined_term_from_source_hidden_precision_derivative": -500.83688154031773,
+      "integer_replica_precision_checks": [
+        {
+          "n": 1,
+          "inverse_max_error": 7.771561172376096e-16,
+          "logdet_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "n": 2,
+          "inverse_max_error": 2.7755575615628914e-16,
+          "logdet_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "n": 4,
+          "inverse_max_error": 1.1379786002407855e-15,
+          "logdet_absolute_error": 3.552713678800501e-15
+        }
+      ],
+      "separate_target_vectors_schur_test": [
+        {
+          "n": 0.01,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.0020525319796618645,
+            -0.002052323750464069
+          ]
+        },
+        {
+          "n": 0.001,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.002052313687961771,
+            -0.0020523116094324223
+          ]
+        },
+        {
+          "n": 0.0001,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.0020523115156834137,
+            -0.0020523114947934573
+          ]
+        }
+      ]
+    },
+    "freeze": {
+      "action_source_correction": -5.845248698949981,
+      "source_correction_finite_difference": -5.845248689438449,
+      "max_inverse_ordering_commutator": 0.09926464272523594,
+      "normalized_hidden_logdet_coefficient_per_input": 1.0,
+      "normalized_hidden_logdet_coefficient_fd": 1.0000000033333334,
+      "combined_gamma_dependent_source_term": -505.84524869895,
+      "combined_term_from_source_hidden_precision_derivative": -505.8452503557209,
+      "integer_replica_precision_checks": [],
+      "separate_target_vectors_schur_test": [
+        {
+          "n": 0.01,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.0020734582876677623,
+            -0.002073135141195337
+          ]
+        },
+        {
+          "n": 0.001,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.0020728408217678407,
+            -0.002072837599257582
+          ]
+        },
+        {
+          "n": 0.0001,
+          "source_action_contribution_at_two_target_vectors": [
+            -0.002072834670912016,
+            -0.0020728346385823215
+          ]
+        }
+      ]
+    }
+  },
+  "endpoint": {
+    "freeze_residual_jacobian_min_singular_value": 0.01405569897599558,
+    "freeze_residual_jacobian_condition": 2474.0721406635757,
+    "large_gamma_checks": [
+      {
+        "gamma": 999.0,
+        "root": [
+          3.3058586690626695,
+          2.654487407319729,
+          0.352728133375035,
+          -5.659564113275462,
+          -6.194786894403691,
+          -0.1137515851513455
+        ],
+        "loss": 0.6744622339737801,
+        "norm": 3.3058586690626637,
+        "scaled_residual": 2.174868003566854e-15,
+        "gap_to_freeze": 0.001280766015290813,
+        "root_distance_inf": 0.19833882945929826,
+        "target_kernel_distance_inf": 0.00019041984220641295,
+        "replica_kernel_distance_inf": 0.0006481656056721019,
+        "cross_kernel_distance_inf": 0.00013091168438705836
+      },
+      {
+        "gamma": 9999.0,
+        "root": [
+          3.327781867374174,
+          2.6822077519001977,
+          0.354022421848435,
+          -5.823585806045323,
+          -6.372594627853189,
+          -0.11519419942777336
+        ],
+        "loss": 0.675612118640213,
+        "norm": 3.3277818673741733,
+        "scaled_residual": 8.362481578395978e-16,
+        "gap_to_freeze": 0.00013088134885796965,
+        "root_distance_inf": 0.020531096009800187,
+        "target_kernel_distance_inf": 1.905097953797119e-05,
+        "replica_kernel_distance_inf": 6.48210176222852e-05,
+        "cross_kernel_distance_inf": 1.3084176442218487e-05
+      }
+    ]
+  },
+  "fixed_source_f27": {
+    "step": 1450000,
+    "checkpoint_sha256": "43590abf91cd763e5880cf3bac47b3e6956f55323fb13f1b76eca708d42cda0e",
+    "test_loss": 0.6742711790885246,
+    "readout_mean_sq": 3.5056072021287084,
+    "mean_squared_error_half": 0.6352222225841715,
+    "variance_half": 0.039048956504352986,
+    "parameter_mean_max_error": 5.518918655411653e-13,
+    "predictive_diagonal_max_error": 1.582067810090848e-15,
+    "readout_trace_absolute_error": 5.684341886080802e-14,
+    "min_H_eigenvalue": 1.0
+  },
+  "matched_prior_control": {
+    "gamma_reference": 2,
+    "hidden_precision": 1.2857142857142858,
+    "test_loss": 0.6222588503381643,
+    "readout_mean_sq": 1.9640497015599152,
+    "readout_sq_norm": 982.0248507799577,
+    "readout_scaled_sq": 1.9640497015599152,
+    "variance_min": 0.12672991916818754,
+    "connected_kernel_min_eig": 0.0439108217946212
+  }
+}
