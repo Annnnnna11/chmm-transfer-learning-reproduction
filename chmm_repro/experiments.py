@@ -8,13 +8,13 @@ import json
 import os
 from pathlib import Path
 import platform
-import resource
 from statistics import median
 import subprocess
 from time import perf_counter
 
 import numpy as np
 
+from .platform_support import peak_rss_bytes
 from .config import MASTER_SEED, rng, seed_key, sha256, write_json
 from .data import CHMM
 from .diagnostics import diagnose_group, summarize_conditions
@@ -29,7 +29,11 @@ METRICS = ("test_loss", "readout_mean_sq")
 
 
 def environment():
-    commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=False)
+    try:
+        commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=False)
+        revision = commit.stdout.strip() if commit.returncode == 0 else None
+    except FileNotFoundError:
+        revision = None
     return {
         "python": platform.python_version(),
         "dependencies": {p: importlib.metadata.version(p) for p in ("numpy", "scipy", "matplotlib")},
@@ -38,7 +42,7 @@ def environment():
         "execution_device": "CPU", "gpu_used": False,
         "thread_settings": {name: os.environ.get(name) for name in ("OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS",
                                                                      "OMP_NUM_THREADS")},
-        "git_commit": commit.stdout.strip() if commit.returncode == 0 else None,
+        "git_commit": revision,
         "code_files": {file.name: sha256(file) for file in sorted(Path(__file__).parent.glob("*.py"))},
     }
 
@@ -343,7 +347,7 @@ def benchmark(config, path, output):
         theory_timings[str(gamma)] = {"kernels_seconds": kernels_seconds, "residual_seconds": eval_seconds,
                                      "test_batches_seconds": observables_seconds}
     # macOS ru_maxrss is bytes, Linux reports KiB.
-    peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss * (1 if platform.system()=="Darwin" else 1024)
+    peak = peak_rss_bytes()
     median_step = lambda name: timings[name]["seconds_per_step_median"]
     test_cost = lambda name: timings[name]["seconds_per_test_eval_median"]
     source_floor = 4*(150000*median_step("source")+151*test_cost("source"))

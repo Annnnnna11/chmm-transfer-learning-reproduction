@@ -10,11 +10,25 @@ import numpy as np
 MASTER_SEED = 5003
 
 
+def json_dumps(value, **options):
+    def numpy_value(obj):
+        if isinstance(obj, np.ndarray):
+            return obj.tolist()
+        if isinstance(obj, np.bool_):
+            return bool(obj)
+        if isinstance(obj, np.integer):
+            return int(obj)
+        if isinstance(obj, np.floating):
+            return float(obj)
+        raise TypeError(f"{type(obj).__name__} is not JSON serializable")
+    return json.dumps(value, default=numpy_value, allow_nan=False, **options)
+
+
 def write_json(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix(path.suffix + ".tmp")
-    temporary.write_text(json.dumps(value, indent=2, allow_nan=False) + "\n")
+    temporary.write_text(json_dumps(value, indent=2) + "\n", encoding="utf-8")
     temporary.replace(path)
 
 
