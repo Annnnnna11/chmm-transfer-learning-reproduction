@@ -1,0 +1,426 @@
+{
+  "macos_four_source_50000_hours": 0.26,
+  "configurations": [
+    {
+      "kind": "source",
+      "processes": 1,
+      "blas_threads_requested": 1,
+      "steps_per_chain": 300,
+      "parallel_seconds": 8.26883319999979,
+      "workers": [
+        {
+          "worker": 0,
+          "start": 8366.2864875,
+          "end": 8374.5553207,
+          "seconds_per_step": 0.027562777333332632,
+          "peak_rss_bytes": 331489280,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        }
+      ],
+      "projected_hours_50000_each": 0.38281635185184215
+    },
+    {
+      "kind": "source",
+      "processes": 1,
+      "blas_threads_requested": 2,
+      "steps_per_chain": 300,
+      "parallel_seconds": 6.730654499999218,
+      "workers": [
+        {
+          "worker": 0,
+          "start": 8376.617061,
+          "end": 8383.3477155,
+          "seconds_per_step": 0.022435514999997394,
+          "peak_rss_bytes": 356691968,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        }
+      ],
+      "projected_hours_50000_each": 0.3116043749999638
+    },
+    {
+      "kind": "source",
+      "processes": 4,
+      "blas_threads_requested": 1,
+      "steps_per_chain": 300,
+      "parallel_seconds": 9.908115599999292,
+      "workers": [
+        {
+          "worker": 0,
+          "start": 8385.7362445,
+          "end": 8395.3537364,
+          "seconds_per_step": 0.03205830633333486,
+          "peak_rss_bytes": 332447744,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        },
+        {
+          "worker": 1,
+          "start": 8385.7498594,
+          "end": 8395.6443601,
+          "seconds_per_step": 0.03298166899999463,
+          "peak_rss_bytes": 331526144,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        },
+        {
+          "worker": 2,
+          "start": 8385.7529643,
+          "end": 8395.5318271,
+          "seconds_per_step": 0.03259620933333281,
+          "peak_rss_bytes": 330985472,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        },
+        {
+          "worker": 3,
+          "start": 8385.7611025,
+          "end": 8395.4636075,
+          "seconds_per_step": 0.03234168333333097,
+          "peak_rss_bytes": 331649024,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        }
+      ],
+      "projected_hours_50000_each": 0.4587090555555228
+    },
+    {
+      "kind": "source",
+      "processes": 4,
+      "blas_threads_requested": 2,
+      "steps_per_chain": 300,
+      "parallel_seconds": 9.182836599999064,
+      "workers": [
+        {
+          "worker": 0,
+          "start": 8398.0032563,
+          "end": 8407.0829976,
+          "seconds_per_step": 0.03026580433333341,
+          "peak_rss_bytes": 356016128,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        },
+        {
+          "worker": 1,
+          "start": 8398.0580281,
+          "end": 8407.1481653,
+          "seconds_per_step": 0.030300457333329783,
+          "peak_rss_bytes": 357478400,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        },
+        {
+          "worker": 2,
+          "start": 8398.067209,
+          "end": 8407.1860929,
+          "seconds_per_step": 0.030396279666662546,
+          "peak_rss_bytes": 356130816,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        },
+        {
+          "worker": 3,
+          "start": 8398.0739642,
+          "end": 8407.166797,
+          "seconds_per_step": 0.030309442666663623,
+          "peak_rss_bytes": 357752832,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        }
+      ],
+      "projected_hours_50000_each": 0.4251313240740307
+    },
+    {
+      "kind": "target",
+      "processes": 1,
+      "blas_threads_requested": 1,
+      "steps_per_chain": 300,
+      "parallel_seconds": 3.1478667999999743,
+      "workers": [
+        {
+          "worker": 0,
+          "start": 8409.4057637,
+          "end": 8412.5536305,
+          "seconds_per_step": 0.010492889333333248,
+          "peak_rss_bytes": 330448896,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        }
+      ],
+      "projected_hours_50000_each": 0.1457345740740729
+    },
+    {
+      "kind": "freeze",
+      "processes": 1,
+      "blas_threads_requested": 1,
+      "steps_per_chain": 300,
+      "parallel_seconds": 0.008337199999004952,
+      "workers": [
+        {
+          "worker": 0,
+          "start": 8414.4437761,
+          "end": 8414.4521133,
+          "seconds_per_step": 2.779066666334984e-05,
+          "peak_rss_bytes": 330723328,
+          "blas_numpy": {
+            "blas": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            },
+            "lapack": {
+              "name": "scipy-openblas",
+              "found": true,
+              "version": "0.3.34.106.0",
+              "detection method": "pkgconfig",
+              "include directory": "<local path omitted>",
+              "lib directory": "<local path omitted>",
+              "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+              "pc file directory": "<local path omitted>"
+            }
+          }
+        }
+      ],
+      "projected_hours_50000_each": 0.0003859814814354144
+    }
+  ],
+  "checkpoint": {
+    "bytes": 2175546,
+    "read_seconds": 0.012106099999073194,
+    "write_seconds": 0.0033903000003192574
+  },
+  "theory_seconds": 22.34645040000032,
+  "theory_statuses": [
+    "accepted",
+    "accepted",
+    "accepted"
+  ],
+  "controller_peak_rss_bytes": 333918208,
+  "scope": "isolated diagnostic only; formal states are read-only"
+}

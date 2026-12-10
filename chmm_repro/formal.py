@@ -1,7 +1,6 @@
 """Run the approved CHMM reference experiment under one persistent deadline."""
 import argparse
-from datetime import datetime, timezone
-import fcntl
+from datetime import datetime, timezone, timedelta
 import json
 import os
 from pathlib import Path
@@ -13,11 +12,12 @@ import time
 
 import numpy as np
 
-from .config import load_config, rng, seed_key, sha256, write_json
+from .config import json_dumps, load_config, rng, seed_key, sha256, write_json
 from .data import CHMM, statistics
 from .diagnostics import summarize_conditions
 from .experiments import environment
 from .formal_chains import BURN_LIMIT, BASE_INTERVAL, diagnostics, get_draws, read_status, save_npz
+from .platform_support import exclusive_lock
 from .model import frozen_observables, frozen_posterior
 from .theory import solve_points
 
@@ -25,7 +25,7 @@ OUTPUT = Path("results/chmm/formal_rho01")
 CONFIG = Path("configs/chmm_reference.json")
 DATA = Path("results/chmm/data/reference.npz")
 METRICS = ("test_loss", "readout_mean_sq")
-ENV = {**os.environ, **{k: "1" for k in ("OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS", "OMP_NUM_THREADS")}}
+ENV = {**os.environ, "PYTHONUTF8":"1", **{k: os.environ.get(k,"1") for k in ("OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS")}}
 DAILY_FIGURES = OUTPUT / "figures"
 STOP = False
 
@@ -40,7 +40,36 @@ def _stop(*_):
 
 
 def read_json(path):
-    return json.loads(path.read_text())
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def active_budget(root):
+    pointer = root / "active_continuation.json"
+    if not pointer.exists():
+        return read_json(root / "budget.json")
+    name = read_json(pointer)["name"]
+    if not name.startswith("budget_") or Path(name).name != name or not name.endswith(".json"):
+        raise ValueError("invalid continuation budget pointer")
+    return read_json(root / "continuation_budgets" / name)
+
+
+def create_budget(root, hours, cutoff):
+    import math
+    now = datetime.now(timezone.utc)
+    if hours is not None:
+        if not math.isfinite(hours) or hours <= 1:
+            raise ValueError("total hours must be finite and greater than the one-hour report reserve")
+        cutoff = now + timedelta(hours=hours-1)
+    else:
+        cutoff = datetime.fromisoformat(cutoff)
+        if cutoff.utcoffset() is None or cutoff <= now:
+            raise ValueError("the compute deadline must be future ISO-8601 with an explicit UTC offset")
+    budget = {"started_unix":now.timestamp(),"compute_deadline_unix":cutoff.timestamp(),
+              "report_deadline_unix":(cutoff+timedelta(hours=1)).timestamp(),
+              "gate1_planning_hours":3.5, "historical_budget_sha256":sha256(root / "budget.json")}
+    name = now.strftime("budget_%Y%m%dT%H%M%S%fZ.json")
+    write_json(root / "continuation_budgets" / name,budget)
+    write_json(root / "active_continuation.json",{"name":name})
 
 
 def utc(timestamp):
@@ -48,7 +77,7 @@ def utc(timestamp):
 
 
 def progress(root, stage, **kwargs):
-    budget = read_json(root / "budget.json")
+    budget = active_budget(root)
     now = time.time()
     status = {"timestamp_utc": utc(now), "stage": stage,
               "elapsed_seconds": now-budget["started_unix"],
@@ -56,9 +85,9 @@ def progress(root, stage, **kwargs):
               "compute_deadline_utc": utc(budget["compute_deadline_unix"]),
               "report_deadline_utc": utc(budget["report_deadline_unix"]), **kwargs}
     write_json(root / "status.json", status)
-    with (root / "progress.jsonl").open("a") as f:
-        f.write(json.dumps(status, ensure_ascii=False,allow_nan=False)+"\n")
-    print(json.dumps(status,ensure_ascii=False,allow_nan=False), flush=True)
+    with (root / "progress.jsonl").open("a", encoding="utf-8") as f:
+        f.write(json_dumps(status, ensure_ascii=False)+"\n")
+    print(json_dumps(status, ensure_ascii=False), flush=True)
 
 
 def compact(report):
@@ -70,7 +99,7 @@ def compact(report):
 class FormalRun:
     def __init__(self, root, config_path, data_path):
         self.root, self.config_path, self.data_path = root, config_path, data_path
-        self.budget = read_json(root / "budget.json")
+        self.budget = active_budget(root)
         self.deadline = self.budget["compute_deadline_unix"]
         self.config = load_config(config_path)
         self.digest = sha256(data_path)
@@ -98,7 +127,7 @@ class FormalRun:
         identity = {
             "data_sha256": self.digest,"config_sha256":sha256(self.config_path),
             "formula_sha256":sha256(Path("docs/formula_registry.md")),
-            "requirements_sha256":sha256(Path("requirements.lock")),"budget":self.budget,
+            "requirements_sha256":sha256(Path("requirements.lock")),"budget":read_json(self.root / "budget.json"),
             "config":asdict(self.config),"source_selection":"round-robin over independently seeded within-chain strata",
             "ten_order":[i%4 for i in range(10)],"five_subset":[0,1,2,3,4],
             "diagnostic_window":"common equal scheduled suffix; rank/folded split compares early and late",
@@ -256,7 +285,15 @@ class FormalRun:
         old=read_json(folder/"diagnostics.json") if (folder/"diagnostics.json").exists() else None
         ratio=.001/dt
         burn=old["burn_steps"] if old else round(100000*ratio)
-        if old and old["accepted"]:
+        migrated = self.root/"migration_audit.json"
+        if group == "source" and migrated.exists() and migrated.is_file():
+            audit = read_json(migrated)
+            reports = audit["chains"]
+            if all(read_status(folder,i)["step"] == record["step"] and
+                   sha256(folder/f"chain_{i}/latest.npz") == record["latest_sha256"]
+                   for i,record in enumerate(reports)):
+                burn = max(burn, audit["recovered_source_diagnostics"]["burn_steps"])
+        if old and old["accepted"] and old["burn_steps"] == burn:
             return old
         if min(s["step"] for s in self.status(group))<round(150000*ratio):
             self.advance(group,round(150000*ratio),dt,fixed)
@@ -523,12 +560,18 @@ def main():
     parser.add_argument("--data",type=Path,default=DATA)
     parser.add_argument("--bootstrap-finished",action="store_true",
                         help="use only after verifying the original four launch workers have stopped")
+    budgets=parser.add_mutually_exclusive_group()
+    budgets.add_argument("--new-total-hours",type=float,help="new explicit total wall-clock budget including one-hour report reserve")
+    budgets.add_argument("--new-compute-deadline",help="new explicit ISO-8601 compute cutoff with timezone")
     args=parser.parse_args()
     signal.signal(signal.SIGTERM,_stop)
     signal.signal(signal.SIGINT,_stop)
     lock_file=args.root/"runner.lock"
-    with lock_file.open("a") as lock:
-        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    with exclusive_lock(lock_file):
+        if args.new_total_hours is not None or args.new_compute_deadline:
+            create_budget(args.root,args.new_total_hours,args.new_compute_deadline)
+        if time.time()+40>=active_budget(args.root)["compute_deadline_unix"]:
+            parser.error("no active compute budget remains; specify an explicit new budget")
         if args.bootstrap_finished and (args.root/"bootstrap_pids.json").exists():
             (args.root/"bootstrap_pids.json").replace(args.root/"bootstrap_pids.archived.json")
         FormalRun(args.root,args.config,args.data).run()

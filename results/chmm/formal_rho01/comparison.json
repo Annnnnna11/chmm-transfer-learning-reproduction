@@ -1,0 +1,135 @@
+{
+  "actual_paired_k": 0,
+  "completed_source_ids": [],
+  "condition_statuses": {
+    "0": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "1": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "2": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "3": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "4": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "5": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "6": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "7": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "8": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    },
+    "9": {
+      "gamma_1": "Incomplete",
+      "freeze": "Incomplete"
+    }
+  },
+  "rows": [
+    {
+      "gamma": 0,
+      "metric": "test_loss",
+      "theory": 0.6261381004642611,
+      "simulation": null,
+      "status": "Incomplete",
+      "source_k": 0,
+      "source_sd": null,
+      "conditional_mcse": null,
+      "signed_error": null,
+      "absolute_error": null
+    },
+    {
+      "gamma": 0,
+      "metric": "readout_mean_sq",
+      "theory": 1.8418395572569088,
+      "simulation": null,
+      "status": "Incomplete",
+      "source_k": 0,
+      "source_sd": null,
+      "conditional_mcse": null,
+      "signed_error": null,
+      "absolute_error": null
+    },
+    {
+      "gamma": 1,
+      "metric": "test_loss",
+      "theory": 0.6171864456460896,
+      "simulation": null,
+      "status": "Incomplete",
+      "source_k": 0,
+      "source_sd": null,
+      "conditional_mcse": null,
+      "signed_error": null,
+      "absolute_error": null
+    },
+    {
+      "gamma": 1,
+      "metric": "readout_mean_sq",
+      "theory": 2.041863907720402,
+      "simulation": null,
+      "status": "Incomplete",
+      "source_k": 0,
+      "source_sd": null,
+      "conditional_mcse": null,
+      "signed_error": null,
+      "absolute_error": null
+    },
+    {
+      "gamma": "freeze",
+      "metric": "test_loss",
+      "theory": 0.6757429999890704,
+      "simulation": null,
+      "status": "Incomplete",
+      "source_k": 0,
+      "source_sd": null,
+      "conditional_mcse": null,
+      "signed_error": null,
+      "absolute_error": null
+    },
+    {
+      "gamma": "freeze",
+      "metric": "readout_mean_sq",
+      "theory": 3.3302817427769864,
+      "simulation": null,
+      "status": "Incomplete",
+      "source_k": 0,
+      "source_sd": null,
+      "conditional_mcse": null,
+      "signed_error": null,
+      "absolute_error": null
+    }
+  ],
+  "error_metrics": {
+    "test_loss": {
+      "condition_count": 0,
+      "paired_source_k": 0,
+      "mae": null,
+      "rmse": null
+    },
+    "readout_mean_sq": {
+      "condition_count": 0,
+      "paired_source_k": 0,
+      "mae": null,
+      "rmse": null
+    }
+  },
+  "shared_gamma_zero": true
+}

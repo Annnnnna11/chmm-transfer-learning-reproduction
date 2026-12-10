@@ -4,12 +4,12 @@ from datetime import datetime
 import json
 from pathlib import Path
 import platform
-import resource
 import time
 from zoneinfo import ZoneInfo
 
 import numpy as np
 
+from .platform_support import peak_rss_bytes
 from .config import write_json
 from .diagnostics import acf
 from .formal_chains import diagnostics, load_trace, read_status
@@ -208,11 +208,11 @@ def finalize(root,config,data,budget,gates,comparison):
     size=sum(x.stat().st_size for x in root.rglob("*") if x.is_file())
     clocks={"elapsed_seconds":elapsed,"sum_worker_wall_seconds":seconds,"results_bytes":size,
             "remaining_compute_seconds":max(0,budget["compute_deadline_unix"]-time.time()),
-            "controller_max_rss_bytes":resource.getrusage(resource.RUSAGE_SELF).ru_maxrss*(1 if platform.system()=="Darwin" else 1024)}
+            "controller_max_rss_bytes":peak_rss_bytes()}
     write_json(root/"resource_usage.json",clocks)
     lines=[
         "# CHMM 正式运行报告","",
-        f"13 小时预算起于 {local(budget['started_unix'])}，计算截止 {local(budget['compute_deadline_unix'])}，"
+        f"本次预算起于 {local(budget['started_unix'])}，计算截止 {local(budget['compute_deadline_unix'])}，"
         f"报告截止 {local(budget['report_deadline_unix'])}。","",
         f"实际墙钟 {elapsed/3600:.3f} 小时，四链并行工作进程累计墙钟 {seconds/3600:.3f} 小时。"
         f"结果约占 {size/2**30:.3f} GiB。工作进程计时为墙钟。运行使用本机 CPU、float64、各链单 BLAS 线程。","",
@@ -266,12 +266,12 @@ def finalize(root,config,data,budget,gates,comparison):
                   "原文趋势的判定以已接受条件和不确定性为限。"]
     lines += ["","## 恢复与剩余预算","",
               "各链 latest.npz 保存权重、完整诊断轨迹、采样进度、随机数状态和原始样本分片清单。"
-              "续跑沿用 budget.json 的原始截止时间。","",
+              "续跑沿用当前预算截止时间。历史 budget.json 保持原样。","",
               "```sh",RESUME,"```",""]
     if source_steps and min(source_steps.values(),default=0)>0:
         rate=max(source["checkpoint_seconds"][i]/steps for i,steps in source_steps.items() if steps>0)
         lines.append(f"按最慢源链实测，四条源链各再运行 50000 步约需 {50000*rate/3600:.2f} 小时墙钟。"
-                     "最终需求取决于 IAT 和 ESS。原计算截止后新增预算需另行确认。")
+                     "最终需求取决于 IAT 和 ESS。当前计算截止后需要显式设置新预算。")
     lines += ["","实际输出见 [figures/](figures/)、[resource_usage.json](resource_usage.json) 和 [progress.jsonl](progress.jsonl)。"]
     (root/"report.md").write_text("\n".join(lines)+"\n")
     pointer=f"正式运行结果见 [运行报告](../{root}/report.md)。"

@@ -1,0 +1,115 @@
+{
+  "scaling": [
+    {
+      "processes": 4,
+      "threads": 1,
+      "group_ms_per_step": 35.35940449999543,
+      "replicates_group_ms_per_step": [
+        35.46354399999473,
+        35.25526499999614
+      ]
+    },
+    {
+      "processes": 2,
+      "threads": 1,
+      "group_ms_per_step": 65.82361950000632,
+      "replicates_group_ms_per_step": [
+        63.342298999996274,
+        68.30494000001636
+      ]
+    },
+    {
+      "processes": 4,
+      "threads": 2,
+      "group_ms_per_step": 31.865161499999886,
+      "replicates_group_ms_per_step": [
+        32.171997999994346,
+        31.558325000005425
+      ]
+    },
+    {
+      "processes": 2,
+      "threads": 2,
+      "group_ms_per_step": 50.71920899998986,
+      "replicates_group_ms_per_step": [
+        50.685041999986424,
+        50.753375999993295
+      ]
+    },
+    {
+      "processes": 4,
+      "threads": 4,
+      "group_ms_per_step": 28.996068000005835,
+      "replicates_group_ms_per_step": [
+        29.409650000015972,
+        28.582485999995697
+      ]
+    },
+    {
+      "processes": 1,
+      "threads": 1,
+      "group_ms_per_step": 108.60959949999597,
+      "replicates_group_ms_per_step": [
+        108.94541199999367,
+        108.27378699999826
+      ]
+    },
+    {
+      "processes": 1,
+      "threads": 2,
+      "group_ms_per_step": 89.97178650000023,
+      "replicates_group_ms_per_step": [
+        89.21786700000666,
+        90.7257059999938
+      ]
+    },
+    {
+      "processes": 1,
+      "threads": 4,
+      "group_ms_per_step": 78.73913549999997,
+      "replicates_group_ms_per_step": [
+        78.22679400000197,
+        79.25147699999798
+      ]
+    }
+  ],
+  "scaling_steps": 100,
+  "scaling_repeats": 2,
+  "four_processes_best_threads": 4,
+  "four_chain_resume": {
+    "steps_per_chain": 2000,
+    "seconds": 58.3017394999988,
+    "projected_minutes_50000_each": 24.292391458332833,
+    "split_resume_with_new_shard": "exact on host"
+  },
+  "io": {
+    "project": {
+      "read_ms": 8.233900000050198,
+      "atomic_write_ms": 2.7150000005349284
+    }
+  },
+  "manifest": "passed",
+  "exclusive_lock": "passed",
+  "numpy_blas": {
+    "name": "scipy-openblas",
+    "found": true,
+    "version": "0.3.34.106.0",
+    "detection method": "pkgconfig",
+    "include directory": "<local path omitted>",
+    "lib directory": "<local path omitted>",
+    "openblas configuration": "OpenBLAS 0.3.34.106.0  USE64BITINT DYNAMIC_ARCH NO_AFFINITY Haswell MAX_THREADS=24",
+    "pc file directory": "<local path omitted>"
+  },
+  "scipy_blas": {
+    "name": "scipy-openblas",
+    "found": true,
+    "version": "0.3.31.dev",
+    "detection method": "pkgconfig",
+    "include directory": "<local path omitted>",
+    "lib directory": "<local path omitted>",
+    "openblas configuration": "OpenBLAS 0.3.31.dev DYNAMIC_ARCH NO_AFFINITY SkylakeX MAX_THREADS=24",
+    "pc file directory": "<local path omitted>",
+    "has ilp64": false,
+    "cython blas ilp64": false
+  }
+}

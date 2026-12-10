@@ -1,0 +1,31 @@
+{
+  "config_sha256": "4e5a0f91d3189d7e4bb3182a81b6c239e874f46f7df50e3b645d32c6482fcb97",
+  "theory_sha256": "38fd4dc137886b51fbbd8b36b42ef0deadcac7f5e398ef2f02e38c4f39f86a63",
+  "instance_data_sha256": {
+    "reference-0": "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b",
+    "axis-audit-rho01-01": "6ecec98c760fcd1f3e758c44580ca24567776a5e07e2666bde325fa80a3ac5be",
+    "axis-audit-rho01-02": "77dbe8cc7484b836e8008d2e946c2d370c98ec8c2b5ed9dace429b7c830f2ee3"
+  },
+  "cases": {
+    "A_width": {
+      "width": 1000
+    },
+    "B_readout": {
+      "target_readout_precision": 2
+    }
+  },
+  "initial_grid": [
+    0,
+    "freeze"
+  ],
+  "extension_grid": [
+    0,
+    1,
+    2,
+    5,
+    10,
+    "freeze"
+  ],
+  "gain": "loss at gamma zero less loss at specified gamma",
+  "sign_trigger": "positive freeze gain when baseline freeze gain is negative, and conversely"
+}
