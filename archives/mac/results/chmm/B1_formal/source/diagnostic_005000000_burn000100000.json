@@ -1,0 +1,39 @@
+{
+  "status": "Incomplete",
+  "accepted": false,
+  "end": 5000000,
+  "burn": 100000,
+  "group": "source",
+  "role": "source",
+  "workers": [
+    {
+      "chain": 0,
+      "reached": 2000000,
+      "started_at": 2000000,
+      "seconds": 0.00017679104348644614,
+      "failure": ""
+    },
+    {
+      "chain": 1,
+      "reached": 2000000,
+      "started_at": 2000000,
+      "seconds": 0.0001836249721236527,
+      "failure": ""
+    },
+    {
+      "chain": 2,
+      "reached": 2000000,
+      "started_at": 2000000,
+      "seconds": 0.00017479195958003402,
+      "failure": ""
+    },
+    {
+      "chain": 3,
+      "reached": 2000000,
+      "started_at": 2000000,
+      "seconds": 0.00026820896891877055,
+      "failure": ""
+    }
+  ],
+  "timestamp": "2026-12-10T13:42:37.355348+00:00"
+}

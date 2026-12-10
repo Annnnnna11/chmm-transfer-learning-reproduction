@@ -1,0 +1,5 @@
+{"condition": "dt001", "lane": "checkpoint0", "step": 50000, "seconds": 1104.1411886660499, "failure": ""}
+{"condition": "dt002", "lane": "checkpoint0", "step": 50000, "seconds": 1127.0856374999858, "failure": ""}
+{"condition": "dt001", "lane": "checkpoint1", "step": 50000, "seconds": 1180.0014377919724, "failure": ""}
+{"condition": "dt002", "lane": "checkpoint1", "step": 50000, "seconds": 1068.0505367080332, "failure": ""}
+{"condition": "dt0025", "lane": "checkpoint0", "step": 24000, "seconds": 313.9666108749807, "failure": ""}

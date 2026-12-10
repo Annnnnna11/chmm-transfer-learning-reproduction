@@ -1,0 +1,28 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.16",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "cpu": 10,
+  "float": "float64",
+  "chain_workers": 4,
+  "blas_threads_per_worker": 1,
+  "blas": {
+    "name": "accelerate",
+    "found": true,
+    "version": "unknown",
+    "detection method": "system",
+    "include directory": "unknown",
+    "lib directory": "unknown",
+    "openblas configuration": "unknown",
+    "pc file directory": "unknown"
+  },
+  "source_code_sha256": {
+    "chmm_repro/model.py": "9e377643c1d470be4c7741501fc30fdebeb5c01ccb9197b6ccc869ae7a658587",
+    "chmm_repro/sampling.py": "071ed0a8f2edbd4ff766384bd8c0ae00e83c12e8c051252f504b466291f63625",
+    "chmm_repro/diagnostics.py": "e904bd996905f22afd82f83b8b08cf9ca9fc1797c6806e10e7453cfe993b36c9",
+    "chmm_repro/formal_chains.py": "75d75b1735680a232f32df4b3f178f564bdcc7821677ca9bc26087bc4ddbc846",
+    "chmm_repro/data.py": "62f6da682061213598347eb4d2dfae4e272d370c2d46bea9c39b17135c7fc51a",
+    "chmm_repro/theory.py": "38fd4dc137886b51fbbd8b36b42ef0deadcac7f5e398ef2f02e38c4f39f86a63"
+  }
+}

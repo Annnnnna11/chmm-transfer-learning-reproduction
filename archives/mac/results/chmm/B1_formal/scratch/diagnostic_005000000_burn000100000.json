@@ -1,0 +1,39 @@
+{
+  "status": "Incomplete",
+  "accepted": false,
+  "end": 5000000,
+  "burn": 100000,
+  "group": "scratch",
+  "role": "scratch",
+  "workers": [
+    {
+      "chain": 0,
+      "reached": 2000000,
+      "started_at": 2000000,
+      "seconds": 0.00019983400125056505,
+      "failure": ""
+    },
+    {
+      "chain": 1,
+      "reached": 2000000,
+      "started_at": 2000000,
+      "seconds": 0.00019983301172032952,
+      "failure": ""
+    },
+    {
+      "chain": 2,
+      "reached": 2000000,
+      "started_at": 2000000,
+      "seconds": 0.00019808398792520165,
+      "failure": ""
+    },
+    {
+      "chain": 3,
+      "reached": 2000000,
+      "started_at": 2000000,
+      "seconds": 0.00018450000789016485,
+      "failure": ""
+    }
+  ],
+  "timestamp": "2026-12-10T13:42:39.172562+00:00"
+}

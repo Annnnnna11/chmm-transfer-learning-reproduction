@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-10T05:18:15.717284+00:00",
+  "stage": "finished",
+  "elapsed_seconds": 28042.875563144684,
+  "remaining_compute_seconds": 15157.124436855316,
+  "compute_deadline_utc": "2026-12-10T09:30:52.841721+00:00",
+  "report_deadline_utc": "2026-12-10T10:30:52.841721+00:00",
+  "gates": {
+    "gate1": "Incomplete",
+    "gate2": "Incomplete",
+    "reason": "TypeError: Object of type bool is not JSON serializable"
+  },
+  "actual_paired_k": 0
+}

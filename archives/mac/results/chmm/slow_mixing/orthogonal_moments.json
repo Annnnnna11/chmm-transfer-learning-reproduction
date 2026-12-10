@@ -1,0 +1,83 @@
+[
+  {
+    "role": "source",
+    "method": "A",
+    "expected_continuous_norm": 46000.0,
+    "expected_continuous_sd": 303.31501776206204,
+    "observed_norm": 46259.56701170372,
+    "observed_sd": 2185.0001334898516,
+    "draws": 1800
+  },
+  {
+    "role": "source",
+    "method": "B",
+    "expected_continuous_norm": 46000.0,
+    "expected_continuous_sd": 303.31501776206204,
+    "observed_norm": 46301.19020513511,
+    "observed_sd": 2124.8461844631897,
+    "draws": 1800
+  },
+  {
+    "role": "source",
+    "method": "C",
+    "expected_continuous_norm": 46000.0,
+    "expected_continuous_sd": 303.31501776206204,
+    "observed_norm": 45994.07473162789,
+    "observed_sd": 303.5696733130583,
+    "draws": 1800
+  },
+  {
+    "role": "scratch",
+    "method": "A",
+    "expected_continuous_norm": 49000.0,
+    "expected_continuous_sd": 313.04951684997053,
+    "observed_norm": 49210.784442356686,
+    "observed_sd": 2386.8376096747747,
+    "draws": 1800
+  },
+  {
+    "role": "scratch",
+    "method": "B",
+    "expected_continuous_norm": 49000.0,
+    "expected_continuous_sd": 313.04951684997053,
+    "observed_norm": 49286.509801801556,
+    "observed_sd": 2458.8641084376864,
+    "draws": 1800
+  },
+  {
+    "role": "scratch",
+    "method": "C",
+    "expected_continuous_norm": 49000.0,
+    "expected_continuous_sd": 313.04951684997053,
+    "observed_norm": 49000.6914624185,
+    "observed_sd": 308.23970803304206,
+    "draws": 1800
+  },
+  {
+    "role": "gamma1",
+    "method": "A",
+    "expected_continuous_norm": 36726.89743351405,
+    "expected_continuous_sd": 221.2550448397236,
+    "observed_norm": 36006.24720784546,
+    "observed_sd": 1238.94236686163,
+    "draws": 1800
+  },
+  {
+    "role": "gamma1",
+    "method": "B",
+    "expected_continuous_norm": 36726.89743351405,
+    "expected_continuous_sd": 221.2550448397236,
+    "observed_norm": 36063.00430684015,
+    "observed_sd": 1207.7736369209747,
+    "draws": 1800
+  },
+  {
+    "role": "gamma1",
+    "method": "C",
+    "expected_continuous_norm": 36726.89743351405,
+    "expected_continuous_sd": 221.2550448397236,
+    "observed_norm": 36733.3168826332,
+    "observed_sd": 219.67879607584516,
+    "draws": 1800
+  }
+]

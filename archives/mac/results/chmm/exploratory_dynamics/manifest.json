@@ -1,0 +1,126 @@
+{
+  "status": "Diagnostic Only",
+  "settings": {
+    "regime": "Diagnostic Only",
+    "reference_config": "configs/chmm_reference.json",
+    "reference_data": "results/chmm/data/reference.npz",
+    "formal_root": "results/chmm/formal_rho01",
+    "output": "results/chmm/exploratory_dynamics",
+    "budget_minutes": 90,
+    "workers": 4,
+    "trace_interval": 25,
+    "checkpoint_interval": 1000,
+    "screen_steps": 1000,
+    "main_steps": 12000,
+    "conditions": {
+      "dt001": {
+        "dt": 0.001,
+        "temperature": 0.01,
+        "lanes": [
+          "checkpoint0",
+          "checkpoint1",
+          "fresh"
+        ]
+      },
+      "dt002": {
+        "dt": 0.002,
+        "temperature": 0.01,
+        "lanes": [
+          "checkpoint0"
+        ]
+      },
+      "dt005": {
+        "dt": 0.005,
+        "temperature": 0.01,
+        "lanes": [
+          "checkpoint0",
+          "checkpoint1",
+          "fresh"
+        ]
+      },
+      "dt010": {
+        "dt": 0.01,
+        "temperature": 0.01,
+        "lanes": [
+          "checkpoint0"
+        ]
+      },
+      "t005": {
+        "dt": 0.001,
+        "temperature": 0.05,
+        "lanes": [
+          "checkpoint0"
+        ]
+      },
+      "t010": {
+        "dt": 0.001,
+        "temperature": 0.1,
+        "lanes": [
+          "checkpoint0",
+          "checkpoint1"
+        ]
+      },
+      "dt0025": {
+        "dt": 0.0025,
+        "temperature": 0.01,
+        "lanes": [
+          "checkpoint0"
+        ],
+        "followup": true
+      },
+      "dt005halved": {
+        "dt": 0.005,
+        "temperature": 0.01,
+        "lanes": [
+          "checkpoint0"
+        ],
+        "followup": true
+      },
+      "dt0005": {
+        "dt": 0.0005,
+        "temperature": 0.01,
+        "lanes": [
+          "checkpoint0"
+        ],
+        "followup": true
+      },
+      "t020": {
+        "dt": 0.001,
+        "temperature": 0.2,
+        "lanes": [
+          "checkpoint0"
+        ],
+        "followup": true
+      }
+    }
+  },
+  "exploratory_config_sha256": "cf07ff868ef7a9687aa2f159e8a6b1fd9c97ad9afe9fd84be3cb15e826e43eba",
+  "inputs_sha256": {
+    "configs/chmm_reference.json": "4e5a0f91d3189d7e4bb3182a81b6c239e874f46f7df50e3b645d32c6482fcb97",
+    "results/chmm/data/reference.npz": "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b",
+    "results/chmm/formal_rho01/theory.json": "b4853971a9871ea0c4c084165a3f5269c2c26c8990ea0d88060e8b4c052bb31f",
+    "results/chmm/formal_rho01/theory_predictions.npz": "9a8126e21a67418735479a7b663615d7ae4ddc77b244477d1577c67088079ff2",
+    "results/chmm/formal_rho01/status.json": "13ec029154db0ed7828f20d325ddee93bbc36a324d4fa93aae0c9164046e3872",
+    "results/chmm/formal_rho01/final_diagnostics.json": "70adaadddb2b26a8449542537730294228832b9ea0c8fc7690c815666af2a20b",
+    "chmm_repro/model.py": "9e377643c1d470be4c7741501fc30fdebeb5c01ccb9197b6ccc869ae7a658587",
+    "chmm_repro/sampling.py": "071ed0a8f2edbd4ff766384bd8c0ae00e83c12e8c051252f504b466291f63625",
+    "results/chmm/formal_rho01/source/chain_0/latest.npz": "43590abf91cd763e5880cf3bac47b3e6956f55323fb13f1b76eca708d42cda0e",
+    "results/chmm/exploratory_dynamics/initial/checkpoint0.npz": "23a93a3cae536147725487fb6d7ea2b17402dea3e364f89ada59bdcbe0305b87",
+    "results/chmm/formal_rho01/source/chain_1/latest.npz": "96c2d59fc4adca46cbefd36d4d8276efcd38ca1295c2f218ce219b3c1be7932c",
+    "results/chmm/exploratory_dynamics/initial/checkpoint1.npz": "d8d4d893cba6822c482ac51d2c7b078b98ab044b66ddbe5b90cc6c204ca0532f",
+    "results/chmm/formal_rho01/source/chain_2/latest.npz": "1e155d9dc5f29f4319f54aec057136a2507f5ee1119702adbc0d2ce871ac2e33",
+    "results/chmm/formal_rho01/source/chain_3/latest.npz": "9434acfa4e076c394db73229af18ac18439d3bccd925757a2f49d6e985711d7e"
+  },
+  "started_unix": 1796894414.014225,
+  "started_utc": "2026-12-10T09:20:14.014225+00:00",
+  "deadline_unix": 1796899814.014225,
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "cpu_count": 10,
+    "blas_threads": 1
+  },
+  "stream_rule": "Same fresh PCG64 noise across conditions within a lane; independent lanes; never continue formal RNG. Not a Brownian bridge across time steps.",
+  "divergence_screen": "Nonfinite measurements or thresholds relative to starting observables. Thresholds are deliberately broad numerical blow-up guards."
+}

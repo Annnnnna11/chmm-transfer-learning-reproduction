@@ -1,0 +1,4 @@
+{
+  "passed": true,
+  "checks": "C optimizer checkpoint restored, 2000-step block vs split replay; both RNGs, weights, diagnostic data and predictive moments identical"
+}

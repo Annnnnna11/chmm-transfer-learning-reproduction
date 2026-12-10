@@ -1,0 +1,119 @@
+{
+  "started_hkt": "2026-12-10T17:20:14.014225+08:00",
+  "last_chain_end_hkt": "2026-12-10T17:56:35.679751+08:00",
+  "chain_phase_calendar_seconds": 2181.665526151657,
+  "budget_seconds": 5400.0,
+  "remaining_seconds_at_last_chain_end": 3218.334473848343,
+  "main_and_followup_chain_updates": 320000,
+  "chain_cpu_seconds_sum": 6691.458179,
+  "chain_wall_seconds_sum": 6820.879143249069,
+  "trajectory_count": 13,
+  "same_temperature_snapshot_replay_seconds": 290.29109795799013,
+  "coupled_short_path_seconds": 110.0467236249824,
+  "runs": [
+    {
+      "condition": "dt001",
+      "lane": "checkpoint0",
+      "step": 50000,
+      "wall_seconds": 1104.1381224580691,
+      "cpu_seconds": 1079.970683,
+      "last_checkpoint_unix": 1796896281.3653936
+    },
+    {
+      "condition": "dt001",
+      "lane": "checkpoint1",
+      "step": 50000,
+      "wall_seconds": 1179.9994000839652,
+      "cpu_seconds": 1154.7034279999998,
+      "last_checkpoint_unix": 1796896342.8101082
+    },
+    {
+      "condition": "dt001",
+      "lane": "fresh",
+      "step": 12000,
+      "wall_seconds": 261.91210562502965,
+      "cpu_seconds": 251.974138,
+      "last_checkpoint_unix": 1796894713.3924785
+    },
+    {
+      "condition": "dt002",
+      "lane": "checkpoint0",
+      "step": 50000,
+      "wall_seconds": 1127.0824874589453,
+      "cpu_seconds": 1102.660134,
+      "last_checkpoint_unix": 1796896303.1823614
+    },
+    {
+      "condition": "dt002",
+      "lane": "checkpoint1",
+      "step": 50000,
+      "wall_seconds": 1068.0491747080232,
+      "cpu_seconds": 1051.756368,
+      "last_checkpoint_unix": 1796896486.740803
+    },
+    {
+      "condition": "dt0025",
+      "lane": "checkpoint0",
+      "step": 24000,
+      "wall_seconds": 313.9656873329659,
+      "cpu_seconds": 312.298803,
+      "last_checkpoint_unix": 1796896595.6797512
+    },
+    {
+      "condition": "dt005",
+      "lane": "checkpoint0",
+      "step": 12000,
+      "wall_seconds": 276.87804179202067,
+      "cpu_seconds": 272.710544,
+      "last_checkpoint_unix": 1796894942.337657
+    },
+    {
+      "condition": "dt005",
+      "lane": "checkpoint1",
+      "step": 12000,
+      "wall_seconds": 300.07290662499145,
+      "cpu_seconds": 295.661419,
+      "last_checkpoint_unix": 1796894980.8063102
+    },
+    {
+      "condition": "dt005",
+      "lane": "fresh",
+      "step": 12000,
+      "wall_seconds": 277.7766416660161,
+      "cpu_seconds": 274.778422,
+      "last_checkpoint_unix": 1796894985.6171176
+    },
+    {
+      "condition": "dt010",
+      "lane": "checkpoint0",
+      "step": 12000,
+      "wall_seconds": 262.0878621660522,
+      "cpu_seconds": 259.024991,
+      "last_checkpoint_unix": 1796894962.6018956
+    },
+    {
+      "condition": "t005",
+      "lane": "checkpoint0",
+      "step": 12000,
+      "wall_seconds": 222.43295474996557,
+      "cpu_seconds": 218.17936099999997,
+      "last_checkpoint_unix": 1796895152.9293554
+    },
+    {
+      "condition": "t010",
+      "lane": "checkpoint0",
+      "step": 12000,
+      "wall_seconds": 219.2851276670117,
+      "cpu_seconds": 214.80922200000003,
+      "last_checkpoint_unix": 1796895170.632775
+    },
+    {
+      "condition": "t010",
+      "lane": "checkpoint1",
+      "step": 12000,
+      "wall_seconds": 207.19863091601292,
+      "cpu_seconds": 202.93066599999997,
+      "last_checkpoint_unix": 1796895188.3267012
+    }
+  ]
+}

@@ -1,0 +1,810 @@
+{
+  "status": "Diagnostic Only",
+  "initial": "checkpoint0",
+  "temperature": 0.01,
+  "design": "One coarse increment equals the sum of the two fine Brownian increments.",
+  "comparison": "Local path sensitivity; no stationary-bias or sampling-uncertainty estimate.",
+  "runtime_seconds": 110.0467236249824,
+  "cases": [
+    {
+      "coarse_dt": 0.002,
+      "fine_dt": 0.001,
+      "target_steps": 1000,
+      "last_recorded_time": 2.0,
+      "trace": [
+        {
+          "physical_time": 0.05,
+          "hidden_coarse_minus_fine_rms": 2.7095216466955695e-06,
+          "readout_coarse_minus_fine_rms": 3.400053407422616e-05,
+          "hidden_fine_displacement_rms": 0.031630268092364036,
+          "readout_fine_displacement_rms": 0.03159333625343201,
+          "coarse_minus_fine": {
+            "test_loss": 2.0997744860751233e-05,
+            "train_loss": 0.0027494843508595324,
+            "hidden_sq_norm": 0.0013002371415495872,
+            "readout_mean_sq": 3.842556803412833e-06,
+            "energy": 0.002765591928437061
+          }
+        },
+        {
+          "physical_time": 0.1,
+          "hidden_coarse_minus_fine_rms": 3.7972942612960904e-06,
+          "readout_coarse_minus_fine_rms": 4.399993127679612e-05,
+          "hidden_fine_displacement_rms": 0.0446763665580772,
+          "readout_fine_displacement_rms": 0.04559284790497881,
+          "coarse_minus_fine": {
+            "test_loss": -1.5506608265991595e-05,
+            "train_loss": 0.0033229206752514173,
+            "hidden_sq_norm": 0.005757220002124086,
+            "readout_mean_sq": 8.580497344645721e-06,
+            "energy": 0.003373158018803224
+          }
+        },
+        {
+          "physical_time": 0.15,
+          "hidden_coarse_minus_fine_rms": 6.332394401407045e-06,
+          "readout_coarse_minus_fine_rms": 8.215495055888497e-05,
+          "hidden_fine_displacement_rms": 0.054760335632451584,
+          "readout_fine_displacement_rms": 0.053832177028183804,
+          "coarse_minus_fine": {
+            "test_loss": -4.618657539157134e-05,
+            "train_loss": 0.00946897320293072,
+            "hidden_sq_norm": 0.006442558427806944,
+            "readout_mean_sq": 2.571000483619912e-06,
+            "energy": 0.009507613496225531
+          }
+        },
+        {
+          "physical_time": 0.2,
+          "hidden_coarse_minus_fine_rms": 2.7160593259271676e-06,
+          "readout_coarse_minus_fine_rms": 2.912743031483865e-05,
+          "hidden_fine_displacement_rms": 0.06329072138532227,
+          "readout_fine_displacement_rms": 0.06379497045812103,
+          "coarse_minus_fine": {
+            "test_loss": -1.8554250552860196e-05,
+            "train_loss": 0.0009924760789568055,
+            "hidden_sq_norm": 0.006063422100851312,
+            "readout_mean_sq": -2.9637818421690554e-08,
+            "energy": 0.0010227190953173704
+          }
+        },
+        {
+          "physical_time": 0.25,
+          "hidden_coarse_minus_fine_rms": 3.2953772330820374e-06,
+          "readout_coarse_minus_fine_rms": 3.9513595076762876e-05,
+          "hidden_fine_displacement_rms": 0.07073381581799348,
+          "readout_fine_displacement_rms": 0.07163578176318995,
+          "coarse_minus_fine": {
+            "test_loss": -2.2162426497440713e-05,
+            "train_loss": 0.0005858360152348752,
+            "hidden_sq_norm": 0.005470257310662419,
+            "readout_mean_sq": -8.266815624047297e-06,
+            "energy": 0.0005925202626713144
+          }
+        },
+        {
+          "physical_time": 0.3,
+          "hidden_coarse_minus_fine_rms": 5.529795826515207e-06,
+          "readout_coarse_minus_fine_rms": 7.024239599904079e-05,
+          "hidden_fine_displacement_rms": 0.0773834620424139,
+          "readout_fine_displacement_rms": 0.0796584483072924,
+          "coarse_minus_fine": {
+            "test_loss": 3.198271096804817e-05,
+            "train_loss": -0.0007376306005166811,
+            "hidden_sq_norm": 0.0066910096211358905,
+            "readout_mean_sq": -2.9621035704252563e-06,
+            "energy": -0.0007115808114122046
+          }
+        },
+        {
+          "physical_time": 0.35000000000000003,
+          "hidden_coarse_minus_fine_rms": 3.7713823806199096e-06,
+          "readout_coarse_minus_fine_rms": 4.53668107993632e-05,
+          "hidden_fine_displacement_rms": 0.08349250015164586,
+          "readout_fine_displacement_rms": 0.08668612166538918,
+          "coarse_minus_fine": {
+            "test_loss": 1.9901908254293943e-05,
+            "train_loss": 0.002048483802636447,
+            "hidden_sq_norm": 0.009071180276805535,
+            "readout_mean_sq": -1.310813179777881e-06,
+            "energy": 0.0020905626709009084
+          }
+        },
+        {
+          "physical_time": 0.4,
+          "hidden_coarse_minus_fine_rms": 3.2830407522618617e-06,
+          "readout_coarse_minus_fine_rms": 3.802476333964204e-05,
+          "hidden_fine_displacement_rms": 0.08931409406861544,
+          "readout_fine_displacement_rms": 0.09106449875275907,
+          "coarse_minus_fine": {
+            "test_loss": -5.908071602389597e-06,
+            "train_loss": 0.0013123073753122938,
+            "hidden_sq_norm": 0.011269744136370718,
+            "readout_mean_sq": -7.652827433091147e-06,
+            "energy": 0.0013495240275460674
+          }
+        },
+        {
+          "physical_time": 0.45,
+          "hidden_coarse_minus_fine_rms": 3.2492705103141094e-06,
+          "readout_coarse_minus_fine_rms": 3.593613707204696e-05,
+          "hidden_fine_displacement_rms": 0.09467204606555826,
+          "readout_fine_displacement_rms": 0.09814653024226423,
+          "coarse_minus_fine": {
+            "test_loss": -1.2959670226075914e-05,
+            "train_loss": 0.0024003484942243247,
+            "hidden_sq_norm": 0.013707709673326463,
+            "readout_mean_sq": -3.173241719167663e-06,
+            "energy": 0.0024609539384528034
+          }
+        },
+        {
+          "physical_time": 0.5,
+          "hidden_coarse_minus_fine_rms": 3.4123636435845417e-06,
+          "readout_coarse_minus_fine_rms": 4.062951980881382e-05,
+          "hidden_fine_displacement_rms": 0.09972116707140194,
+          "readout_fine_displacement_rms": 0.1018219549586671,
+          "coarse_minus_fine": {
+            "test_loss": -1.5547055046916114e-05,
+            "train_loss": 0.002292493941854268,
+            "hidden_sq_norm": 0.014503100304864347,
+            "readout_mean_sq": -1.3076588155414015e-05,
+            "energy": 0.002332317973014142
+          }
+        },
+        {
+          "physical_time": 0.55,
+          "hidden_coarse_minus_fine_rms": 5.406349359328279e-06,
+          "readout_coarse_minus_fine_rms": 6.506591564650679e-05,
+          "hidden_fine_displacement_rms": 0.10449292228917346,
+          "readout_fine_displacement_rms": 0.10578130058466009,
+          "coarse_minus_fine": {
+            "test_loss": -5.0374611972769934e-05,
+            "train_loss": 0.0017836675777429534,
+            "hidden_sq_norm": 0.01729546455317177,
+            "readout_mean_sq": -1.0113801463873529e-05,
+            "energy": 0.0018448603968863608
+          }
+        },
+        {
+          "physical_time": 0.6,
+          "hidden_coarse_minus_fine_rms": 4.244426645831379e-06,
+          "readout_coarse_minus_fine_rms": 5.617586917414296e-05,
+          "hidden_fine_displacement_rms": 0.10923564055813459,
+          "readout_fine_displacement_rms": 0.11044953652225967,
+          "coarse_minus_fine": {
+            "test_loss": 3.3072037512571484e-05,
+            "train_loss": 0.0077780806182063955,
+            "hidden_sq_norm": 0.015948835178278387,
+            "readout_mean_sq": -1.141583754815656e-05,
+            "energy": 0.007829285200386948
+          }
+        },
+        {
+          "physical_time": 0.65,
+          "hidden_coarse_minus_fine_rms": 5.603734954574956e-06,
+          "readout_coarse_minus_fine_rms": 7.027517560167803e-05,
+          "hidden_fine_displacement_rms": 0.11368633660460638,
+          "readout_fine_displacement_rms": 0.11570796214207058,
+          "coarse_minus_fine": {
+            "test_loss": -5.2093827886179334e-05,
+            "train_loss": 0.0011295270194180418,
+            "hidden_sq_norm": 0.019063982472289354,
+            "readout_mean_sq": -1.1481046129802053e-05,
+            "energy": 0.0011961443162817886
+          }
+        },
+        {
+          "physical_time": 0.7000000000000001,
+          "hidden_coarse_minus_fine_rms": 3.3803919951007933e-06,
+          "readout_coarse_minus_fine_rms": 3.870846236316847e-05,
+          "hidden_fine_displacement_rms": 0.11802772038969851,
+          "readout_fine_displacement_rms": 0.12132298341318049,
+          "coarse_minus_fine": {
+            "test_loss": 2.209709542178029e-05,
+            "train_loss": 0.0005300222641713148,
+            "hidden_sq_norm": 0.020348218909930438,
+            "readout_mean_sq": -1.1344932512535877e-05,
+            "energy": 0.0006034010273197055
+          }
+        },
+        {
+          "physical_time": 0.75,
+          "hidden_coarse_minus_fine_rms": 4.067442242672343e-06,
+          "readout_coarse_minus_fine_rms": 4.992268851784638e-05,
+          "hidden_fine_displacement_rms": 0.12207659982027329,
+          "readout_fine_displacement_rms": 0.12255296229632526,
+          "coarse_minus_fine": {
+            "test_loss": 4.5005789195640133e-05,
+            "train_loss": 0.006737141517559664,
+            "hidden_sq_norm": 0.020828900480410084,
+            "readout_mean_sq": -1.2089967310835448e-05,
+            "energy": 0.006811061101643645
+          }
+        },
+        {
+          "physical_time": 0.8,
+          "hidden_coarse_minus_fine_rms": 3.565116454038138e-06,
+          "readout_coarse_minus_fine_rms": 3.907256933657831e-05,
+          "hidden_fine_displacement_rms": 0.12594770630963345,
+          "readout_fine_displacement_rms": 0.12858360109662972,
+          "coarse_minus_fine": {
+            "test_loss": 1.1016533187135913e-05,
+            "train_loss": 0.0027945903026802554,
+            "hidden_sq_norm": 0.022060766408685595,
+            "readout_mean_sq": -1.7487763811274704e-05,
+            "energy": 0.0028611747252398345
+          }
+        },
+        {
+          "physical_time": 0.85,
+          "hidden_coarse_minus_fine_rms": 4.4921911902015316e-06,
+          "readout_coarse_minus_fine_rms": 5.443790432608892e-05,
+          "hidden_fine_displacement_rms": 0.1297999027558945,
+          "readout_fine_displacement_rms": 0.13227847240302654,
+          "coarse_minus_fine": {
+            "test_loss": -2.9707811473156376e-05,
+            "train_loss": 0.0033566379103575628,
+            "hidden_sq_norm": 0.02469802534324117,
+            "readout_mean_sq": -1.802307005771553e-05,
+            "energy": 0.003435070361774706
+          }
+        },
+        {
+          "physical_time": 0.9,
+          "hidden_coarse_minus_fine_rms": 3.530646657886079e-06,
+          "readout_coarse_minus_fine_rms": 4.048978361074289e-05,
+          "hidden_fine_displacement_rms": 0.133552839545171,
+          "readout_fine_displacement_rms": 0.1341119030312938,
+          "coarse_minus_fine": {
+            "test_loss": 1.0238837623521846e-05,
+            "train_loss": 0.0022714892826201094,
+            "hidden_sq_norm": 0.025690654147183523,
+            "readout_mean_sq": -1.353133580916932e-05,
+            "energy": 0.0023661142140554148
+          }
+        },
+        {
+          "physical_time": 0.9500000000000001,
+          "hidden_coarse_minus_fine_rms": 3.7518166596049575e-06,
+          "readout_coarse_minus_fine_rms": 4.149642514867431e-05,
+          "hidden_fine_displacement_rms": 0.13714344163315864,
+          "readout_fine_displacement_rms": 0.14174836906566685,
+          "coarse_minus_fine": {
+            "test_loss": 1.827055092085139e-05,
+            "train_loss": 0.003990830392003986,
+            "hidden_sq_norm": 0.027825947909150273,
+            "readout_mean_sq": -1.548741643464524e-05,
+            "energy": 0.004091241590458594
+          }
+        },
+        {
+          "physical_time": 1.0,
+          "hidden_coarse_minus_fine_rms": 3.529359257180809e-06,
+          "readout_coarse_minus_fine_rms": 3.837133426173232e-05,
+          "hidden_fine_displacement_rms": 0.1407172737365504,
+          "readout_fine_displacement_rms": 0.14612225692799727,
+          "coarse_minus_fine": {
+            "test_loss": 1.8135869808144633e-06,
+            "train_loss": 0.002520218348898595,
+            "hidden_sq_norm": 0.03007261731545441,
+            "readout_mean_sq": -1.942581918079611e-05,
+            "energy": 0.002622016887244172
+          }
+        },
+        {
+          "physical_time": 1.05,
+          "hidden_coarse_minus_fine_rms": 3.7003232827561467e-06,
+          "readout_coarse_minus_fine_rms": 3.706323325940446e-05,
+          "hidden_fine_displacement_rms": 0.1441699929236155,
+          "readout_fine_displacement_rms": 0.14911039091565872,
+          "coarse_minus_fine": {
+            "test_loss": -5.0413148353634085e-06,
+            "train_loss": 0.0038161273514241145,
+            "hidden_sq_norm": 0.03188406809931621,
+            "readout_mean_sq": -1.9648840922315003e-05,
+            "energy": 0.003926425589725113
+          }
+        },
+        {
+          "physical_time": 1.1,
+          "hidden_coarse_minus_fine_rms": 6.2957034128392265e-06,
+          "readout_coarse_minus_fine_rms": 8.264033383959083e-05,
+          "hidden_fine_displacement_rms": 0.14762487645108519,
+          "readout_fine_displacement_rms": 0.15427017968762327,
+          "coarse_minus_fine": {
+            "test_loss": -7.849388177305627e-05,
+            "train_loss": -0.006553099450687938,
+            "hidden_sq_norm": 0.03470801189541817,
+            "readout_mean_sq": -1.919512068848661e-05,
+            "energy": -0.006427547192970451
+          }
+        },
+        {
+          "physical_time": 1.1500000000000001,
+          "hidden_coarse_minus_fine_rms": 6.799095295913458e-06,
+          "readout_coarse_minus_fine_rms": 8.406816912585129e-05,
+          "hidden_fine_displacement_rms": 0.15107784207803346,
+          "readout_fine_displacement_rms": 0.15600347702595857,
+          "coarse_minus_fine": {
+            "test_loss": 8.579680685694147e-05,
+            "train_loss": 0.010230599324770218,
+            "hidden_sq_norm": 0.03304934056359343,
+            "readout_mean_sq": -1.9880181381104478e-05,
+            "energy": 0.010346145574203547
+          }
+        },
+        {
+          "physical_time": 1.2,
+          "hidden_coarse_minus_fine_rms": 3.892103990774102e-06,
+          "readout_coarse_minus_fine_rms": 4.4524324046432986e-05,
+          "hidden_fine_displacement_rms": 0.15439379305183343,
+          "readout_fine_displacement_rms": 0.15928093817611688,
+          "coarse_minus_fine": {
+            "test_loss": -2.1323316473642606e-05,
+            "train_loss": 0.005374581985224225,
+            "hidden_sq_norm": 0.03639819007366896,
+            "readout_mean_sq": -2.5134968284490355e-05,
+            "energy": 0.005493735514619402
+          }
+        },
+        {
+          "physical_time": 1.25,
+          "hidden_coarse_minus_fine_rms": 4.71376666220878e-06,
+          "readout_coarse_minus_fine_rms": 5.447985870923553e-05,
+          "hidden_fine_displacement_rms": 0.1576482218420786,
+          "readout_fine_displacement_rms": 0.16201229651736562,
+          "coarse_minus_fine": {
+            "test_loss": 5.051186240645489e-05,
+            "train_loss": 0.0036696928614290414,
+            "hidden_sq_norm": 0.03723261784762144,
+            "readout_mean_sq": -2.422110448918602e-05,
+            "energy": 0.003795303189463084
+          }
+        },
+        {
+          "physical_time": 1.3,
+          "hidden_coarse_minus_fine_rms": 3.8831553289439395e-06,
+          "readout_coarse_minus_fine_rms": 4.402273208188284e-05,
+          "hidden_fine_displacement_rms": 0.1608179118470292,
+          "readout_fine_displacement_rms": 0.16312952636045705,
+          "coarse_minus_fine": {
+            "test_loss": 1.5167850679120853e-05,
+            "train_loss": 0.005209023894964915,
+            "hidden_sq_norm": 0.04096553585259244,
+            "readout_mean_sq": -1.6780221356427205e-05,
+            "energy": 0.005371901020907899
+          }
+        },
+        {
+          "physical_time": 1.35,
+          "hidden_coarse_minus_fine_rms": 3.739373056757572e-06,
+          "readout_coarse_minus_fine_rms": 4.025329050990222e-05,
+          "hidden_fine_displacement_rms": 0.1638637326937429,
+          "readout_fine_displacement_rms": 0.16698694394510652,
+          "coarse_minus_fine": {
+            "test_loss": -2.19699466181833e-05,
+            "train_loss": 0.004822598835414915,
+            "hidden_sq_norm": 0.04355587690952234,
+            "readout_mean_sq": -2.0388535089566062e-05,
+            "energy": 0.004989406882032199
+          }
+        },
+        {
+          "physical_time": 1.4000000000000001,
+          "hidden_coarse_minus_fine_rms": 3.827784108503804e-06,
+          "readout_coarse_minus_fine_rms": 4.0392393547564575e-05,
+          "hidden_fine_displacement_rms": 0.1668670426307834,
+          "readout_fine_displacement_rms": 0.16981131213818432,
+          "coarse_minus_fine": {
+            "test_loss": 6.75587690168733e-06,
+            "train_loss": 0.0035788949507846723,
+            "hidden_sq_norm": 0.04497029472258873,
+            "readout_mean_sq": -2.076555682251069e-05,
+            "energy": 0.0037518325320888835
+          }
+        },
+        {
+          "physical_time": 1.45,
+          "hidden_coarse_minus_fine_rms": 3.7339619139530836e-06,
+          "readout_coarse_minus_fine_rms": 3.809601526655846e-05,
+          "hidden_fine_displacement_rms": 0.1698744804191851,
+          "readout_fine_displacement_rms": 0.17252398889839646,
+          "coarse_minus_fine": {
+            "test_loss": 1.2821698308518314e-05,
+            "train_loss": 0.0019345110970725443,
+            "hidden_sq_norm": 0.04619961482239887,
+            "readout_mean_sq": -2.139245479870766e-05,
+            "energy": 0.002112028033934621
+          }
+        },
+        {
+          "physical_time": 1.5,
+          "hidden_coarse_minus_fine_rms": 3.886151926326387e-06,
+          "readout_coarse_minus_fine_rms": 4.197187971793878e-05,
+          "hidden_fine_displacement_rms": 0.17274723405352047,
+          "readout_fine_displacement_rms": 0.174162108124255,
+          "coarse_minus_fine": {
+            "test_loss": 3.566472511873364e-05,
+            "train_loss": 0.006891430532659726,
+            "hidden_sq_norm": 0.04633098593330942,
+            "readout_mean_sq": -2.48289146194125e-05,
+            "energy": 0.007061013175871267
+          }
+        },
+        {
+          "physical_time": 1.55,
+          "hidden_coarse_minus_fine_rms": 5.826381486446425e-06,
+          "readout_coarse_minus_fine_rms": 7.309945577244915e-05,
+          "hidden_fine_displacement_rms": 0.1755948906760675,
+          "readout_fine_displacement_rms": 0.17627364053509476,
+          "coarse_minus_fine": {
+            "test_loss": 7.053905861265086e-05,
+            "train_loss": 0.013915120736693432,
+            "hidden_sq_norm": 0.0464270276715979,
+            "readout_mean_sq": -2.9076399321148472e-05,
+            "energy": 0.014074564877091689
+          }
+        },
+        {
+          "physical_time": 1.6,
+          "hidden_coarse_minus_fine_rms": 6.823454273622885e-06,
+          "readout_coarse_minus_fine_rms": 8.300545581700813e-05,
+          "hidden_fine_displacement_rms": 0.17840461789408135,
+          "readout_fine_displacement_rms": 0.17706599968896483,
+          "coarse_minus_fine": {
+            "test_loss": 8.437828953189452e-05,
+            "train_loss": 0.022567318555135607,
+            "hidden_sq_norm": 0.04871256137266755,
+            "readout_mean_sq": -3.071966733703135e-05,
+            "energy": 0.02273408219389239
+          }
+        },
+        {
+          "physical_time": 1.6500000000000001,
+          "hidden_coarse_minus_fine_rms": 4.7672114289600045e-06,
+          "readout_coarse_minus_fine_rms": 5.5836521285943934e-05,
+          "hidden_fine_displacement_rms": 0.18119389026141589,
+          "readout_fine_displacement_rms": 0.17916861505623663,
+          "coarse_minus_fine": {
+            "test_loss": -1.419191201768033e-05,
+            "train_loss": 0.006949219779412097,
+            "hidden_sq_norm": 0.05238045027363114,
+            "readout_mean_sq": -3.160182487960128e-05,
+            "energy": 0.007132117468700017
+          }
+        },
+        {
+          "physical_time": 1.7,
+          "hidden_coarse_minus_fine_rms": 7.907595135546364e-06,
+          "readout_coarse_minus_fine_rms": 9.336222165067202e-05,
+          "hidden_fine_displacement_rms": 0.18389114645805774,
+          "readout_fine_displacement_rms": 0.17892767242512508,
+          "coarse_minus_fine": {
+            "test_loss": 6.733826159033285e-05,
+            "train_loss": 0.0146493622353292,
+            "hidden_sq_norm": 0.05284660545294173,
+            "readout_mean_sq": -3.2565853945953904e-05,
+            "energy": 0.014832180627763591
+          }
+        },
+        {
+          "physical_time": 1.75,
+          "hidden_coarse_minus_fine_rms": 4.094773132331894e-06,
+          "readout_coarse_minus_fine_rms": 4.402562851972809e-05,
+          "hidden_fine_displacement_rms": 0.18651186171987014,
+          "readout_fine_displacement_rms": 0.18062754063575967,
+          "coarse_minus_fine": {
+            "test_loss": 1.3225185820586738e-05,
+            "train_loss": 0.00442898188732066,
+            "hidden_sq_norm": 0.05538241955218837,
+            "readout_mean_sq": -3.02473945428261e-05,
+            "energy": 0.004630275498811898
+          }
+        },
+        {
+          "physical_time": 1.8,
+          "hidden_coarse_minus_fine_rms": 5.403970767221262e-06,
+          "readout_coarse_minus_fine_rms": 6.459381111722183e-05,
+          "hidden_fine_displacement_rms": 0.1889919337782184,
+          "readout_fine_displacement_rms": 0.1852592787228463,
+          "coarse_minus_fine": {
+            "test_loss": -3.0431792218954534e-05,
+            "train_loss": 0.002774902512039823,
+            "hidden_sq_norm": 0.059168632491491735,
+            "readout_mean_sq": -2.8627296191352514e-05,
+            "energy": 0.002999177434048761
+          }
+        },
+        {
+          "physical_time": 1.85,
+          "hidden_coarse_minus_fine_rms": 5.85881808757918e-06,
+          "readout_coarse_minus_fine_rms": 7.369866606863942e-05,
+          "hidden_fine_displacement_rms": 0.1915969376238008,
+          "readout_fine_displacement_rms": 0.18848116485756616,
+          "coarse_minus_fine": {
+            "test_loss": 5.817147741327133e-05,
+            "train_loss": 0.0041817171019911115,
+            "hidden_sq_norm": 0.057323635526699945,
+            "readout_mean_sq": -2.821511275019617e-05,
+            "energy": 0.004397797497858846
+          }
+        },
+        {
+          "physical_time": 1.9000000000000001,
+          "hidden_coarse_minus_fine_rms": 3.7083762797768524e-06,
+          "readout_coarse_minus_fine_rms": 3.759837243648543e-05,
+          "hidden_fine_displacement_rms": 0.1939817417162057,
+          "readout_fine_displacement_rms": 0.19095560281742455,
+          "coarse_minus_fine": {
+            "test_loss": 7.913623338628994e-06,
+            "train_loss": 0.003009860649370033,
+            "hidden_sq_norm": 0.0599091375770513,
+            "readout_mean_sq": -3.1129399406637503e-05,
+            "energy": 0.0032315828386799694
+          }
+        },
+        {
+          "physical_time": 1.95,
+          "hidden_coarse_minus_fine_rms": 4.71049270657958e-06,
+          "readout_coarse_minus_fine_rms": 5.475645235300278e-05,
+          "hidden_fine_displacement_rms": 0.1964670869430273,
+          "readout_fine_displacement_rms": 0.19355313699374493,
+          "coarse_minus_fine": {
+            "test_loss": -2.3463904728515672e-05,
+            "train_loss": 0.004766350040758205,
+            "hidden_sq_norm": 0.0597746676648967,
+            "readout_mean_sq": -4.271301067149125e-05,
+            "energy": 0.004958440852078638
+          }
+        },
+        {
+          "physical_time": 2.0,
+          "hidden_coarse_minus_fine_rms": 4.143136790652554e-06,
+          "readout_coarse_minus_fine_rms": 4.5556622191481634e-05,
+          "hidden_fine_displacement_rms": 0.19887577506170673,
+          "readout_fine_displacement_rms": 0.19467550191592994,
+          "coarse_minus_fine": {
+            "test_loss": -3.4654663426669785e-06,
+            "train_loss": 0.0012073419857570045,
+            "hidden_sq_norm": 0.05863823456456885,
+            "readout_mean_sq": -4.9451047217097255e-05,
+            "energy": 0.001376905540610096
+          }
+        }
+      ]
+    },
+    {
+      "coarse_dt": 0.005,
+      "fine_dt": 0.0025,
+      "target_steps": 400,
+      "last_recorded_time": 2.0,
+      "trace": [
+        {
+          "physical_time": 0.125,
+          "hidden_coarse_minus_fine_rms": 4.050166556794403e-05,
+          "readout_coarse_minus_fine_rms": 0.0005387390522148391,
+          "hidden_fine_displacement_rms": 0.04997792827123838,
+          "readout_fine_displacement_rms": 0.05011473898920158,
+          "coarse_minus_fine": {
+            "test_loss": -0.00018961296974551178,
+            "train_loss": 0.11434176704097165,
+            "hidden_sq_norm": 0.038815062696812674,
+            "readout_mean_sq": -3.06424012244122e-05,
+            "energy": 0.11445923635142208
+          }
+        },
+        {
+          "physical_time": 0.25,
+          "hidden_coarse_minus_fine_rms": 1.965670747120152e-05,
+          "readout_coarse_minus_fine_rms": 0.00026265354783329767,
+          "hidden_fine_displacement_rms": 0.0706421346693044,
+          "readout_fine_displacement_rms": 0.0723241314278954,
+          "coarse_minus_fine": {
+            "test_loss": 0.00020856909631561393,
+            "train_loss": 0.050388365494448806,
+            "hidden_sq_norm": 0.044605060771573335,
+            "readout_mean_sq": -0.00011004712060280752,
+            "energy": 0.05033627299667387
+          }
+        },
+        {
+          "physical_time": 0.375,
+          "hidden_coarse_minus_fine_rms": 1.959657133416068e-05,
+          "readout_coarse_minus_fine_rms": 0.0002643501647274678,
+          "hidden_fine_displacement_rms": 0.08650495749604466,
+          "readout_fine_displacement_rms": 0.08560946298971263,
+          "coarse_minus_fine": {
+            "test_loss": -0.00012804679124278628,
+            "train_loss": 0.05198957830430295,
+            "hidden_sq_norm": 0.0698778226505965,
+            "readout_mean_sq": -0.000130733851690934,
+            "energy": 0.05201213278837713
+          }
+        },
+        {
+          "physical_time": 0.5,
+          "hidden_coarse_minus_fine_rms": 4.4437151564059055e-05,
+          "readout_coarse_minus_fine_rms": 0.000599490336531488,
+          "hidden_fine_displacement_rms": 0.09980670014233403,
+          "readout_fine_displacement_rms": 0.09243108289300618,
+          "coarse_minus_fine": {
+            "test_loss": -0.00028180311904035804,
+            "train_loss": 0.13295873864570673,
+            "hidden_sq_norm": 0.09644799755187705,
+            "readout_mean_sq": -0.00015305555345346278,
+            "energy": 0.13305833974982306
+          }
+        },
+        {
+          "physical_time": 0.625,
+          "hidden_coarse_minus_fine_rms": 4.444044858842343e-05,
+          "readout_coarse_minus_fine_rms": 0.0005898991333339924,
+          "hidden_fine_displacement_rms": 0.11151667951401376,
+          "readout_fine_displacement_rms": 0.10593570885588262,
+          "coarse_minus_fine": {
+            "test_loss": -0.0001930476252476332,
+            "train_loss": 0.15755158906897915,
+            "hidden_sq_norm": 0.12300541703007184,
+            "readout_mean_sq": -0.0002223819515476677,
+            "energy": 0.15761066127515733
+          }
+        },
+        {
+          "physical_time": 0.75,
+          "hidden_coarse_minus_fine_rms": 5.0870896827939466e-05,
+          "readout_coarse_minus_fine_rms": 0.0006862778116048805,
+          "hidden_fine_displacement_rms": 0.12214689008969623,
+          "readout_fine_displacement_rms": 0.115381376962739,
+          "coarse_minus_fine": {
+            "test_loss": 0.000594351941213489,
+            "train_loss": 0.2100510631528376,
+            "hidden_sq_norm": 0.11109471163945273,
+            "readout_mean_sq": -0.0002729552110318778,
+            "energy": 0.2099241486835126
+          }
+        },
+        {
+          "physical_time": 0.875,
+          "hidden_coarse_minus_fine_rms": 1.9712959274079814e-05,
+          "readout_coarse_minus_fine_rms": 0.00027610734874090545,
+          "hidden_fine_displacement_rms": 0.13201228337341475,
+          "readout_fine_displacement_rms": 0.12478346081808044,
+          "coarse_minus_fine": {
+            "test_loss": 0.0001512808686701117,
+            "train_loss": 0.019554812488119744,
+            "hidden_sq_norm": 0.1276307612133678,
+            "readout_mean_sq": -0.0002967696183242552,
+            "energy": 0.01945104224841998
+          }
+        },
+        {
+          "physical_time": 1.0,
+          "hidden_coarse_minus_fine_rms": 2.0283550479416918e-05,
+          "readout_coarse_minus_fine_rms": 0.00026761316786505827,
+          "hidden_fine_displacement_rms": 0.14104252666834033,
+          "readout_fine_displacement_rms": 0.13364292910214653,
+          "coarse_minus_fine": {
+            "test_loss": -0.00011473562232133805,
+            "train_loss": 0.03634037878816976,
+            "hidden_sq_norm": 0.15485676506068558,
+            "readout_mean_sq": -0.00030734703773482863,
+            "energy": 0.03634629501925701
+          }
+        },
+        {
+          "physical_time": 1.125,
+          "hidden_coarse_minus_fine_rms": 3.9651096134905473e-05,
+          "readout_coarse_minus_fine_rms": 0.0005331085005064152,
+          "hidden_fine_displacement_rms": 0.14951970815833968,
+          "readout_fine_displacement_rms": 0.13995961117871528,
+          "coarse_minus_fine": {
+            "test_loss": -0.0002760437139359695,
+            "train_loss": 0.07084476981226473,
+            "hidden_sq_norm": 0.18662952084559947,
+            "readout_mean_sq": -0.0003039188445699281,
+            "energy": 0.07101812030532528
+          }
+        },
+        {
+          "physical_time": 1.25,
+          "hidden_coarse_minus_fine_rms": 4.2516715633649146e-05,
+          "readout_coarse_minus_fine_rms": 0.0005665439973811708,
+          "hidden_fine_displacement_rms": 0.15764697829448515,
+          "readout_fine_displacement_rms": 0.15089707683201267,
+          "coarse_minus_fine": {
+            "test_loss": 0.0003680525903778653,
+            "train_loss": 0.13074681134569488,
+            "hidden_sq_norm": 0.1903670382744167,
+            "readout_mean_sq": -0.00044606176512473894,
+            "energy": 0.13058349212428766
+          }
+        },
+        {
+          "physical_time": 1.375,
+          "hidden_coarse_minus_fine_rms": 4.709192872779983e-05,
+          "readout_coarse_minus_fine_rms": 0.0006584735303035053,
+          "hidden_fine_displacement_rms": 0.16533677999667953,
+          "readout_fine_displacement_rms": 0.16115364382590486,
+          "coarse_minus_fine": {
+            "test_loss": -0.0003073897725495156,
+            "train_loss": 0.06946231305503403,
+            "hidden_sq_norm": 0.24896053038537502,
+            "readout_mean_sq": -0.00048575416121376946,
+            "energy": 0.06949273030363656
+          }
+        },
+        {
+          "physical_time": 1.5,
+          "hidden_coarse_minus_fine_rms": 1.1083281753891067e-05,
+          "readout_coarse_minus_fine_rms": 0.00018793493530628027,
+          "hidden_fine_displacement_rms": 0.17267394470776695,
+          "readout_fine_displacement_rms": 0.16860572003971047,
+          "coarse_minus_fine": {
+            "test_loss": -5.594626899962929e-05,
+            "train_loss": 0.0033480351249508544,
+            "hidden_sq_norm": 0.2551855049969163,
+            "readout_mean_sq": -0.0005326620887027289,
+            "energy": 0.0032923074281825393
+          }
+        },
+        {
+          "physical_time": 1.625,
+          "hidden_coarse_minus_fine_rms": 3.960281538827046e-05,
+          "readout_coarse_minus_fine_rms": 0.0005461123397050906,
+          "hidden_fine_displacement_rms": 0.1796975628796672,
+          "readout_fine_displacement_rms": 0.17558017525128414,
+          "coarse_minus_fine": {
+            "test_loss": 0.00017335512118898944,
+            "train_loss": 0.0008597397572422949,
+            "hidden_sq_norm": 0.2559642709675245,
+            "readout_mean_sq": -0.0005608590507586442,
+            "energy": 0.0007374134852398129
+          }
+        },
+        {
+          "physical_time": 1.75,
+          "hidden_coarse_minus_fine_rms": 2.2934301324071906e-05,
+          "readout_coarse_minus_fine_rms": 0.000334335886070487,
+          "hidden_fine_displacement_rms": 0.1863771168798512,
+          "readout_fine_displacement_rms": 0.18145942482565733,
+          "coarse_minus_fine": {
+            "test_loss": 0.00015649593769540004,
+            "train_loss": 0.05324083441018601,
+            "hidden_sq_norm": 0.27970306744100526,
+            "readout_mean_sq": -0.0005805087382073637,
+            "energy": 0.05318807790195024
+          }
+        },
+        {
+          "physical_time": 1.875,
+          "hidden_coarse_minus_fine_rms": 8.346314064098749e-05,
+          "readout_coarse_minus_fine_rms": 0.0011546779503290746,
+          "hidden_fine_displacement_rms": 0.19281350533326308,
+          "readout_fine_displacement_rms": 0.1871053298302543,
+          "coarse_minus_fine": {
+            "test_loss": -6.589719651750592e-05,
+            "train_loss": 0.29565787526650755,
+            "hidden_sq_norm": 0.33373647727421485,
+            "readout_mean_sq": -0.0006686826062889395,
+            "energy": 0.2956548511369874
+          }
+        },
+        {
+          "physical_time": 2.0,
+          "hidden_coarse_minus_fine_rms": 1.475419215675427e-05,
+          "readout_coarse_minus_fine_rms": 0.0002509489811409598,
+          "hidden_fine_displacement_rms": 0.19907370232964106,
+          "readout_fine_displacement_rms": 0.19245030041126365,
+          "coarse_minus_fine": {
+            "test_loss": 3.4930414712919244e-05,
+            "train_loss": 0.02647402825934897,
+            "hidden_sq_norm": 0.3348785109410528,
+            "readout_mean_sq": -0.0007536414835405125,
+            "energy": 0.026264317105415103
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "key": "trace_000",
+    "source": "source/chain_0/latest.npz",
+    "columns": [
+      "step",
+      "train_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_sq_norm",
+      "readout_mean_sq",
+      "readout_scaled_sq",
+      "source_distance_sq",
+      "test_loss"
+    ],
+    "rows": 1451,
+    "sha256_source": "43590abf91cd763e5880cf3bac47b3e6956f55323fb13f1b76eca708d42cda0e",
+    "step": 1450000
+  },
+  {
+    "key": "trace_001",
+    "source": "source/chain_1/latest.npz",
+    "columns": [
+      "step",
+      "train_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_sq_norm",
+      "readout_mean_sq",
+      "readout_scaled_sq",
+      "source_distance_sq",
+      "test_loss"
+    ],
+    "rows": 1451,
+    "sha256_source": "96c2d59fc4adca46cbefd36d4d8276efcd38ca1295c2f218ce219b3c1be7932c",
+    "step": 1450000
+  },
+  {
+    "key": "trace_002",
+    "source": "source/chain_2/latest.npz",
+    "columns": [
+      "step",
+      "train_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_sq_norm",
+      "readout_mean_sq",
+      "readout_scaled_sq",
+      "source_distance_sq",
+      "test_loss"
+    ],
+    "rows": 1451,
+    "sha256_source": "1e155d9dc5f29f4319f54aec057136a2507f5ee1119702adbc0d2ce871ac2e33",
+    "step": 1450000
+  },
+  {
+    "key": "trace_003",
+    "source": "source/chain_3/latest.npz",
+    "columns": [
+      "step",
+      "train_loss",
+      "energy",
+      "hidden_sq_norm",
+      "readout_sq_norm",
+      "readout_mean_sq",
+      "readout_scaled_sq",
+      "source_distance_sq",
+      "test_loss"
+    ],
+    "rows": 1451,
+    "sha256_source": "9434acfa4e076c394db73229af18ac18439d3bccd925757a2f49d6e985711d7e",
+    "step": 1450000
+  }
+]

@@ -1,0 +1,10 @@
+Prior worker released lock.
+A/B/C diagnostics and report archived.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "tools/final_b1_entry.py", line 60, in <module>
+    main()
+  File "tools/final_b1_entry.py", line 56, in main
+    raise RuntimeError("Could not render the final report")
+RuntimeError: Could not render the final report

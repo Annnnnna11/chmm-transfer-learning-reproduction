@@ -1,0 +1,25 @@
+{
+  "matched": 2266,
+  "mismatches": [],
+  "formal_files_verified": 2260,
+  "formal_files_not_in_snapshot": [
+    "results/chmm/formal_rho01/runner.lock"
+  ],
+  "snapshot": "deliverables/CHMM_Windows_Experiment_State.zip/SHA256SUMS_Experiment_State.txt",
+  "also_compared_to_initial_exploratory_manifest": [
+    "configs/chmm_reference.json",
+    "results/chmm/data/reference.npz",
+    "results/chmm/formal_rho01/theory.json",
+    "results/chmm/formal_rho01/theory_predictions.npz",
+    "results/chmm/formal_rho01/status.json",
+    "results/chmm/formal_rho01/final_diagnostics.json",
+    "chmm_repro/model.py",
+    "chmm_repro/sampling.py",
+    "results/chmm/formal_rho01/source/chain_0/latest.npz",
+    "results/chmm/exploratory_dynamics/initial/checkpoint0.npz",
+    "results/chmm/formal_rho01/source/chain_1/latest.npz",
+    "results/chmm/exploratory_dynamics/initial/checkpoint1.npz",
+    "results/chmm/formal_rho01/source/chain_2/latest.npz",
+    "results/chmm/formal_rho01/source/chain_3/latest.npz"
+  ]
+}

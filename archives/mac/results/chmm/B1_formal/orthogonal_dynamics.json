@@ -1,0 +1,42 @@
+[
+  {
+    "role": "source",
+    "dt": 0.001,
+    "rank": 40,
+    "n0": 500,
+    "orthogonal_test_energy_fraction": 0.5949685165789809,
+    "prior_only_orthogonal_hidden_coordinates": 46000,
+    "exact_euler_quadratic_iat_physical": 99.99950000299648,
+    "illustrative_stationary_steps_each_for_400_ess": 9999950.00029965
+  },
+  {
+    "role": "source",
+    "dt": 0.0005,
+    "rank": 40,
+    "n0": 500,
+    "orthogonal_test_energy_fraction": 0.5949685165789809,
+    "prior_only_orthogonal_hidden_coordinates": 46000,
+    "exact_euler_quadratic_iat_physical": 99.99974999999056,
+    "illustrative_stationary_steps_each_for_400_ess": 19999949.99999811
+  },
+  {
+    "role": "scratch",
+    "dt": 0.001,
+    "rank": 10,
+    "n0": 500,
+    "orthogonal_test_energy_fraction": 0.7131967178730814,
+    "prior_only_orthogonal_hidden_coordinates": 49000,
+    "exact_euler_quadratic_iat_physical": 99.99950000299648,
+    "illustrative_stationary_steps_each_for_400_ess": 9999950.00029965
+  },
+  {
+    "role": "scratch",
+    "dt": 0.0005,
+    "rank": 10,
+    "n0": 500,
+    "orthogonal_test_energy_fraction": 0.7131967178730814,
+    "prior_only_orthogonal_hidden_coordinates": 49000,
+    "exact_euler_quadratic_iat_physical": 99.99974999999056,
+    "illustrative_stationary_steps_each_for_400_ess": 19999949.99999811
+  }
+]
