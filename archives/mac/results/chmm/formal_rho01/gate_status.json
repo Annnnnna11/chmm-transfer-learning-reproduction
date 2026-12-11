@@ -1,5 +1,0 @@
-{
-  "gate1": "Incomplete",
-  "gate2": "Incomplete",
-  "reason": "TypeError: Object of type bool is not JSON serializable"
-}

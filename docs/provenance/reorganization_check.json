@@ -1,0 +1,11 @@
+{
+  "original_commit": "987771e7e5633f4f182b6816fd20c62b9180447f",
+  "unchanged_result_files": 494,
+  "broken_markdown_links": 0,
+  "core_duplicates_identical": true,
+  "simulations_started": false,
+  "historical_checkpoint_paths": "see path_mapping.csv",
+  "note": "AST, imports and isolated unit tests only; no research experiments or scans restarted.",
+  "regression_tests_passed": 21,
+  "import_checks_passed": 12
+}

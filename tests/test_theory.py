@@ -13,7 +13,7 @@ from chmm_repro.theory import (SourceAction, TransferAction, covariance_scales, 
 class TheoryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.config = load_config("configs/chmm_diagnostic.json")
+        cls.config = load_config("studies/01_reference_reproduction/configs/chmm_diagnostic.json")
         cls.data = generate(cls.config.data)
         cls.report, cls.predictions = solve_points(cls.data, cls.config)
 

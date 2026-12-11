@@ -15,7 +15,7 @@ from chmm_repro.formal_chains import advance, get_draws
 
 class FormalRunTests(unittest.TestCase):
     def test_checkpoint_shards_resume_exactly_and_deadline_stops(self):
-        config = load_config("configs/chmm_diagnostic.json")
+        config = load_config("studies/01_reference_reproduction/configs/chmm_diagnostic.json")
         config = replace(config, width=4, data=replace(config.data, ps=8,pt=5,test=12,n0=5,latent=4))
         data = generate(config.data)
         with TemporaryDirectory() as directory:

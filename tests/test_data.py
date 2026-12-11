@@ -45,7 +45,7 @@ class DataTests(unittest.TestCase):
                 restored.validate()
 
     def test_reference_config_and_random_streams(self):
-        reference = load_config("configs/chmm_reference.json")
+        reference = load_config("studies/01_reference_reproduction/configs/chmm_reference.json")
         self.assertEqual((reference.data.ps, reference.data.pt, reference.data.n0, reference.data.latent),
                          (800, 200, 500, 300))
         self.assertEqual(reference.ratios, {"alpha_s": 1.6, "alpha_t": .4})

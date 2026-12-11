@@ -1,7 +1,0 @@
-gamma,metric,theory,simulation,status,source_k,source_sd,conditional_mcse,signed_error,absolute_error
-0,test_loss,0.6261381004642611,,Incomplete,0,,,,
-0,readout_mean_sq,1.8418395572569088,,Incomplete,0,,,,
-1,test_loss,0.6171864456460896,,Incomplete,0,,,,
-1,readout_mean_sq,2.041863907720402,,Incomplete,0,,,,
-freeze,test_loss,0.6757429999890704,,Incomplete,0,,,,
-freeze,readout_mean_sq,3.3302817427769864,,Incomplete,0,,,,

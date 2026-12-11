@@ -1,9 +1,0 @@
-# Research workflow
-
-1. Establish the partial scope from the [version of record](https://doi.org/10.1103/PhysRevLett.134.177301), the [supplement](https://journals.aps.org/prl/supplemental/10.1103/PhysRevLett.134.177301), the [preprint](https://arxiv.org/abs/2407.07168v1), and the [CHMM antecedent](https://arxiv.org/abs/2106.05418).
-2. Record independent derivations, source conventions and unresolved ambiguities in the [mathematical model](mathematical_model.md), [formula registry](formula_registry.md), and [final preparation decisions](final_preparation_decisions.md).
-3. Generate paired CHMM datasets with master seed 5003 and named independent streams. Validate the saved Gaussian ingredients, labels and partitions. [Data specification](dataset_specification.md)
-4. Check the neural-network Gibbs model, Langevin discretization, and theoretical saddle solver independently. [Implementation plan](local_reproduction_plan.md)
-5. Use diagnostic runs to verify execution, then apply the convergence and step-size gates. Historical Mac/Windows/WSL timing and isolated recovery checks are recorded in the [Windows report](windows_takeover_report.md). Required private artifacts are indexed by [path, bytes and SHA-256](omitted_artifacts.csv).
-6. Compare theory with the published figure and audit the variance decomposition, freeze limit and replica terms. Run paired structure controls and one-factor sensitivity checks. [Theory discrepancy](../results/chmm/theory_audit_rho01/theory_discrepancy_report.md) · [Structure audit](../results/chmm/data_structure_audit_rho01/data_structure_discrepancy_report.md) · [R01 scan](../results/chmm/full_parameter_sensitivity_rho01/full_parameter_sensitivity_report.md)
-7. B1 full Langevin sampling is in progress on the Mac. Integrate final gate diagnostics, step-size comparison and paired numerical results after validation. [Progress](progress.md) · [Risk register](risks_and_open_questions.md)

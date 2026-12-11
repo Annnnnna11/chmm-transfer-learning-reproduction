@@ -20,8 +20,8 @@ from .theory import solve_points
 
 
 def worker(index, kind, steps):
-    config = load_config("configs/chmm_reference.json")
-    data = CHMM.load("results/chmm/data/reference.npz", config.data)
+    config = load_config("studies/01_reference_reproduction/configs/chmm_reference.json")
+    data = CHMM.load("data/reference.npz", config.data)
     generator = rng("migration_benchmark", kind, index)
     frozen = kind == "freeze"
     fixed = Weights.initialize(config.width, config.data.n0, config.source, generator).hidden
@@ -58,7 +58,7 @@ def main():
         configs.append({"kind":kind,"processes":processes,"blas_threads_requested":threads,
                         "steps_per_chain":args.steps,"parallel_seconds":seconds,"workers":rows,
                         "projected_hours_50000_each":seconds/args.steps*50000/3600})
-    ref=Path("results/chmm/formal_rho01/source/chain_0/latest.npz")
+    ref=Path("studies/01_reference_reproduction/results/formal_rho01/source/chain_0/latest.npz")
     with TemporaryDirectory(dir=Path.cwd()) as temp:
         p=Path(temp)/"checkpoint.npz"; shutil.copyfile(ref,p)
         t=perf_counter()
@@ -66,8 +66,8 @@ def main():
             args_npz={k:file[k] for k in file.files}
         read=perf_counter()-t
         t=perf_counter(); save_npz(p,**args_npz); write=perf_counter()-t
-    config=load_config("configs/chmm_reference.json")
-    data=CHMM.load("results/chmm/data/reference.npz",config.data)
+    config=load_config("studies/01_reference_reproduction/configs/chmm_reference.json")
+    data=CHMM.load("data/reference.npz",config.data)
     t=perf_counter(); theory,_=solve_points(data,config); theory_seconds=perf_counter()-t
     write_json(args.output,{"macos_four_source_50000_hours":.26,"configurations":configs,
                             "checkpoint":{"bytes":ref.stat().st_size,"read_seconds":read,"write_seconds":write},

@@ -29,3 +29,8 @@ results/chmm/formal_rho01/continuation_budgets/
 migration_verification/endpoint_*.npz
 PhysRevLett*.pdf
 references/*.pdf
+
+studies/**/latest.npz
+studies/**/draws_*.npz
+studies/**/bootstrap_pids.json
+studies/**/*_pid.txt

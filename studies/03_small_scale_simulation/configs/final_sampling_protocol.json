@@ -1,0 +1,360 @@
+{
+  "status": "completed; Diagnostic Only",
+  "scientific_config": "B1.json",
+  "actual_source_configurations": 5,
+  "methods": {
+    "source": {
+      "selected": "C",
+      "evidence": {
+        "A": {
+          "score": 1.0,
+          "median_rhat": 1.8467049323697973,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.5280103743580258,
+              "iat_physical": 137.22021354243105,
+              "ess_per_wall_second": 0.04119412935726751,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "energy",
+              "rhat": 2.172214412450125,
+              "iat_physical": 164.46337183595492,
+              "ess_per_wall_second": 0.02848208413730987,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 2.1653994903815685,
+              "iat_physical": 177.2951346925862,
+              "ess_per_wall_second": 0.028449151511506652,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.4293666140656451,
+              "iat_physical": 116.14430141896216,
+              "ess_per_wall_second": 0.046706194035789086,
+              "ess_speedup": 1.0
+            }
+          ]
+        },
+        "B": {
+          "score": 1.175125192610904,
+          "median_rhat": 1.5955700085114874,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.3248733592362991,
+              "iat_physical": 134.67277561539134,
+              "ess_per_wall_second": 0.05462046288215824,
+              "ess_speedup": 1.3259283236319215
+            },
+            {
+              "metric": "energy",
+              "rhat": 2.05228194406759,
+              "iat_physical": 174.80808301252242,
+              "ess_per_wall_second": 0.029855451545020364,
+              "ess_speedup": 1.0482186416236114
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 1.7585176605842578,
+              "iat_physical": 164.71984717372476,
+              "ess_per_wall_second": 0.03343131464957605,
+              "ess_speedup": 1.175125192610904
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.4326223564387168,
+              "iat_physical": 140.64393876534425,
+              "ess_per_wall_second": 0.04629746488610965,
+              "ess_speedup": 0.9912489305087405
+            }
+          ]
+        },
+        "C": {
+          "score": 37.76903769875728,
+          "median_rhat": 1.0347248723565639,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.003265662309266,
+              "iat_physical": 5.42477229269185,
+              "ess_per_wall_second": 3.9891690086947205,
+              "ess_speedup": 96.83828911876122
+            },
+            {
+              "metric": "energy",
+              "rhat": 1.014114732931604,
+              "iat_physical": 22.113977158628906,
+              "ess_per_wall_second": 1.0757409095212334,
+              "ess_speedup": 37.76903769875729
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 1.071274508128166,
+              "iat_physical": 107.38682912803971,
+              "ess_per_wall_second": 0.2116442039085309,
+              "ess_speedup": 7.439385453127784
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.0553350117815237,
+              "iat_physical": 85.4783293231427,
+              "ess_per_wall_second": 0.25353504783850495,
+              "ess_speedup": 5.428296033802951
+            }
+          ]
+        }
+      }
+    },
+    "scratch": {
+      "selected": "C",
+      "evidence": {
+        "A": {
+          "score": 1.0,
+          "median_rhat": 1.749928147003169,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.4609845526070473,
+              "iat_physical": 58.57377508224108,
+              "ess_per_wall_second": 0.074946471389491,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "energy",
+              "rhat": 4.161145745957307,
+              "iat_physical": 100.50177161253524,
+              "ess_per_wall_second": 0.04100601846721774,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 2.0388717413992903,
+              "iat_physical": 76.22033662095659,
+              "ess_per_wall_second": 0.051252043681716104,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.4528914597442268,
+              "iat_physical": 59.22772140477233,
+              "ess_per_wall_second": 0.07680430348409813,
+              "ess_speedup": 1.0
+            }
+          ]
+        },
+        "B": {
+          "score": 1.0067841281795396,
+          "median_rhat": 2.0047548699651023,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.2436607271577826,
+              "iat_physical": 41.35832571405635,
+              "ess_per_wall_second": 0.12386223349934666,
+              "ess_speedup": 1.6526759859799702
+            },
+            {
+              "metric": "energy",
+              "rhat": 3.512143164735444,
+              "iat_physical": 113.7389799606492,
+              "ess_per_wall_second": 0.041284208552631915,
+              "ess_speedup": 1.0067841281795396
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 2.527787206095179,
+              "iat_physical": 101.24715358190042,
+              "ess_per_wall_second": 0.045238646507283396,
+              "ess_speedup": 0.882670099717839
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.4817225338350253,
+              "iat_physical": 74.13309120254932,
+              "ess_per_wall_second": 0.07419523945455284,
+              "ess_speedup": 0.966029715638454
+            }
+          ]
+        },
+        "C": {
+          "score": 33.706318609693575,
+          "median_rhat": 1.0476057780374748,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.0179200258793795,
+              "iat_physical": 13.912401645132977,
+              "ess_per_wall_second": 2.526169643326468,
+              "ess_speedup": 33.70631860969358
+            },
+            {
+              "metric": "energy",
+              "rhat": 1.0030610078361293,
+              "iat_physical": 2.1363242172695918,
+              "ess_per_wall_second": 16.503200940393878,
+              "ess_speedup": 402.4580185366536
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 1.090089060344597,
+              "iat_physical": 102.99205283389895,
+              "ess_per_wall_second": 0.3741330968745112,
+              "ess_speedup": 7.299866893073402
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.0772915301955703,
+              "iat_physical": 87.14912256322279,
+              "ess_per_wall_second": 0.4518407679704304,
+              "ess_speedup": 5.883013678575724
+            }
+          ]
+        }
+      }
+    },
+    "gamma1": {
+      "selected": "C",
+      "evidence": {
+        "A": {
+          "score": 1.0,
+          "median_rhat": 1.7391666093384517,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.8047547947935176,
+              "iat_physical": 67.99110388351043,
+              "ess_per_wall_second": 0.05105164898708786,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "energy",
+              "rhat": 1.9848085339128931,
+              "iat_physical": 63.24543470537526,
+              "ess_per_wall_second": 0.0472811498437169,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 1.6735784238833857,
+              "iat_physical": 61.88157425069474,
+              "ess_per_wall_second": 0.05530163788131607,
+              "ess_speedup": 1.0
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.6063839970924596,
+              "iat_physical": 60.06802297426679,
+              "ess_per_wall_second": 0.058541671584080454,
+              "ess_speedup": 1.0
+            }
+          ]
+        },
+        "B": {
+          "score": 1.2116682491692097,
+          "median_rhat": 1.6239296168131376,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.5436625248834115,
+              "iat_physical": 66.27608596500757,
+              "ess_per_wall_second": 0.06185766214538581,
+              "ess_speedup": 1.2116682491692097
+            },
+            {
+              "metric": "energy",
+              "rhat": 1.9836746446325757,
+              "iat_physical": 64.82770511394823,
+              "ess_per_wall_second": 0.0473497078586787,
+              "ess_speedup": 1.001450007353637
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 1.7041967087428638,
+              "iat_physical": 75.34729472294141,
+              "ess_per_wall_second": 0.05418555980851041,
+              "ess_speedup": 0.9798183541109416
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.2216515015658291,
+              "iat_physical": 33.79184217618132,
+              "ess_per_wall_second": 0.11906943752579403,
+              "ess_speedup": 2.0339261641133803
+            }
+          ]
+        },
+        "C": {
+          "score": 20.400552645534294,
+          "median_rhat": 1.0561040348515793,
+          "observables": [
+            {
+              "metric": "test_loss",
+              "rhat": 1.022318089106065,
+              "iat_physical": 30.69369542138657,
+              "ess_per_wall_second": 1.0414818528024232,
+              "ess_speedup": 20.40055264553429
+            },
+            {
+              "metric": "energy",
+              "rhat": 1.002196674902993,
+              "iat_physical": 2.1402114647758017,
+              "ess_per_wall_second": 15.447182191529006,
+              "ess_speedup": 326.70910590347563
+            },
+            {
+              "metric": "parallel_sq_norm",
+              "rhat": 1.0898899805970936,
+              "iat_physical": 83.15031951164927,
+              "ess_per_wall_second": 0.385009308602027,
+              "ess_speedup": 6.961987444717334
+            },
+            {
+              "metric": "readout_mean_sq",
+              "rhat": 1.1116669758232778,
+              "iat_physical": 69.99331672100007,
+              "ess_per_wall_second": 0.4361308767149778,
+              "ess_speedup": 7.4499218234413584
+            }
+          ]
+        }
+      }
+    }
+  },
+  "spec": {
+    "dt": 0.001,
+    "dtype": "float64",
+    "workers": 4,
+    "interval": 1000,
+    "checkpoint_steps": 10000,
+    "new_warmup_steps": 100000,
+    "first_primary_check": 1000000,
+    "check_stride": 500000,
+    "evolution_cap": 3000000,
+    "collection_cap": 1000000,
+    "window": "Evolving: up to last 1M steps after warmup; margin comparison: last 500k vs previous 500k; collection only for verdict.",
+    "approx": {
+      "rhat": 1.05,
+      "ess": 100,
+      "loss_mcse": 0.005
+    },
+    "strict": {
+      "rhat": 1.01,
+      "ess": 400,
+      "loss_mcse": 0.005
+    },
+    "exploratory": {
+      "rhat": 1.1,
+      "ess": 50
+    },
+    "method_rule": "Same-wall log median across loss (two votes), energy, parallel norm and readout. C preferred within 20% of maximum nominal score for exact Gaussian block and cost. No theory used.",
+    "source_rule": "Lanes 0,1,2,3,0; choose 15%, 50%, 50%, 50%, 85% collection positions on nearest archived step. Keep a second lane-0 draw only if at least 2 IAT estimated separation; otherwise diagnostic.",
+    "mcse": "Loss ≤.005; remaining means ≤max(.005, 1% magnitude). Drift guard on both half-window means and between-chain standardized means via split rank R-hat.",
+    "step_bias": "Unresolved from historical half-step controls; no new step test."
+  },
+  "note": "B1 source_configurations field is inherited planning metadata; actual final protocol uses 5."
+}

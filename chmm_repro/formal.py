@@ -21,9 +21,9 @@ from .platform_support import exclusive_lock
 from .model import frozen_observables, frozen_posterior
 from .theory import solve_points
 
-OUTPUT = Path("results/chmm/formal_rho01")
-CONFIG = Path("configs/chmm_reference.json")
-DATA = Path("results/chmm/data/reference.npz")
+OUTPUT = Path("studies/01_reference_reproduction/results/formal_rho01")
+CONFIG = Path("studies/01_reference_reproduction/configs/chmm_reference.json")
+DATA = Path("data/reference.npz")
 METRICS = ("test_loss", "readout_mean_sq")
 ENV = {**os.environ, "PYTHONUTF8":"1", **{k: os.environ.get(k,"1") for k in ("OPENBLAS_NUM_THREADS", "VECLIB_MAXIMUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS")}}
 DAILY_FIGURES = OUTPUT / "figures"
@@ -114,7 +114,7 @@ class FormalRun:
         if self.digest != "a8ed258ec320f6b4aeb2c6d3d556702605fa9e8ca4c0aee1f55528c52a801f4b":
             raise ValueError("this run requires the previously validated reference NPZ")
         self.data = CHMM.load(data_path,self.config.data)
-        self.bench = read_json(Path("results/chmm/benchmark.json"))["timings"]
+        self.bench = read_json(Path("studies/01_reference_reproduction/results/benchmark.json"))["timings"]
         self.paths = {"gate1": "Incomplete", "gate2": "Incomplete"}
         summary = self.root / "gate_status.json"
         if summary.exists():
@@ -126,7 +126,7 @@ class FormalRun:
         p = self.root / "manifest.json"
         identity = {
             "data_sha256": self.digest,"config_sha256":sha256(self.config_path),
-            "formula_sha256":sha256(Path("docs/formula_registry.md")),
+            "formula_sha256":sha256(Path("docs/mathematics/formula_registry.md")),
             "requirements_sha256":sha256(Path("requirements.lock")),"budget":read_json(self.root / "budget.json"),
             "config":asdict(self.config),"source_selection":"round-robin over independently seeded within-chain strata",
             "ten_order":[i%4 for i in range(10)],"five_subset":[0,1,2,3,4],

@@ -15,7 +15,7 @@ from .diagnostics import acf
 from .formal_chains import diagnostics, load_trace, read_status
 from .plots import data_plots
 
-RESUME = 'OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR="$PWD/.mpl-cache" .venv/bin/python -m chmm_repro.formal --root results/chmm/formal_rho01'
+RESUME = 'OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1 MPLCONFIGDIR="$PWD/.mpl-cache" .venv/bin/python -m chmm_repro.formal --root studies/01_reference_reproduction/results/formal_rho01'
 METRIC_TITLES = {"energy":"Regularized energy","train_loss":"Training loss (half sum)",
                  "test_loss":"Test loss (half mean)","hidden_sq_norm":"Hidden squared norm",
                  "readout_mean_sq":"Readout mean square","source_distance_sq":"Distance to fixed source squared"}
@@ -277,8 +277,8 @@ def finalize(root,config,data,budget,gates,comparison):
     pointer=f"正式运行结果见 [运行报告](../{root}/report.md)。"
     summary=(f"墙钟 {elapsed/3600:.3f} 小时。Gate 1 为 {gates['gate1']}，Gate 2 为 {gates['gate2']}，"
              f"配对 k={comparison['actual_paired_k']}。{gates.get('reason','')}。{pointer}")
-    _doc_append(Path("docs/local_reproduction_report.md"),summary)
-    _doc_append(Path("docs/progress.md"),summary)
-    _doc_append(Path("docs/risks_and_open_questions.md"),
+    _doc_append(Path("studies/01_reference_reproduction/results/runtime_report.md"),summary)
+    _doc_append(Path("studies/01_reference_reproduction/results/runtime_progress.md"),summary)
+    _doc_append(Path("studies/01_reference_reproduction/results/runtime_cautions.md"),
                 f"R08 实例理论验收通过 {len(points)} 个条件。R09 的 Gate 1 状态为 {gates['gate1']}，"
                 f"R12 资源记录在正式运行目录。13 项风险处理决定继续保留。{pointer}")

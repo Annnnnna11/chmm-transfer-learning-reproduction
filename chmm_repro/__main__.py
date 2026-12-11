@@ -7,7 +7,7 @@ from .data import CHMM, generate, statistics
 
 
 def main():
-    parser = argparse.ArgumentParser(prog="python -m chmm_repro")
+    parser = argparse.ArgumentParser(prog="python -m chmm_repro", description="Reference/pilot utility CLI; final B1 protocol and results: studies/03_small_scale_simulation/README.md")
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("generate","pilot","benchmark"):
         command = commands.add_parser(name)

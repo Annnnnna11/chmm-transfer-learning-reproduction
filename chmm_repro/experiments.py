@@ -49,7 +49,7 @@ def environment():
 
 def _context(config, data_path):
     config_values = json.dumps(asdict(config), sort_keys=True)
-    formula = Path(__file__).resolve().parent.parent / "docs/formula_registry.md"
+    formula = Path(__file__).resolve().parent.parent / "docs/mathematics/formula_registry.md"
     return {
         "scope": config.scope, "master_seed": MASTER_SEED, "dataset_sha256": sha256(data_path),
         "config_sha256": hashlib.sha256(config_values.encode()).hexdigest(),
